@@ -1,0 +1,55 @@
+{
+  "slug": "victoria-election",
+  "versions": [
+    {
+      "date": "2026-11-28",
+      "how_we_got_here": "Victoria has been governed by Labor for 12 years. On 28 November 2026 voters ended that run. The Coalition, led by Jess Wilson, won a majority government, and Labor leader Ben Carroll lost his own seat. Wilson becomes the state's first popularly elected female premier.",
+      "players": [
+        {
+          "name": "Jess Wilson (Coalition)",
+          "wants": "To govern with a majority and 'bring back hope', in her words."
+        },
+        {
+          "name": "Labor",
+          "wants": "To rebuild after a historic defeat and pick a new leader."
+        },
+        {
+          "name": "The Greens",
+          "wants": "To use a record number of seats as leverage on housing and climate."
+        },
+        {
+          "name": "One Nation",
+          "wants": "To turn a primary vote above 20% into seats at future elections."
+        }
+      ],
+      "stakes": "Victoria is Australia's second-biggest state, so a swing this large will be read in Canberra as a signal about voter mood. One Nation's vote share, even without many seats, suggests anger at cost of living and politics as usual. Policy on housing, infrastructure and budget debt is where the new government will be tested.",
+      "current_state": "The Coalition has won a majority and Labor has conceded. Final seat counts and Labor's leadership are still to be settled.",
+      "watch_next": "Who leads Labor next, the new government's first budget moves, and whether the Greens and One Nation results change federal party strategy.",
+      "timeline": [
+        {
+          "date": "2014-12-01",
+          "event": "Labor takes government in Victoria, beginning a long run in power."
+        },
+        {
+          "date": "2026-11-28",
+          "event": "Victorian election: Coalition wins majority, Labor ends 12 years in government, Carroll loses his seat."
+        },
+        {
+          "date": "2026-11-28",
+          "event": "Greens win a record number of seats; One Nation tops 20% of the primary vote."
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results"
+        },
+        {
+          "name": "The Guardian live blog",
+          "url": "https://www.theguardian.com/australia-news/live/2026/nov/28/victorian-election-live-results-updates-premier-ben-carroll-jess-wilson-warren-pickering-2026-victoria-polls-votes-latest-news-ntwnfb"
+        }
+      ],
+      "change_note": null
+    }
+  ]
+}

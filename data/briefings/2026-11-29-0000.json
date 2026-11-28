@@ -1,0 +1,163 @@
+{
+  "run_id": "2026-11-29-0000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "spain-housing-strike",
+    "new_storyline_name": null,
+    "headline": "Spain votes today, and the far right could enter government for the first time since Franco",
+    "story": "Spaniards vote in a snap election Pedro Sanchez called after right and far-right parties voted down his emergency legislation. Polls suggest the conservative PP and far-right Vox could reach a majority together. Sanchez is betting a left-wing surge, driven by anger over rents, will beat the polls.",
+    "so_what": "A PP-Vox government would change how one of the EU's biggest countries handles migration, defence and Gaza. It would also show whether the housing anger of recent weeks helps the left or just punishes whoever is in power.",
+    "last_time": {
+      "run_id": "2026-11-28-1000",
+      "text": "Last time the focus was young voters and rents. Now the vote is here, and the question is whether a right-wing majority forms with Vox inside it."
+    },
+    "money_angle": null,
+    "my_take": null,
+    "image": {
+      "url": "https://i.guim.co.uk/img/media/b9a77ff0acafa5113462214754989b05ee5eaa94/654_0_4700_3760/master/4700.jpg?width=140&quality=85&auto=format&fit=max&s=5aa95d7f3c0f3a35c0aa42658d5cf634",
+      "credit": "The Guardian"
+    },
+    "sources": [
+      {
+        "name": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/28/two-visions-of-spain-collide-as-voters-weigh-sanchez-record?traffic_source=rss"
+      },
+      {
+        "name": "DW",
+        "url": "https://www.dw.com/en/as-spain-votes-what-could-change-for-europe/a-80035381?maca=en-rss-en-world-4025-rdf"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "victoria-election",
+      "new_storyline_name": "Victorian election",
+      "headline": "Labor loses Victoria after 12 years, and One Nation takes over a fifth of the vote",
+      "story": "The Coalition won majority government and Jess Wilson becomes premier. Labor leader Ben Carroll lost his own seat. The Greens won a record number of seats, and One Nation topped 20% of the primary vote but won few lower-house seats.",
+      "so_what": "Federal politicians stayed out of the campaign, but a swing this big in Australia's second-biggest state will be read in Canberra. One Nation's vote share shows the anger is real even where it does not turn into seats.",
+      "last_time": null,
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/1b93983680d0a1dc4de11aa15c776cd06740ab16/247_0_3996_3197/master/3996.jpg?width=140&quality=85&auto=format&fit=max&s=d1026482a1e9daba2cdead90e35d366f",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results"
+        },
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/australia-news/live/2026/nov/28/victorian-election-live-results-updates-premier-ben-carroll-jess-wilson-warren-pickering-2026-victoria-polls-votes-latest-news-ntwnfb"
+        }
+      ]
+    },
+    {
+      "storyline": "bangladesh-economy",
+      "new_storyline_name": null,
+      "headline": "A fresh US tariff hits Bangladesh just as garment orders start moving elsewhere",
+      "story": "The Daily Star reports a new US tariff on Bangladesh and 13 other countries. The garment association BGMEA says some work orders have already shifted to other countries. Factory owners and workers are also hoping for a return to normal after weeks of unrest.",
+      "so_what": "Garments are the export engine, so a tariff on top of sabotage and political risk makes buyers' choice to move orders easier. The details of the rate matter, and they are not yet in the reports I could see.",
+      "last_time": null,
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMU1XeG95MXVUVVNQTTZxMUJBTVhIRUp2d09EVnczck1OSmFZb1RUUFJsYjN4cENmQU92MVFEZkRMTVRQOUdiQkRUVTN2WnFKX2RjeC1taml0QmRUUGk0R1dLY3RMcEw4cm0yNGtXcGNjUWE4MUI1cDZSWGpKZVRzOXZVTkpkZUhPdG95LUJuUy1Rdm5LZWNTRkhEX1ZTRHpwQ2lmZ25R?oc=5"
+        },
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTzZsenZqbE0tSmJzYWw4OEdNMkZCaXgtRkg2dE5JRlV3alkteERHN2hhUWgyT0lsbElkREhxaVB1cUZGeXNOemtPNDFxQ1BwUWxZX0Rxc1RRNUtLT1hFUjlmbDZ0UTFRS2k4V2MxaDNhaDhUeE1iM3UweEZ0UzFxcGdHbTUwbldSd3cyNm13TkVuTnRtZ0FuUEduQzI0Rnk2RWJVWDNRd19EQ1JCZVE?oc=5"
+        },
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa28xMUtMZlBwSXFSVXlFdE55N2dabnlOdElueFBtbzk2TFdxcjhwTExzQmhFRnJoWFFFUFhHUnJZcG1LdEwtRzZPNnVVc0RsbWxPQzNoeGNCMjdFSWdBVE9xT0dBR2l2eFExWkFNcFptelpYUklSTW5sQ3l3VDdlVDRMQWNBRzYzQTNLUDJDdDFLclFXb1BnS2NZSDRvMkhET18wOTF1dU8wU1B5S3RXcVdnc2IwQnlNVVM0?oc=5"
+        }
+      ]
+    },
+    {
+      "storyline": "bangladesh-politics",
+      "new_storyline_name": null,
+      "headline": "Petrol bombs hit a Rajshahi power substation for a second day as Dhaka vows to hold the line",
+      "story": "Petrol bombs were thrown and shots fired at a Rajshahi substation for the second straight day, and crude bombs went off at seven places in Dhaka. A petrol bomb also hit the Sylhet home of BNP MP MA Malique. The home minister says police will thwart any attempt to destabilise the country, and Dhaka says Hasina will be arrested if she returns on 16 December.",
+      "so_what": "Attacks on power infrastructure and ruling-party homes are a step up from burning buses. The 16 December date is now the point everything is building toward.",
+      "last_time": {
+        "run_id": "2026-11-28-1000",
+        "text": "Last time the story was the count of 100 bomb blasts and Hasina's threat to walk across the border. Now the attacks have moved to a power substation and an MP's home."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "bdnews24",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TZUZ5S18wbmFxa19pRFVRSFRUME0tWV9VUjVYLTdaRmFmRkRWNVBuS05iNmtBR2lGM0pVYWdvemZWOXFmVG5mNzV"
+        },
+        {
+          "name": "bdnews24",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GOVhhTWVIM3dBWnZlOWo5N2NieVZHNHJvemZ2dkhWUmd5S0JyTWd6czdlckFkaHhFeWpkSFZpVHk2TGpPVUtSMkd"
+        }
+      ]
+    },
+    {
+      "storyline": "middle-east",
+      "new_storyline_name": null,
+      "headline": "Israel hits an MSF clinic in Gaza while Eisenkot struggles to form a government",
+      "story": "Two security guards were killed in an Israeli strike on an MSF clinic in Gaza City, which the charity says was well marked. Israel says they were Hamas members, and the WHO condemned the strike. Separately, Eisenkot's talks with Netanyahu on a unity government have stalled over a rotation deal.",
+      "so_what": "Strikes on aid sites keep hardening the international mood against Israel. At home, a stalled coalition means no clear decision-maker for any Gaza or Saudi-front policy.",
+      "last_time": {
+        "run_id": "2026-11-28-1000",
+        "text": "Last time allies were lining up behind Saudi Arabia against the Houthis. Now the focus is back on Gaza and on Israeli coalition politics."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f48/live/c26c94a0-eb21-11f1-99a1-253766e7ad8b.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/28/israel-unity-government-talks-stall-what-happens-now?traffic_source=rss"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Spain's result and OPEC+ today",
+    "text": "Watch whether PP and Vox reach a majority in Spain, and whether OPEC+ gives Iraq any room for 2027."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-11-21-0000-1",
+      "verdict": "open",
+      "text": "My take was not to pay up for a Hormuz risk premium. Brent is $90.84 and WTI $83.08 on the latest prices, which are last Friday's closes. That is far below the $100 line that would prove me wrong. It stays open until OPEC+ speaks."
+    }
+  ],
+  "heat": {
+    "spain-housing-strike": 7,
+    "victoria-election": 5,
+    "bangladesh-economy": 7,
+    "bangladesh-politics": 8,
+    "middle-east": 8,
+    "russia-ukraine": 8,
+    "oil-energy": 7,
+    "us-china": 5,
+    "taiwan": 4
+  }
+}
