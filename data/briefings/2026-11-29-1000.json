@@ -1,0 +1,164 @@
+{
+  "run_id": "2026-11-29-1000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "taiwan",
+    "new_storyline_name": null,
+    "headline": "Taiwan's ruling party has its best local result in a decade, and Beijing will not like it",
+    "story": "The DPP won 10 of the 22 mayor and county races, up from five in its bad 2022 showing, nearly doubling the places it controls. The KMT held the Taipei mayorships but lost a shock defeat in a central city. Taiwan's elections were run under a wave of Chinese cyberattacks and pressure.",
+    "so_what": "Local votes are mostly about local issues, but this one will be read as backing for Taipei's China line. Expect Beijing to answer with more pressure, not less.",
+    "last_time": {
+      "run_id": "2026-11-28-0000",
+      "text": "Yesterday we said a weak DPP result would be read in Beijing and Washington as a verdict on its China line. The result went the other way."
+    },
+    "money_angle": null,
+    "my_take": null,
+    "image": {
+      "url": "https://i.guim.co.uk/img/media/1f0eb7fd86d1d5b48750744f4d17758191b19de3/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=4f78362ca34c955940579c9c2a2263c6",
+      "credit": "The Guardian"
+    },
+    "sources": [
+      {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china"
+      },
+      {
+        "name": "Nikkei Asia",
+        "url": "https://asia.nikkei.com/politics/taiwan-s-kmt-holds-taipei-mayorships-suffers-shock-defeat-in-central-city"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "bangladesh-politics",
+      "new_storyline_name": null,
+      "headline": "Hasina says she will return on Dec 16, and Dhaka says it will arrest her",
+      "story": "Sheikh Hasina says she will fly in on December 16, or walk across the border if she is not allowed to. Dhaka says she will be arrested, and has deployed border guards across seven districts. Bomb-like objects were found at four sites in Meherpur, gunmen again fired on internet provider offices in Dhaka, and buses were torched in the capital.",
+      "so_what": "A date in the diary gives every side a reason to escalate before it. India's role is the open question, since Dhaka says its extradition talks are with Delhi, not with a convict.",
+      "last_time": {
+        "run_id": "2026-11-29-0000",
+        "text": "Last briefing: petrol bombs hit a Rajshahi substation for a second day. Now the violence has a deadline attached."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Deccan Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTHl5QW5zd0YwaWFDWUhkSFpNdHJzRDFTb0k0Q0FEdE5EdTBGaE5NcFdGMnBsTmVlQW1HMG13MlRVcWFGMXR6Ym1WaTRKWmhHdXY2SDJUZ281Rjg3eF9HdlJ4alotVjZrZkZ5RGZTMGZIczV5YTRzY0NtYUJkeUpKa3JKcll1SmthVjdLbWg4d3A3QkJ4bkxhaGRJRE9RVENDUjA5MUF2TnBGTkI0bjktZnlqTUEtaWQtUTJqS2ZkbDh3Yl9LeXR5WUVuWUo2UdIB0wFBVV95cUxOTmlkOW01Q2dRbTdFSGdoX0FOaXdnVjhRV0NnVnUtMFJuNVRVNUZGdHVodHRuZktEYXlNYS1CS1JxdlVpZDl2blY2a0RFWlVRRVJjdGpvRzNwdUdaUUlJekpFdDFTcUlPcHgxSUFpZnlacklIRWxXYzFjS2ZsZ3VMblJjSWdhZzVsYU1FdVZwLVVNZkgyd3p0QW9WV3p4dG5Hay1zdFRsajVZX0V3cWF3SGo3cHF6cFNxV1l5eGFUem9VSEpOZ0J0T09FUnhJMS1MSkZF?oc=5"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/nation/426031/four-bomb-like-objects-found-at-key-meherpur"
+        },
+        {
+          "name": "Deccan Herald",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPU1BkOHV6Zm5rZGZ6aTBMWG9zUjZRYldYUUtWcnB6QkxSMUI2SGZpRWVFbnF0dTFrOG41MUxFLUJEaE4tQmtJUnlmbDJLNkUxaGZZeFVBdXozdmcyRk9uazIwM3FkQjVFRy1TOC1lTXZuZjY5bUZxRWZGV0hQWDctZ0IwZDh0UEJJTlhhVGxVQ2RVLVE4WjN1UUxuRURWa3JQTHpsUU1oRDdjLW40MndxalpiUU1aUGlTSnA0VUZqMVJ3VHA2d0xTaVVRVEs?oc=5"
+        }
+      ]
+    },
+    {
+      "storyline": "middle-east",
+      "new_storyline_name": null,
+      "headline": "Italians killed in a Kuwait strike pull Europe closer to the Iran war",
+      "story": "Italy and Kuwait say an Iranian drone was involved in the strike that killed Italians in Kuwait. Tehran says the US and Israel may be looking to escalate, and points to Europe's role in the war. The fuel bill is also claiming casualties: Norse Atlantic has gone bankrupt and cancelled all flights.",
+      "so_what": "European deaths make it harder for Rome and others to stay on the sidelines. Airlines are the first visible victims of the Hormuz crisis, and weak carriers are next.",
+      "last_time": {
+        "run_id": "2026-11-29-0000",
+        "text": "Last briefing: Israel hit an MSF clinic in Gaza while Eisenkot struggled to form a government. Netanyahu has since offered Eisenkot a rotating premiership, and they meet Sunday."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation?traffic_source=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot"
+        }
+      ]
+    },
+    {
+      "storyline": "southeast-asia",
+      "new_storyline_name": null,
+      "headline": "Myanmar's army bombs a wedding and a market a week after the genocide ruling",
+      "story": "At least 30 people died in military airstrikes on Saturday. About 20 were killed at a wedding venue in Moe Bye district and others at a market in Mrauk-U. It comes a week after an international court found the state had committed genocide, and the junta has rejected the verdict.",
+      "so_what": "The ruling has not slowed the bombing. For Bangladesh it keeps the Rohingya question open: reparations claims and any return depend on a state that is defying the court.",
+      "last_time": null,
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/09efe8473a005868f646b3880c6d76b3420342c7/370_0_3280_2624/master/3280.jpg?width=140&quality=85&auto=format&fit=max&s=c57ca0ba3b727033489de0efdca362fe",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUnlsU0YwSDZKYjBSQkRXZllVSGdPQjBBaUNMZkgtRDAyRk8zbElRbmVfT05IV3psLXNBdVQzNzlQbzNqX1FuU3JMeFc2WUxjSDdjbXI0OFROOUNWQlZ5UnVjV0RBb2diUHJOLU9tREliQlJzVHIwaWNyTGdydENCTndqTkc1QVpfWUEzWktVa1dKVVZuai1PV0RfS2FxVmNVRTVJcERvc3dGeU9qVjYtUl9KWnRnVjZWVi1JaW5BeEdYVzF0bjJ5NF9sMEQ?oc=5"
+        }
+      ]
+    },
+    {
+      "storyline": "oil-energy",
+      "new_storyline_name": null,
+      "headline": "OPEC+ meets today, and Iraq is unlikely to get the higher quota it wants",
+      "story": "OPEC+ meets Sunday to set 2027 policy. Three sources told Reuters members have agreed in principle to leave policy alone, so Iraq's push for a higher ceiling looks set to fail. Brent was about $91 at Friday's close, with Houthi strikes on Saudi sites keeping supply nerves up.",
+      "so_what": "An unchanged policy keeps the market tied to Gulf attacks, not quotas. Higher fuel costs are already hitting airlines and Indonesia's fuel subsidies.",
+      "last_time": {
+        "run_id": "2026-11-28-1000",
+        "text": "We flagged this meeting yesterday, with Iraq pushing to pump more. Nothing has changed ahead of the talks."
+      },
+      "money_angle": "Brent $90.84 and WTI $83.08 at Friday's close. Markets reopen Monday.",
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/OPEC-Faces-Growing-Pressure-As-Iraq-Pushes-for-Higher-Quota.html"
+        },
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Energy/Crude-Oil/The-Oil-Glut-Everyone-Expected-Is-Looking-Increasingly-Elusive.html"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Spain's result and the Eisenkot-Netanyahu meeting",
+    "text": "Spain's vote count lands today and shows whether PP and Vox reach a majority. Eisenkot and Netanyahu also meet Sunday to test the rotation offer."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-11-21-0000-1",
+      "verdict": "open",
+      "text": "I said not to pay up for a Hormuz risk premium. Brent is $90.84 against $89.22 at the take, still well below the $100 line that would prove me wrong. Prices are Friday's closes, so the next real test is Monday's open after OPEC+ and the Kuwait strike."
+    }
+  ],
+  "heat": {
+    "taiwan": 6,
+    "bangladesh-politics": 8,
+    "middle-east": 8,
+    "southeast-asia": 5,
+    "oil-energy": 7,
+    "russia-ukraine": 7,
+    "spain-housing-strike": 7,
+    "victoria-election": 4,
+    "us-china": 5,
+    "bangladesh-economy": 6
+  }
+}
