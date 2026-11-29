@@ -1,0 +1,157 @@
+{
+  "run_id": "2026-11-30-0000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "bangladesh-politics",
+    "new_storyline_name": null,
+    "headline": "Two die in Awami League clashes near the Padma Bridge as Hasina's return plan stirs the streets",
+    "story": "Two people were killed in a clash between BNP and Awami League supporters in Shariatpur, near the Padma Bridge. One died from gunshot wounds on the way to Dhaka. Prothom Alo says bus services over the bridge have almost stopped, and Awami League supporters attacked a police station in Pabna with spears. Sheikh Hasina's party also says she may now cross by land, though one aide reportedly claims she has backtracked on the Dec 16 date.",
+    "so_what": "The Dec 16 date has become a flashpoint, and mixed signals from Hasina's camp make it harder for Dhaka to know what to prepare for. Disrupted transport on a key bridge hits trade and commuters too.",
+    "last_time": {
+      "run_id": "2026-11-29-1000",
+      "text": "Yesterday Hasina said she would return on Dec 16 and Dhaka said it would arrest her. Now there are deaths on the road, and her side is sending conflicting signals on how she will come."
+    },
+    "money_angle": null,
+    "my_take": null,
+    "image": {
+      "url": "https://media.prothomalo.com/prothomalo-english/2026-11-29/593i70aq/padma-bridge.avif",
+      "credit": "Prothom Alo"
+    },
+    "sources": [
+      {
+        "name": "Dhaka Tribune",
+        "url": "https://www.dhakatribune.com/bangladesh/426083/two-killed-in-bnp-al-clash-near-padma-bridge-in"
+      },
+      {
+        "name": "Prothom Alo",
+        "url": "https://en.prothomalo.com/bangladesh/local-news/fy0ejffauf"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/29/two-killed-in-bangladesh-violence-amid-tensions-over-hasinas-return-plan"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "middle-east",
+      "new_storyline_name": null,
+      "headline": "Netanyahu and Eisenkot meet to try a rotating prime ministership",
+      "story": "Caretaker PM Benjamin Netanyahu offered to let Gadi Eisenkot serve first in a rotation deal. The two met on Sunday, nearly three weeks after President Herzog asked Eisenkot to form a government. Pakistan also said it will send troops to Saudi Arabia to strengthen its defences against Houthi attacks.",
+      "so_what": "If Israel gets a unity government, the election deadlock ends, but it would still be led by the man Eisenkot ran against. Pakistan's move shows the Gulf is pulling in outside armies as the Houthi strikes continue.",
+      "last_time": {
+        "run_id": "2026-11-29-0000",
+        "text": "Eisenkot was struggling to form a government. Netanyahu has now made a concrete offer and the two have met."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks"
+        }
+      ]
+    },
+    {
+      "storyline": "ai-tech-power",
+      "new_storyline_name": null,
+      "headline": "Trump pushes Nvidia's board to bring back Jensen Huang as CEO",
+      "story": "The Guardian reports Trump pressured Nvidia's board to reinstall Jensen Huang as chief executive. It cites a calculation that this raised the president's personal wealth by about $15 million. The piece frames it as brazen, coming right after voters punished Republicans in the midterms over corruption fears.",
+      "so_what": "A president leaning on a company's board over who runs it blurs the line between politics and the AI industry. For investors, Nvidia now carries political risk as well as chip risk.",
+      "last_time": null,
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/2d3832750b4e0b3435ab9c1da113cb94cdd8b8cf/253_0_3293_2633/master/3293.jpg?width=140&quality=85&auto=format&fit=max&s=afab7a805ce8671e9f7c2bf8858fb64b",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/nov/29/trump-nvidia-corruption-concerns-jensen-huang"
+        }
+      ]
+    },
+    {
+      "storyline": "southeast-asia",
+      "new_storyline_name": null,
+      "headline": "Duterte goes on trial at the ICC today",
+      "story": "Rodrigo Duterte, 81, becomes the first Asian leader to stand trial at the International Criminal Court. He faces crimes against humanity charges over his 'war on drugs', which killed thousands. Families of victims in the Philippines say they are waiting for justice.",
+      "so_what": "It tests whether the ICC can hold a former head of state to account. It also keeps pressure on the Philippines' politics, where the Duterte family is still powerful.",
+      "last_time": null,
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/d876e405d879c692e26f165e93db79428b084124/691_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=bbd5c4ec64bdcb314e23d557ba797332",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/29/philippine-families-seek-justice-as-dutertes-icc-trial-to-open"
+        }
+      ]
+    },
+    {
+      "storyline": "bangladesh-economy",
+      "new_storyline_name": null,
+      "headline": "Bangladesh signs a five-year deal with Pakistan to trade food staples",
+      "story": "The state trading bodies of both countries signed a five-year agreement for government-to-government trade. It covers rice, wheat, sugar, edible oil, pulses and farm inputs. It was signed in Dhaka on Sunday.",
+      "so_what": "It gives Dhaka another source of staples at a time of price worries, and it deepens a tie with Pakistan that India watches closely. How much actually gets traded is the real test.",
+      "last_time": null,
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/foreign-affairs/426074/bangladesh-pakistan-sign-5-year-mou-to-boost"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/business/426088/bangladesh-pakistan-sign-5-year-mou-to-stabilize"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Spain's election result and Hasina's Dec 16 date",
+    "text": "Spain's count shows whether the right and Vox can govern. In Bangladesh, Jamaat rallies run Monday and the BNP rally moves to Naya Paltan on Tuesday."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-11-21-0000-1",
+      "verdict": "open",
+      "text": "I said not to pay up for a Hormuz risk premium. Brent is $90.84 against $89.22 at the take, still below the $100 line that would prove me wrong. Prices are still Friday's closes, so Monday's open is the next real test."
+    }
+  ],
+  "heat": {
+    "bangladesh-politics": 8,
+    "middle-east": 8,
+    "ai-tech-power": 5,
+    "southeast-asia": 5,
+    "bangladesh-economy": 6,
+    "russia-ukraine": 7,
+    "oil-energy": 6,
+    "spain-housing-strike": 7,
+    "taiwan": 5,
+    "us-china": 5,
+    "victoria-election": 3
+  }
+}
