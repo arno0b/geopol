@@ -1,0 +1,153 @@
+{
+  "run_id": "2026-11-30-1000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "spain-housing-strike",
+    "new_storyline_name": null,
+    "headline": "Spain swings right: Sánchez falls and the far right is set to enter government",
+    "story": "Sánchez called a snap election and lost. The conservative PP and the far-right Vox have cleared the 176 seats needed for a majority, ending his eight years in power. If Vox joins the cabinet, it would be the first time the far right has held office in Spain since Franco. Trump called the result 'great news'.",
+    "so_what": "Spain was one of the EU's loudest voices against Trump, and that voice is now gone. Housing was the issue that drove many voters, so watch what a PP-Vox government does about rents and the housing strikes.",
+    "last_time": {
+      "run_id": "2026-11-30-0000",
+      "text": "Last run we were watching the count to see whether the right and Vox could govern. They can: the majority is now confirmed."
+    },
+    "money_angle": null,
+    "my_take": null,
+    "image": {
+      "url": "https://i.guim.co.uk/img/media/f8e5f376ba2de951c645c78dbd9b006f646982a1/55_0_4988_3991/master/4988.jpg?width=140&quality=85&auto=format&fit=max&s=5f79412d4dfa737ff20896bbdf9dfd61",
+      "credit": "The Guardian"
+    },
+    "sources": [
+      {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/world/2026/nov/29/pedro-sanchezs-future-as-spains-pm-in-the-balance-as-rightwing-parties-on-cusp-of-victory"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-election-results-live-exit-polls-soon-as-sanchez-feijoo-in-pm-race"
+      },
+      {
+        "name": "NPR",
+        "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "bangladesh-politics",
+      "new_storyline_name": null,
+      "headline": "Awami League 'lockdown' brings deaths, arson and bomb blasts",
+      "story": "Two people were killed as clashes, arson and crude bomb blasts marked the Awami League's lockdown across several districts. Hundreds were arrested and security was tightened nationwide. Police say crude bombs have hit 120 locations and 107 vehicles have been torched in 22 days, with 80 arrests.",
+      "so_what": "The violence is now steady, not a one-off, and it is building toward Hasina's Dec 16 date. Each night of blasts makes the interim government's security job harder.",
+      "last_time": {
+        "run_id": "2026-11-30-0000",
+        "text": "Two people died in a clash near the Padma Bridge. The Awami League has now turned to a nationwide lockdown and the toll of attacks keeps climbing."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/politics/426117/two-killed-as-clashes-arson-blasts-mark-awami"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/crime/426114/crude-bomb-blasts-hit-120-locations-107-vehicles"
+        }
+      ]
+    },
+    {
+      "storyline": "middle-east",
+      "new_storyline_name": null,
+      "headline": "Houthis say they hit Saudi gas sites and Jeddah port",
+      "story": "The Houthis say they targeted Saudi gas facilities and the port of Jeddah. The Saudi-led coalition says it struck the Houthi-held Yemeni port of Ras Isa. It says the war could end 'tomorrow' if the Houthis accept its plan, but it will keep up military pressure, and Houthi forces are reported advancing towards Aden.",
+      "so_what": "Jeddah is Saudi Arabia's main Red Sea port, so hits there threaten shipping and energy, not just soldiers. Both sides are talking about talks while escalating, which usually means a longer fight.",
+      "last_time": {
+        "run_id": "2026-11-30-0000",
+        "text": "Pakistan said it will send troops to Saudi Arabia against Houthi attacks. The Houthis have now claimed strikes on Jeddah and Saudi gas sites."
+      },
+      "money_angle": "Brent is $90.84 on Friday's close, so markets have not yet priced in this week's strikes. Monday's open is the real test.",
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/383d/live/c25c24c0-ec30-11f1-8af5-9744093ca9e9.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/world/middle-east/426115/saudi-coalition-says-yemen-war-could-end"
+        }
+      ]
+    },
+    {
+      "storyline": "fed-rates-dollar",
+      "new_storyline_name": null,
+      "headline": "US regulators seize United Fidelity Bank, the seventh failure this year",
+      "story": "The OCC shut down United Fidelity Bank, a small regional lender with branches in four states and the US Virgin Islands. It is the biggest US bank failure since 2024 and the seventh of 2026. The regulator said the bank was in an 'unsafe or unsound condition'.",
+      "so_what": "One small bank is not a crisis. But seven failures in a year, with the stock market already well off its highs, is the kind of slow stress that can spread if rates stay high.",
+      "last_time": null,
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/044ac3b9da8e75923b106d83554d7b303ae462eb/375_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=40fa880987251a118335c7e6c4cf1727",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/nov/29/united-fidelity-bank-seized"
+        }
+      ]
+    },
+    {
+      "storyline": "victoria-election",
+      "new_storyline_name": null,
+      "headline": "Labor suffers a crushing defeat in a key Australian state",
+      "story": "The Daily Star reports Australia's ruling Labor has suffered a crushing defeat in a key state, which fits the Victorian election that was on the board. The headline is all the feed gives us for now, so the size of the swing and what it means for Albanese still need checking.",
+      "so_what": "A big state loss for the party that governs federally is a warning light for Canberra, whatever the local causes.",
+      "last_time": {
+        "run_id": "2026-11-30-0000",
+        "text": "Victoria was a low-heat watch item. A crushing result lifts it back up."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVWh0Zkd0OG1fWm42UjNONmVCZHUyLXNRakxsLW1ZakZGdFJtNUNGSHFhR05ORThmLWJOZWlqV1pPS0llSnBBZEdFSVdBZGtscTdsRmh5NHcwRWxyWDVUa0F1cjN6M193N2FfZFBWVWJhTkxOdl9zc3lneVRtMDFnck1Yb2NQNVJyb1MyQ2NmVWZkSFpkRjhldUlfTllpcU5QWVF6MDZKQ1FlWDR5amIw?oc=5"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Monday's market open and who forms Spain's cabinet",
+    "text": "Oil, gold and the dollar reopen after the weekend of Houthi strikes. In Madrid, watch whether PP offers Vox ministries or governs with its support from outside."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-11-21-0000-1",
+      "verdict": "open",
+      "text": "I said not to pay up for a Hormuz risk premium. Brent is still $90.84 (Friday's close) against $89.22 when I wrote it, under the $100 line that would prove me wrong. Houthi strikes on Jeddah are the new risk, so Monday's open matters."
+    }
+  ],
+  "heat": {
+    "spain-housing-strike": 8,
+    "bangladesh-politics": 8,
+    "middle-east": 8,
+    "fed-rates-dollar": 4,
+    "victoria-election": 5,
+    "oil-energy": 6,
+    "bangladesh-economy": 5,
+    "ai-tech-power": 4,
+    "southeast-asia": 4,
+    "russia-ukraine": 6,
+    "taiwan": 4,
+    "us-china": 5
+  }
+}
