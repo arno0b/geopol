@@ -1,0 +1,140 @@
+{
+  "run_id": "2026-12-01-0000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "oil-energy",
+    "new_storyline_name": null,
+    "headline": "OPEC+ splits as Iraq threatens to walk out over its quota",
+    "story": "OPEC+ kept its first-quarter 2027 output target unchanged on Sunday but could not agree on 2027 quotas based on each member's real capacity. Iraq, the group's second-largest producer, wants its capacity set at 5.9 million barrels a day and says third-party consultants undersold it. It has threatened to quit, following the UAE's example, if it does not get a bigger share.",
+    "so_what": "A cartel that cannot agree on who gets to pump what loses its grip on prices. If Iraq leaves or pumps freely, the glut risk grows just as Hormuz attacks keep a floor under oil.",
+    "last_time": {
+      "run_id": "2026-11-29-1000",
+      "text": "We were waiting on OPEC+ to speak. It has: no 2027 deal, and Iraq is now openly threatening to leave."
+    },
+    "money_angle": "Brent is about $88.8 and WTI $83.6, below the $100 October peaks. A real Iraqi exit would push the risk towards lower prices, while Hormuz and Houthi attacks push the other way. Expect swings, not a clear trend.",
+    "my_take": null,
+    "image": null,
+    "sources": [
+      {
+        "name": "OilPrice",
+        "url": "https://oilprice.com/Energy/Energy-General/OPEC-Deadlocked-as-Iraq-Demands-Higher-Oil-Production-Quota.html"
+      },
+      {
+        "name": "OilPrice",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Seeks-59-Million-Bpd-Oil-Production-Capacity-in-OPEC-Deals.html"
+      },
+      {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/business/live/2026/nov/30/stock-markets-worst-month-since-march-tech-stocks-nasdaq-ftse100-latest-news-updates"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "us-china",
+      "new_storyline_name": null,
+      "headline": "Kim Jong Un to make his first state visit to China",
+      "story": "Pyongyang and Beijing both confirmed that Kim will visit China at Xi Jinping's invitation, possibly as soon as Monday, by train. It would be his second meeting with Xi this year, after Xi went to Pyongyang in June. No date or city has been given, and there is fresh talk of a Trump-Kim meeting.",
+      "so_what": "Xi gets to show he holds the key to North Korea just as Washington is trying to open its own channel. Watch whether Beijing offers itself as the go-between.",
+      "last_time": {
+        "run_id": "2026-11-28-0000",
+        "text": "Last time on US-China, Washington announced a new round of tariffs. Now Beijing is playing the North Korea card."
+      },
+      "money_angle": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit"
+        }
+      ]
+    },
+    {
+      "storyline": "ai-tech-power",
+      "new_storyline_name": null,
+      "headline": "Nvidia's Huang faces three House panels over a suspected Chinese spy",
+      "story": "Jensen Huang, back as Nvidia CEO, is due before House committees this week, starting with the intelligence committee in private on Tuesday. Lawmakers want to know what he told a woman suspected of being a Chinese intelligence asset, and whether China got access to top US chips. They will also ask about the administration's push to reinstall him.",
+      "so_what": "This is now a national security question, not just a boardroom one. Any finding that chip secrets leaked would feed calls for tighter export rules.",
+      "last_time": {
+        "run_id": "2026-11-30-0000",
+        "text": "We reported Trump's push to bring Huang back. Now Congress gets to ask him about it."
+      },
+      "money_angle": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/8c8c538fc2e414a579156c63861303f004db46b4/277_0_2333_1867/master/2333.jpg?width=140&quality=85&auto=format&fit=max&s=54822fce3e5f561c2d36b47a87741eb4",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo"
+        }
+      ]
+    },
+    {
+      "storyline": "bangladesh-politics",
+      "new_storyline_name": null,
+      "headline": "Malaysia's PM calls off his Dhaka trip as Delhi stays silent on Hasina",
+      "story": "Anwar Ibrahim postponed a planned visit to Bangladesh, citing political violence and a fire at Muhammad Yunus's home. The Speaker says Dhaka has still had no reply from India on its request to return Sheikh Hasina. A commentator quoted in local media says her return with Indian help is no longer possible.",
+      "so_what": "A foreign leader cancelling is a sign the unrest is costing Dhaka credibility and trade deals. India's silence leaves the Dec 16 date unanswered.",
+      "last_time": {
+        "run_id": "2026-11-30-1000",
+        "text": "The Awami League lockdown brought deaths and bomb blasts. Now the violence is costing Dhaka diplomatic visits."
+      },
+      "money_angle": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/foreign-affairs/426176/speaker-bangladesh-yet-to-receive-india-s-reply"
+        },
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVGtfX1pERVBUUF91Vmw1d3R6YVdfd3ZOM1J1bkkzdFV6OUk5cDJNaFB0VVFTNjFTUDV1WWVRVnc1bDJFVnU4Tmp3a284NXRvcFhZTHd2T1BsM3Q2UlU5VVBXdng2enhIbF9QczF4NlRGcjN6RU5OaGxkdkxTV1pnamFhQVJteHVobTFnODVYRW1OMXQ2MTBRNVBrMW5sS0NyWFV3T1pjNFZwejBpeExESXpsUWZXcGdQaHQ4RzRfY2RyenQxU2JBUU9oV2hjRnJfSTNSSGlGQnlpSnhPRGVLS1NRQQ?oc=5"
+        },
+        {
+          "name": "The Edge Malaysia",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5UeU5oNl93UHN2WUc0R29IYlVMbDFMQXhMXzlZX3hfTTJTNHRYd2hLNW5ZWFV2Q1hqZC1PMkxuWS1DOFFGN3JwTTFwWXE5Nks2?oc=5"
+        }
+      ]
+    }
+  ],
+  "takes_review": [
+    {
+      "take_id": "2026-11-21-0000-1",
+      "verdict": "open",
+      "text": "I said not to pay up for a Hormuz risk premium. Brent is $88.78 against $89.22 at the take, well below the $100 line that would prove me wrong. Houthi strikes on Jeddah and Iraq's OPEC fight have not lifted it, so it holds. It stays open."
+    }
+  ],
+  "heat": {
+    "oil-energy": 7,
+    "us-china": 6,
+    "ai-tech-power": 5,
+    "bangladesh-politics": 8,
+    "middle-east": 7,
+    "spain-housing-strike": 6,
+    "russia-ukraine": 5,
+    "taiwan": 3,
+    "victoria-election": 3,
+    "fed-rates-dollar": 4
+  },
+  "watch": {
+    "title": "Huang on the Hill and Kim's train",
+    "text": "Huang's closed-door session is Tuesday. Also watch where Kim's train goes and whether Trump reacts."
+  }
+}
