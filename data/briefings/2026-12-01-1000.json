@@ -1,0 +1,135 @@
+{
+  "run_id": "2026-12-01-1000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "bangladesh-politics",
+    "new_storyline_name": null,
+    "headline": "Fire, blasts and blockades hit 22 districts as Dhaka braces for Hasina's Dec 16 date",
+    "story": "A train coach was torched in Jamalpur, a joint forces patrol was attacked in Gopalganj and highways were blocked across 22 districts. Police caught three men planning petrol-bomb attacks on river launches near Dhaka and recovered 22 unexploded bombs. Padma Bridge buses restart Tuesday as a 48-hour lockdown in Gopalganj ends, and police deny rumours that 41 SPs and 97 OCs plan to resign en masse.",
+    "so_what": "The unrest is now a pattern of small, steady attacks aimed at transport. The BNP, Jamaat and NCP are answering with a month-long 'Victory Festival' of rallies, so the streets will be crowded on both sides until Dec 16.",
+    "last_time": {
+      "run_id": "2026-12-01-0000",
+      "text": "Last run Malaysia's PM called off his Dhaka trip while Delhi stayed silent on Hasina. Since then the violence has spread and the government's rally season has begun."
+    },
+    "money_angle": null,
+    "my_take": null,
+    "image": null,
+    "sources": [
+      {
+        "name": "Dhaka Tribune",
+        "url": "https://www.dhakatribune.com/bangladesh/426232/flames-blasts-blockades-grip-22-districts"
+      },
+      {
+        "name": "Dhaka Tribune",
+        "url": "https://www.dhakatribune.com/bangladesh/426233/three-arrested-over-planned-petrol-bomb-attacks-on"
+      },
+      {
+        "name": "Dhaka Tribune",
+        "url": "https://www.dhakatribune.com/bangladesh/426237/padma-bridge-bus-services-to-21-districts-resume"
+      },
+      {
+        "name": "Dhaka Tribune",
+        "url": "https://www.dhakatribune.com/bangladesh/426235/bnp-set-to-launch-month-long-victory-festival-with"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "russia-ukraine",
+      "new_storyline_name": null,
+      "headline": "Estonia moves to close its Russian border crossings after an alleged sabotage plot",
+      "story": "Estonia says closing the crossings is crucial for national security after a Moscow-led sabotage attempt. Germany and Italy meanwhile told Kyiv they back it but fear its strikes in Libya and the Baltic could widen the war. Zelensky says Ukraine will compromise and Putin will not.",
+      "so_what": "Frontline NATO states are hardening while big EU capitals get nervous about escalation. That split is what Moscow will try to work on.",
+      "last_time": {
+        "run_id": "2026-11-28-1000",
+        "text": "Then the story was Kyiv's Black Sea ceasefire offer and Putin's new submarine. Now the risk is spilling to the Baltic and Libya, and Europe is split on how far to go."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/30/ukraine-says-it-is-ready-to-compromise-but-russias-putin-is-not"
+        }
+      ]
+    },
+    {
+      "storyline": "ai-tech-power",
+      "new_storyline_name": null,
+      "headline": "Anthropic says it has broken a quantum-proof encryption and delays its next model",
+      "story": "The Guardian understands Anthropic will announce it found a way to break a powerful form of encryption designed to resist future quantum computers. It is also delaying its next model by at least six weeks over safety risks. Details are thin and nothing is confirmed by the company yet.",
+      "so_what": "If it holds up, the 'safe against quantum' standards that banks and governments are moving to are less safe than assumed. A lab holding back its own model also shows how seriously the builders take the risk.",
+      "last_time": {
+        "run_id": "2026-12-01-0000",
+        "text": "Last run was Nvidia's Huang facing Congress over a suspected Chinese spy. This is a different angle on the same theme: who controls dangerous tech."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/3486cb82d2c381d9c49126061ec15341b15336de/21_0_3606_2885/master/3606.jpg?width=140&quality=85&auto=format&fit=max&s=61fb7e177866368b38f96051562be666",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers"
+        }
+      ]
+    },
+    {
+      "storyline": "ai-tech-power",
+      "new_storyline_name": null,
+      "headline": "Nvidia touts a new export control as Huang prepares for Congress",
+      "story": "Nvidia is promoting a new export control feature ahead of Huang's hearings this week over his affair with an alleged Chinese spy. The top House Democrat accuses Republicans of trying to bury the scandal, and officials have warned US firms about China risks.",
+      "so_what": "Nvidia is trying to show it can police where its chips go before lawmakers ask. The closed-door session is the first test.",
+      "last_time": {
+        "run_id": "2026-12-01-0000",
+        "text": "Last run said Huang faces three House panels. The first closed session is due now, and Nvidia has begun pre-empting it."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/30/nvidia-touts-new-export-control-as-huang-readies-for-us-congress-hearings"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Huang's closed door and Dec 16",
+    "text": "What leaks from Huang's session, and whether Bangladesh's rally season stays peaceful."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-11-21-0000-1",
+      "verdict": "open",
+      "text": "I said not to pay up for a Hormuz risk premium. Brent is $88.03 against $89.22 at the take, still well below the $100 line that would prove me wrong. It stays open."
+    }
+  ],
+  "heat": {
+    "bangladesh-politics": 8,
+    "russia-ukraine": 6,
+    "ai-tech-power": 6,
+    "oil-energy": 6,
+    "middle-east": 6,
+    "us-china": 5,
+    "spain-housing-strike": 4,
+    "taiwan": 3,
+    "fed-rates-dollar": 4
+  }
+}
