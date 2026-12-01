@@ -1,0 +1,192 @@
+{
+  "run_id": "2026-12-02-0000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "middle-east",
+    "new_storyline_name": null,
+    "headline": "Eisenkot says he has a coalition: Bennett and Lapid are in",
+    "story": "Al Jazeera reports that Gadi Eisenkot has reached a coalition deal with Naftali Bennett and Yair Lapid, the first sign that his bid to replace Netanyahu can work without the rotation offer. It is breaking news and the seat count and terms are not out yet. He has also spoken to Trump for the first time, about Iran. Around him the region is not calming: a UN report says it has reasonable grounds to believe Israel committed war crimes in Lebanon, which Israel calls false, and settlers burned churches near Ramallah, which even the US ambassador condemned.",
+    "so_what": "If the deal holds, Israel gets a government that is not led by Netanyahu for the first time in years. Eisenkot would take on a war footing, a UN legal fight and a settler problem from day one. Watch Iran policy first.",
+    "last_time": {
+      "run_id": "2026-11-30-0000",
+      "text": "Netanyahu offered Eisenkot the first turn in a rotation. Eisenkot has now gone round him and signed with Bennett and Lapid instead, according to Al Jazeera."
+    },
+    "money_angle": "Hormuz attacks are at a record and Brent is $89.84, up slightly on the last run. Markets are not pricing a wider war yet.",
+    "my_take": null,
+    "image": null,
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid?traffic_source=rss"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-speaks-with-trump-amid-push-to-form-government?traffic_source=rss"
+      },
+      {
+        "name": "NPR",
+        "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon"
+      },
+      {
+        "name": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "name": "Dhaka Tribune",
+        "url": "https://www.dhakatribune.com/world/middle-east/426282/with-attacks-in-the-strait-of-hormuz-at-record"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "russia-ukraine",
+      "new_storyline_name": null,
+      "headline": "Estonia shuts every Russian crossing for six months as Kyiv is hit in daylight",
+      "story": "Estonia has closed all its land crossings with Russia, calling it an asymmetric response to Moscow's sabotage attempts. The Kremlin promises 'political and diplomatic measures'. Russia also hit Kyiv in daytime, killing four people, after Zelensky ordered roads and bridges closed. NATO's Rutte says Russia is losing about 50,000 soldiers a month.",
+      "so_what": "The Baltic is turning from a warning into a real border dispute, and the next Russian move will tell us how far it will push back.",
+      "last_time": {
+        "run_id": "2026-12-01-1000",
+        "text": "Estonia had only said it would move to close the crossings. It has now done it, and Russia has answered with attacks on Ukrainian cities."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/c725f82c6e1b12f4811fa29c0def108b793739cd/714_0_6215_4972/master/6215.jpg?width=140&quality=85&auto=format&fit=max&s=c6ce87352b5dfe6422dfe6ff6a56242b",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "us-china",
+      "new_storyline_name": null,
+      "headline": "Kim reaches Beijing by armoured train and meets Xi",
+      "story": "Kim Jong Un arrived on Tuesday for his first state visit to China and held talks with Xi the same afternoon. The two discussed 'issues of common concern'. Analysts quoted by Al Jazeera think Pyongyang wants China's help to reopen talks with Washington.",
+      "so_what": "Beijing is positioning itself as the door to Kim, which gives it leverage over Trump before any Trump-Kim meeting.",
+      "last_time": {
+        "run_id": "2026-12-01-0000",
+        "text": "The visit was only a plan then. Kim is now in Beijing and has met Xi."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/bfcba895d8add97e57ded7214c33d8158295cfe5/1281_960_5357_4288/master/5357.jpg?width=140&quality=85&auto=format&fit=max&s=aa117c2bd79fc77410122b76bee0b4a1",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/1/why-is-north-koreas-kim-jong-un-visiting-china-now?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "bangladesh-politics",
+      "new_storyline_name": null,
+      "headline": "The BNP fills Naya Paltan as Tarique Rahman says Bangladesh will not be 'subservient'",
+      "story": "Dhaka Tribune says an estimated five lakh people gathered for the BNP's Victory Month rally, with flyovers closed and traffic jammed. Prime Minister Tarique Rahman told the crowd to protect sovereignty and said Awami League 'criminals' must be resisted, not just rejected. India's foreign ministry says Hasina's return is a matter between her and Dhaka, and Hasina says the Awami League will find a way if she is blocked. A masked man also set fire to ex-adviser Mahfuj Alam's Lakshmipur home.",
+      "so_what": "The rally season has started big and loud, and Delhi is declining to take sides ahead of Hasina's Dec 16 date. Arson against figures from the interim period keeps the street tense.",
+      "last_time": {
+        "run_id": "2026-12-01-1000",
+        "text": "We said the streets would be crowded on both sides until Dec 16. The first big BNP rally has now happened, and Delhi has made its first public comment on Hasina."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/dhaka/426302/bnp-rally-triggers-traffic-chaos-across-dhaka"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/426298/pm-launches-victory-month-celebrations-with-call"
+        },
+        {
+          "name": "Prothom Alo English",
+          "url": "https://en.prothomalo.com/bangladesh/ng6uu2qmrf"
+        },
+        {
+          "name": "The Hans India",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMXpVaDJIR2Z1SHd4UTlJSHN3Z0N1NVdheXBWY2ZnT1B2YUQ1NzVqVkZXVERuc2V1bHNDSU1vZEc0YWZqbzVmWEE3TkJQR2ZTRjk4d3VZZkRkR1N5VElpTEJpTjdJNkYyMmRfOVQ1SnMxaG1uYUVTMkl0dVJud1puVTNjc2RTSGxmWmNKd3BNU0hpekJpZ2k3S1JlRGRjUDRuMXhjdmJ2Q2twRWFaYWxrVWs3WHozYTlGdHBLeGRyYV96Z0tndnfSAcsBQVVfeXFMT3dLaEdWRnZpNk5IOExGVzIwRWlMSGNldHFmMWlrbWx3S1ZLTEVHV1o3TEJPTWsyekRMUnRNbWZMMV9QTG5kbmVNaFV3eE45dUYwa3JXa2pBdzkyYUNGZUhjVEtMOTMxOTRubEwtZWstMWJlV3gyeVhGcWYwTlY3cGwwX0pSSFo5SnBPV3pOTVVUODBzQml2X01tZkw3NnJsczlNYm1WTzRaVWhxU29oN3JNWndyZUFEeGR5THpaOVRBSzBpS0ZlSS1fSTg?oc=5"
+        },
+        {
+          "name": "bdnews24",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxaVJQemNPdFIzaGg2RE5nR0tRaTY1NUw0YTJ3REx5NnJKTWpyRlBWSDNzLWkzb25xV3NvWjlxTEp6eDlpZzA5WVFJbWRqMDF6M1ktQw?oc=5"
+        }
+      ]
+    },
+    {
+      "storyline": "ai-tech-power",
+      "new_storyline_name": null,
+      "headline": "Huang goes behind closed doors with Congress as Anthropic says it found a flaw in post-quantum encryption",
+      "story": "Nvidia's Jensen Huang faces House committees in closed sessions about a suspected Chinese spy and whether China got access to top US chips. Separately, Anthropic says it has found potential flaws in encryption designed to resist quantum computers, and is delaying its next model by at least six weeks. Anthropic says today's security systems are not affected.",
+      "so_what": "Chip export control is now a scandal as well as a policy fight. The encryption claim is unproven, but it would force a costly upgrade across the internet if it holds.",
+      "last_time": {
+        "run_id": "2026-12-01-1000",
+        "text": "Huang's hearing was still ahead and the Anthropic news was a Guardian report. Anthropic has now said it publicly, with the caveat that nothing breaks today."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/ceb80f0c98ca568192f20919fd57e8bd01d8d1da/0_0_4640_3712/master/4640.jpg?width=140&quality=85&auto=format&fit=max&s=939ad66dfdd24817212c20683824f6f8",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/01/first-thing-anthropic-delays-ai-development-for-six-weeks-after-encryption-breakthrough"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "What leaks from Huang's session and Eisenkot's seat count",
+    "text": "Look for the actual coalition numbers and who gets defence. Also Russia's answer to Estonia."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-11-21-0000-1",
+      "verdict": "open",
+      "text": "I said not to pay up for a Hormuz risk premium. Brent is $89.84 against $89.22 at the take, under the $100 line that would prove me wrong. Oilprice reports Iran stepping up tanker attacks and Rystad warns of a 5 million bpd glut in 2027, so the headline risk is up but the price is not. It stays open."
+    }
+  ],
+  "heat": {
+    "middle-east": 7,
+    "russia-ukraine": 7,
+    "us-china": 6,
+    "bangladesh-politics": 8,
+    "ai-tech-power": 6,
+    "oil-energy": 6,
+    "victoria-election": 2,
+    "spain-housing-strike": 4
+  }
+}
