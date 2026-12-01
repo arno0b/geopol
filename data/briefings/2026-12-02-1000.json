@@ -1,0 +1,166 @@
+{
+  "run_id": "2026-12-02-1000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "bangladesh-politics",
+    "new_storyline_name": null,
+    "headline": "Deaths, bombs and shut factories as Hasina vows to come home by land if she must",
+    "story": "Sheikh Hasina, sentenced to death in absentia, says she is ready to risk her life and cross into Bangladesh by land. Time reports six people killed in unrest over her planned return. Dhaka Tribune says buses, train carriages and bank branches were torched, and two Awami League activists died when their own crude bombs went off in Narsingdi. The Daily Star says 50 garment factories in Savar and Ashulia shut amid protests.",
+    "so_what": "Factory closures hit Bangladesh's biggest export earner, and the next two weeks of rallies and arson are the test of whether the Dec 16 date passes without a bigger clash.",
+    "last_time": {
+      "run_id": "2026-12-01-1000",
+      "text": "Yesterday (2026-12-01-1000) we covered arson and blockades across 22 districts and Delhi's silence. Since then the violence has turned deadly and reached the garment belt."
+    },
+    "money_angle": null,
+    "my_take": null,
+    "image": null,
+    "sources": [
+      {
+        "name": "Dhaka Tribune",
+        "url": "https://www.dhakatribune.com/bangladesh/426333/arson-crude-bomb-attacks-continue-across-country"
+      },
+      {
+        "name": "Dhaka Tribune",
+        "url": "https://www.dhakatribune.com/bangladesh/426329/two-awami-league-activists-killed-4-injured-in"
+      },
+      {
+        "name": "DW",
+        "url": "https://www.dw.com/en/will-exiled-sheikh-hasina-return-to-bangladesh-in-december/a-80098599?maca=en-rss-en-world-4025-rdf"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "oil-energy",
+      "new_storyline_name": null,
+      "headline": "Iran threatens Gulf pipelines and terminals, but Brent barely moves",
+      "story": "Iran's parliament speaker and chief negotiator, Qalibaf, said that if the US keeps blocking Iranian crude, no one else will export oil either. He named tankers, export terminals and pipelines, which would undercut any route that bypasses Hormuz. Analysts quoted by OilPrice still see Brent boxed between $87 and $97, because supply is ample and traders have got used to tanker fires.",
+      "so_what": "The market is pricing a lot of calm. A strike on a terminal rather than a ship would be a different kind of shock.",
+      "last_time": {
+        "run_id": "2026-12-02-0000",
+        "text": "On 2026-12-02-0000 we noted Iran stepping up tanker attacks while Brent held under $90. Brent is now $92.00, a little higher but still inside the range."
+      },
+      "money_angle": "Brent $92.00, WTI $86.33. Gold is near $3,632 after a third monthly fall, with the dollar near a 20-month high.",
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Threatens-Oil-Pipelines-and-Export-Terminals-Across-the-Gulf.html"
+        },
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Energy/Energy-General/Oil-Markets-Shrug-Off-Renewed-Military-Escalation-in-the-Strait-of-Hormuz.html"
+        },
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Metals/Commodities/Gold-Posts-a-Third-Straight-Monthly-Loss-as-a-December-Fed-Hike-Looms.html"
+        }
+      ]
+    },
+    {
+      "storyline": "middle-east",
+      "new_storyline_name": null,
+      "headline": "UN finds grounds for war crimes in Lebanon as settlers burn West Bank churches",
+      "story": "The UN human rights office says there are reasonable grounds to believe Israel committed war crimes and crimes against humanity in Lebanon since March, and that Hezbollah may also have committed war crimes. Israel calls the report biased. Separately, Israeli militants set fire to two churches and a monastery in the West Bank on the first day of Advent, and a US envoy called it 'disgusting'. A Houthi missile strike across the Saudi border reportedly killed 60 Yemeni soldiers, which is unconfirmed.",
+      "so_what": "Rare criticism from across Israel's own politics, and Italy weighing a boycott of settler goods, adds pressure just as Eisenkot tries to form a government.",
+      "last_time": {
+        "run_id": "2026-12-02-0000",
+        "text": "On 2026-12-02-0000 we covered Eisenkot's coalition deal with Bennett and Lapid. The fallout from settler violence and the UN report is the new pressure on whoever governs next."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e1e/live/9ff28f20-eda0-11f1-a094-5fdc692f3e33.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/01/israeli-militants-set-fire-churches-west-bank-acts-terrorism"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/01/houthi-strike-saudi-arabia-reportedly-kills-yemeni-soldiers"
+        }
+      ]
+    },
+    {
+      "storyline": "india",
+      "new_storyline_name": null,
+      "headline": "Modi wins a narrow vote to add 50% more MPs and redraw India's map",
+      "story": "India's lower house passed a package of three bills that will expand the number of MPs by 50% and redraw electoral boundaries, by 363 votes to 166. Modi's government had failed on an earlier attempt over fears of gerrymandering, and several opposition parties switched sides this time. The upper house must still approve it.",
+      "so_what": "Redrawn seats could shift power between the populous north and the south for a generation, so this is the biggest change to Indian politics in decades.",
+      "last_time": null,
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/84d86d85ba82b6ee3c3487a8f2763286a84aa454/57_0_3613_2890/master/3613.jpg?width=140&quality=85&auto=format&fit=max&s=1e48759bedaf7d15ca1aacdee5ff59cc",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/01/india-passes-bill-increase-number-mps-redraw-political-map-modi"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/world/south-asia/426322/india-lawmakers-vote-to-expand-parliament-redraw"
+        }
+      ]
+    },
+    {
+      "storyline": "spain-housing-strike",
+      "new_storyline_name": null,
+      "headline": "Spain's conservatives win, but need Vox to govern",
+      "story": "Feijóo's People's Party won Sunday's election and the outgoing prime minister conceded. It cannot form a majority without the anti-immigration party Vox, and the BBC says the two have a bumpy past. Feijóo promises to govern 'for all Spaniards'.",
+      "so_what": "The housing-strike movement lost at the ballot box, and Europe's right is watching whether a PP-Vox deal becomes a template.",
+      "last_time": {
+        "run_id": "2026-12-02-0000",
+        "text": "On 2026-12-02-0000 the housing strike heat was cooling. The election result is the political answer to it."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb79/live/42e241f0-eceb-11f1-bea7-dbdff43ac2cf.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Dec 16 and the Gulf terminals",
+    "text": "Whether Bangladesh's death toll and factory closures keep growing, and whether Iran's threat turns into a strike on a terminal."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-11-21-0000-1",
+      "verdict": "open",
+      "text": "I said not to pay up for a Hormuz risk premium. Brent is $92.00 against $89.22 at the take, up about 3% but well under the $100 line that would prove me wrong. Iran's new threat to terminals is the real test. It stays open."
+    }
+  ],
+  "heat": {
+    "bangladesh-politics": 9,
+    "oil-energy": 6,
+    "middle-east": 7,
+    "india": 5,
+    "spain-housing-strike": 4,
+    "west-bank-settlements": 5,
+    "russia-ukraine": 6,
+    "us-china": 5,
+    "ai-tech-power": 5
+  }
+}
