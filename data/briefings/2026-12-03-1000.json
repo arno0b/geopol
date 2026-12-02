@@ -1,0 +1,179 @@
+{
+  "run_id": "2026-12-03-1000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "middle-east",
+    "new_storyline_name": null,
+    "headline": "Iran vows to break the US blockade as it braces for street protests",
+    "story": "Iran's parliament speaker says Tehran will break the US naval blockade in Hormuz if talks stay stuck. At home, leaders fear protests around the anniversary of January's deadly uprising, with inflation running out of control and a 'no war, no peace' stalemate choking the economy. The Revolutionary Guards say two more tankers hit mines late Tuesday, after three the day before. Brent touched $96 in New York trading before closing at $93.",
+    "so_what": "Tehran is squeezed at home and loud abroad, which is when mistakes happen. Mines and a blockade that leaks keep oil jumpy even while the physical market looks fine.",
+    "last_time": {
+      "run_id": "2026-12-03-0000",
+      "text": "Last run the story was Iran slipping oil past the blockade by truck and ship. Now the focus is Tehran's threats and fear of unrest."
+    },
+    "money_angle": "Brent closed at $93.01 and WTI $87.44, gold $3,686, dollar index 104.8. Brent has been pulled up by mine strikes but keeps falling back below $100.",
+    "my_take": null,
+    "image": {
+      "url": "https://i.guim.co.uk/img/media/afef7b8b435c76b74523d92b1417f4b27298ee05/1000_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=d7c2c886aaa53b2157de19d51b7b6435",
+      "credit": "The Guardian"
+    },
+    "sources": [
+      {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/world/2026/dec/02/iran-leaders-us-naval-blockade-hormuz-anniversary-protests"
+      },
+      {
+        "name": "OilPrice",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Tops-96-as-Iran-Reports-Two-More-Tanker-Mine-Strikes.html"
+      },
+      {
+        "name": "OilPrice",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Is-Beating-the-US-Blockade-With-Trucks-LPG-and-Ship-Swaps.html"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "bangladesh-politics",
+      "new_storyline_name": null,
+      "headline": "Foreign visitors back away from Dhaka as Hasina's return plan keeps tension high",
+      "story": "A US under secretary's revised four-country tour now leaves Bangladesh out. Malaysia's prime minister has postponed his visit, citing political turmoil and the fire at Yunus's home. Dhaka says it has given Hasina no travel papers, while she says she may cross by land. A local outlet counts at least 17 dead in political clashes in November.",
+      "so_what": "Governments are quietly keeping their distance until after Dec 16. That costs Bangladesh investment talks and signals the risk is real.",
+      "last_time": {
+        "run_id": "2026-12-03-0000",
+        "text": "Last run Hasina said she may cross by land and arson attacks continued. Since then foreign visits have been dropped or delayed."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTUZEUVZiNGtaRVAyZFZITERaNGNKTy1sOUFzN2Y0eFhFaVM5NlY3cUxYVWRqNXRIdjZqYXpodENfVV9TQ01CVmtKelQxWnJadjNxekZKT3lKMS1CXzQzM0hLb19BTG5XMEJ0Zm9INUJWNmI5NGRCcXNKNDR0QnRReVpQTW1KYjBYSU1EeDluZHRlMWRvZ2UyUDQ5TUhZZldFNjRpRFZ4cHZhcWsyWHhqeVp0cC1pWjlZc3FvXzQ0UF9GSjhhYTNpRGRkaTQ1Vm02dUdF?oc=5"
+        },
+        {
+          "name": "bdnews24",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zeVVuUXg3SmU5aHlQdHZneU9EcmdaaW9uckRjTnJNNWpxc3dUWmxRV2xWZWdWVnNXVHh6T1NKZm94cVMzWkJHa3MwMkgtTTRORmlwNA?oc=5"
+        },
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVGtfX1pERVBUUF91Vmw1d3R6YVdfd3ZOM1J1bkkzdFV6OUk5cDJNaFB0VVFTNjFTUDV1WWVRVnc1bDJFVnU4Tmp3a284NXRvcFhZTHd2T1BsM3Q2UlU5VVBXdng2enhIbF9QczF4NlRGcjN6RU5OaGxkdkxTV1pnamFhQVJteHVobTFnODVYRW1OMXQ2MTBRNVBrMW5sS0NyWFV3T1pjNFZwejBpeExESXpsUWZXcGdQaHQ4RzRfY2RyenQxU2JBUU9oV2hjRnJfSTNSSGlGQnlpSnhPRGVLS1NRQQ?oc=5"
+        },
+        {
+          "name": "The Avenue Mail",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTW1pNHRwYVFuMEQ3LWlyeURDTnNFNUlwMlBqam0zanI2UHhFaThGQTFZdXJBUUpSVmZLdFBEOVNBX3o2MFd5TlpPdUFGWDJ4aTh1U1RERnJ5RkpzYWtpbV9zcXQzSURLbGE2QmV5cEJ4WkhSN0MyRjJXUzUyY29xbkxsMk9wV1VucHpaRGZuWnhBdUFheGRuS25kSQ?oc=5"
+        }
+      ]
+    },
+    {
+      "storyline": "russia-ukraine",
+      "new_storyline_name": null,
+      "headline": "Russian strikes kill 25 across Ukraine and damage Germany's embassy in Kyiv",
+      "story": "Officials say 25 people died in Russian attacks across Ukraine, and the German embassy in Kyiv was damaged. Zelensky called the drone strikes 'deliberate, brazen and vile terror'. At NATO, Rubio warned the war could spread to other countries. The US is discussing Poland's idea of shooting down Russian missiles over Ukraine, which needs all 32 members to agree.",
+      "so_what": "Hitting a NATO member's embassy raises the pressure on the missile-shootdown debate. Germany's earlier no is the obstacle.",
+      "last_time": {
+        "run_id": "2026-12-03-0000",
+        "text": "Last run NATO ministers were split on shooting down Russian missiles. Now a deadly day of strikes, including on a NATO state's embassy, adds pressure."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Energy/Energy-General/US-Weighs-Polish-Plan-to-Intercept-Russian-Missiles-Over-Ukraine.html"
+        }
+      ]
+    },
+    {
+      "storyline": "middle-east",
+      "new_storyline_name": null,
+      "headline": "Washington opens doors to Syria and Saudi Arabia while a UN report accuses Israel in Lebanon",
+      "story": "The Trump administration has cleared Syria to receive US military assistance, nearly two years after Assad fell. In the Senate, Democrats are days from a vote to block a civilian nuclear deal with Saudi Arabia. Separately, the UN human rights office says there are 'reasonable grounds to believe' Israel committed war crimes and crimes against humanity in Lebanon since March. France also took custody of a senior Assad adviser charged over the 2013 sarin attack.",
+      "so_what": "Washington is rewarding new partners fast, but Congress and the UN are pushing back. The Saudi vote shows how contested that approach is at home.",
+      "last_time": null,
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/2/trump-administration-clears-syria-to-receive-military-assistance?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/features/2026/12/2/why-are-democrats-seeking-to-block-trumps-nuclear-deal-with-saudi-arabia?traffic_source=rss"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/syria-general-assad-adviser-extradited-to-france-on-war-crime-charges/a-80123821?maca=en-rss-en-world-4025-rdf"
+        }
+      ]
+    },
+    {
+      "storyline": "ai-tech-power",
+      "new_storyline_name": null,
+      "headline": "Anthropic says its AI cracked an advanced form of encryption, and delays its next model",
+      "story": "Anthropic said one of its models broke an advanced form of encryption and that it will delay its latest model by at least six weeks to address safety issues. The Guardian says there is no need to panic. The result is a small crack in future internet security rather than a break of today's.",
+      "so_what": "Governments will read this as a reason for tighter AI controls, just as the Nvidia and chip fights heat up. UK ministers are already telling people to keep a second bank account in case of a cyber shutdown.",
+      "last_time": null,
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/8a0d769431cb7ce2879e4546962f114adb300b30/616_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=5163a3cc6242c4352aeb30745cfeada1",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/02/anthropic-encryption-ai"
+        },
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN0ZQQ1B4amEtMFd6am1PQlBYVEhTQ3A1YUpEeVN6clI3UTBWMGpzakRLbG9YM3JHNDJXU1Rfb1hkMldWbFFXajBaYTlRa1hiaWpmdjhMSUEyeG1aYzE1OXBHN1JGaFl6SkdHVm5BUmJGcmlzcmxiYXBsTWtNeDZPVTB4UW52eFZENTBxdnE5OUNLNnJVNmJ4bVFkdWoySDE4ZDlZSzJ6RFA0YWlTd21z?oc=5"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Saudi nuclear vote and Iran protests",
+    "text": "The Senate vote on blocking the Saudi nuclear deal in the coming days, and any street protests in Iran."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-11-21-0000-1",
+      "verdict": "open",
+      "text": "I said not to pay up for a Hormuz risk premium. Brent closed at $93.01 against $89.22 at the take, up about 4%, and still under the $100 line that would prove me wrong. Mine strikes keep testing it, so it stays open."
+    }
+  ],
+  "heat": {
+    "middle-east": 7,
+    "oil-energy": 6,
+    "bangladesh-politics": 9,
+    "russia-ukraine": 7,
+    "ai-tech-power": 5,
+    "us-china": 6,
+    "west-bank-settlements": 4,
+    "india": 3,
+    "taiwan": 2
+  }
+}
