@@ -1,0 +1,188 @@
+{
+  "run_id": "2026-12-03-0000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "us-china",
+    "new_storyline_name": null,
+    "headline": "Space weapon, chip scandal and a red carpet for Kim: Washington and Beijing both play rough",
+    "story": "The Pentagon says China tested a new space-based weapon and is building others that threaten US interests. In Congress, Nvidia's Jensen Huang faced nearly 12 hours of closed-door questions over a suspected China spy affair; a top Republican accused him of 'wilful blindness' while he denied sharing secrets. The US also issued a rare warning about the risks of doing business in China, even as Trump praises Xi. Meanwhile Xi gave Kim Jong Un a lavish state welcome and pledged closer ties.",
+    "so_what": "The tech and security fight is hardening on every front at once: chips, space, business risk. Beijing is also showing it can hold the North Korea card, which Trump wants. Expect more pressure on Nvidia's China sales.",
+    "last_time": {
+      "run_id": "2026-12-02-0000",
+      "text": "Heat on US–China was already active but quiet. Since then the Pentagon space-weapon claim, the Huang hearing and the business-risk warning have all landed."
+    },
+    "money_angle": "Nvidia is the stock to watch. The S&P 500 is 7,404 and the Nikkei 60,633 (Dec 2 close), both well above where they were in the November AI selloff.",
+    "my_take": null,
+    "image": {
+      "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae7e/live/b483fd50-edf7-11f1-a33e-c34faf513a6e.jpg",
+      "credit": "BBC"
+    },
+    "sources": [
+      {
+        "name": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do"
+      },
+      {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair"
+      },
+      {
+        "name": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o"
+      },
+      {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/world/2026/dec/02/xi-has-rolled-out-the-red-carpet-for-kim-jong-un-its-a-signal-to-both-trump-and-putin"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "bangladesh-politics",
+      "new_storyline_name": null,
+      "headline": "Hasina says she may cross by land as arson continues and the election commission sets its calendar",
+      "story": "Sheikh Hasina says she is ready to risk death and may cross into Bangladesh by land. Time reports six killed in the unrest around her planned return. The Daily Star counts 14 arson attacks in Dhaka and eight districts, six men were held near Dhaka airport station for alleged sabotage, and railway signalling machines were burned in Akhaura. Police say 11,772 Awami League activists were arrested in November. The election commission meets Jamaat on Dec 6 and the BNP on Dec 8 and will announce local polls next week, with the first phase on Jan 21.",
+      "so_what": "The state is arresting at scale while attackers target rail and banks. Ordinary politics is carrying on in parallel, which shows the government wants Dec 16 to look routine.",
+      "last_time": {
+        "run_id": "2026-12-02-1000",
+        "text": "Last run Hasina vowed to come home and 50 garment factories shut. Since then the attacks have continued and the election commission has set dates for talks."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://media.prothomalo.com/prothomalo-english/2026-12-02/z6vq9sa7/Petrol-Bomb-Attack.avif",
+        "credit": "Prothom Alo"
+      },
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/426422/six-detained-while-attempting-sabotage-near-dhaka"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/nation/426404/three-railway-signalling-machines-set-ablaze-in"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/election/426410/ec-to-announce-up-polls-schedule-next-week"
+        },
+        {
+          "name": "Prothom Alo",
+          "url": "https://en.prothomalo.com/bangladesh/politics/jq059evddd"
+        }
+      ]
+    },
+    {
+      "storyline": "oil-energy",
+      "new_storyline_name": null,
+      "headline": "Brent climbs toward $96 as mines hit three more tankers and Iran finds ways round the blockade",
+      "story": "OilPrice says tankers keep hitting Iranian mines in Hormuz, with three struck on Tuesday, and Brent has risen for a few days. The Wall Street Journal reports Iran is beating the US blockade by trucking oil into Iraq, shipping LPG to Asia and swapping ships. Brent is now $96.20 and WTI $87.73.",
+      "so_what": "The blockade is leaky, which weakens Washington's leverage, while mines keep the risk premium alive. $100 is the next line the market will test.",
+      "last_time": {
+        "run_id": "2026-12-02-1000",
+        "text": "Last run Iran threatened Gulf terminals and Brent was $92.00. It is now about $4 higher."
+      },
+      "money_angle": "Brent $96.20, WTI $87.73, gold $3,663 and the dollar index 104.7.",
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Climb-as-Iran-Intensifies-Threats-to-Gulf-Oil-Exports.html"
+        },
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Is-Beating-the-US-Blockade-With-Trucks-LPG-and-Ship-Swaps.html"
+        }
+      ]
+    },
+    {
+      "storyline": "russia-ukraine",
+      "new_storyline_name": null,
+      "headline": "NATO ministers split on shooting down Russian missiles as Kharkiv bus station is hit",
+      "story": "At NATO's foreign ministers' meeting, Rubio said the risk of the war spreading has grown in an alarming way and showed some understanding for Poland's call to shoot down Russian missiles heading for NATO airspace. Germany rejected the idea. A Russian strike on a bus station in Kharkiv killed at least six, after Russia said it downed 852 Ukrainian drones overnight. Britain is sanctioning Russia's answer to Starlink.",
+      "so_what": "The air war is getting bigger on both sides, and the alliance has not agreed what to do if missiles come near its borders. Berlin's no is the part to watch.",
+      "last_time": {
+        "run_id": "2026-12-02-0000",
+        "text": "Last time Estonia had shut its Russian crossings. Now the question has moved from borders to whether NATO will shoot down missiles."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/25d9b1d9552b63c8086aca7f5f9dfc6575554edb/915_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=3ce4797eba10523d44ee81a628ff310f",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/2/rubio-warns-of-growing-russia-ukraine-war-spillover-threats?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack?traffic_source=rss"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o"
+        }
+      ]
+    },
+    {
+      "storyline": "west-bank-settlements",
+      "new_storyline_name": null,
+      "headline": "Israel launches an operation against six settlements after the church arson",
+      "story": "Israeli forces began an operation targeting six settlements described as flashpoints of violence, a day after settlers set fire to two Christian churches, leaving 'holy war' graffiti. A US envoy called the attacks disgusting. Separately, the Israeli president has proposed talks to end Netanyahu's trial, and Netanyahu has made a unity appeal to rival Eisenkot.",
+      "so_what": "A rare crackdown on settlers, prompted by US and church pressure, shows how costly the attacks have become politically. Whether it lasts depends on who forms the next government.",
+      "last_time": {
+        "run_id": "2026-12-02-1000",
+        "text": "Last run settlers had burned the churches and the US ambassador condemned it. Since then Israel has acted against some settlements."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a97/live/6a8e8c40-ed8b-11f1-97fd-45a1fb62e199.png",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/2/israeli-forces-launch-operation-targeting-six-illegal-west-bank-settlements?traffic_source=rss"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmn907005893o"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Brent at $100 and Dec 6–8 election talks",
+    "text": "Whether Brent breaks the $100 line that would prove my oil take wrong, and what the Bangladesh election commission hears from Jamaat and the BNP."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-11-21-0000-1",
+      "verdict": "open",
+      "text": "I said not to pay up for a Hormuz risk premium. Brent is $96.20 against $89.22 at the take, up about 8% and getting close to the $100 line that would prove me wrong. Daily mine strikes are the test, so it stays open."
+    },
+    {
+      "take_id": "2026-11-21-1000-1",
+      "verdict": "mixed",
+      "text": "I said not to buy the AI drop in one go. The S&P 500 is 7,404 against 6,910 at the take, so a lump-sum buyer would have done well, but the Huang hearing shows the policy risk has not gone away. Mixed."
+    }
+  ],
+  "heat": {
+    "us-china": 7,
+    "bangladesh-politics": 9,
+    "oil-energy": 7,
+    "russia-ukraine": 7,
+    "west-bank-settlements": 5,
+    "middle-east": 6,
+    "india": 4,
+    "ai-tech-power": 5
+  }
+}
