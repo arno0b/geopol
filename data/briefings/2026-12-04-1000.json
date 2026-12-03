@@ -1,0 +1,179 @@
+{
+  "run_id": "2026-12-04-1000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "us-china",
+    "new_storyline_name": null,
+    "headline": "Huang in the Senate: chips were smuggled to China, and both parties want answers",
+    "story": "Nvidia's Jensen Huang faced his first public grilling from senators and acknowledged that AI chips have been smuggled into China. He apologised for his affair with an alleged Chinese spy but dodged questions on security risks. Republicans and Democrats both attacked him: Elizabeth Warren said he 'lied to Congress', and Chuck Schumer promised more investigations.",
+    "so_what": "This is no longer a partisan fight. Tighter chip-export enforcement is now likely, and that puts a slice of Nvidia's China business, and the AI trade built on it, at risk.",
+    "last_time": {
+      "run_id": "2026-12-04-0000",
+      "text": "Huang had given his closed-door answers and said he 'did not see clearly' China's risks. Now he has been questioned in public and has admitted the smuggling."
+    },
+    "money_angle": "The S&P 500 closed at 7,406 and the Nikkei at 61,610, both near highs. Nvidia is the stock to watch if export rules tighten.",
+    "my_take": null,
+    "image": {
+      "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
+      "credit": "BBC"
+    },
+    "sources": [
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways?traffic_source=rss"
+      },
+      {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "bangladesh-politics",
+      "new_storyline_name": null,
+      "headline": "Hasina vows to return by Dec 31 'by any means' as factories sack workers and bomb parts flow in",
+      "story": "Sheikh Hasina says she will be back by 31 December, and the BNP government says it is standing firm. A security official says bomb-making materials are entering Bangladesh across its borders. In the garment belt, about 2,000 workers at 21 factories in Savar-Ashulia and Gazipur have been sacked or suspended since the wage protests ended. Separately, a soldier was killed and six are missing after a clash with armed groups in Bandarban.",
+      "so_what": "The standoff is now a three-week countdown, and the sacked garment workers are a ready source of fresh unrest. Watch the border and the factories, not only Dhaka.",
+      "last_time": {
+        "run_id": "2026-12-04-0000",
+        "text": "The return window had widened to Dec 16–31 with a secret route. Hasina has now pinned Dec 31 and Dhaka says it will not budge."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Daily Voice of Asia",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYTlLTGJBVFZnbmFtbW5LbjRrZGFpMVRhc1AtaEppY25lZEZjV2ZHSURGWXkyTllsOWlnY1h1U29GeFNJX1MyMkxBaUZnSDlOZXBTSjBRcnNfT1NVRU1zLTZNb09hTVppUmIzeExkdmw2Z2JwWndnYmEtTVNadmpBMl9JLXZWalg0Ukt2d19qWURLSDZyZWktcnI2WnZKVUVzMlNKdWRNbTJ1UGRwamRHWTFsc1U1Zw?oc=5"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/426577/where-are-bomb-making-materials-coming-from"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/business/426576/post-protest-layoffs-raise-fears-of-fresh-rmg"
+        },
+        {
+          "name": "bdnews24",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Ta3dLY1pRTS1nZ1pmR2psUW82NGNoTjdYRlQxLUNUbVJQSjVMNHU2T05iTklvX3lYRFJmYldBLUt3aU0zVHpXY1JWZVJmWUlSNjltMg?oc=5"
+        }
+      ]
+    },
+    {
+      "storyline": "russia-ukraine",
+      "new_storyline_name": null,
+      "headline": "Kyiv bombed a third day running, while Moscow stages a row over a fake call",
+      "story": "Russia struck the Oasis shopping centre in Kyiv without an air raid warning, part of a third straight day of attacks that overwhelmed air defences. Separately, Moscow summoned the British and French ambassadors over a 'transcript' of a supposed Burnham–Macron call about taking Kaliningrad. Both countries say it is fake, but Russian state media ran it widely.",
+      "so_what": "The fake call gives the Kremlin a story that Britain and France are plotting against it, which it can use to justify more escalation. Meanwhile the real strikes keep the pressure on the NATO shootdown debate.",
+      "last_time": {
+        "run_id": "2026-12-04-0000",
+        "text": "Kyiv was overwhelmed by drones and embassies were damaged. Strikes have continued, and Moscow has added a diplomatic row."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/03/russia-transcript-uk-france-ukraine"
+        }
+      ]
+    },
+    {
+      "storyline": "ai-tech-power",
+      "new_storyline_name": null,
+      "headline": "NSA and the big AI labs urge a rush to new encryption, and Bitcoin drops 14%",
+      "story": "Amazon, Anthropic, Apple, Google, Microsoft, OpenAI and others backed a US push for organisations to move to post-quantum encryption as fast as they can, after an NSA alert about recent AI discoveries. Nobody has said what set it off, and Cloudflare's CEO said only 'it's a big deal'. Bitcoin fell almost 14% on fears it will need stronger encryption, and is about $54,000.",
+      "so_what": "If code-breaking is nearer than thought, governments and banks face a costly upgrade race, and the first to fix their systems gain an edge. The details are still secret, so treat the market move as nerves.",
+      "last_time": null,
+      "money_angle": "Bitcoin $53,981 after a near 14% drop. Not a call on its own: the cause is unconfirmed.",
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/feb55202ad76bc2a8266dfe3008a8212d042508d/1925_0_4375_3500/master/4375.jpg?width=140&quality=85&auto=format&fit=max&s=f2ae1af45447a1d51c215a7cb30ae1fb",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Energy/Energy-General/Energy-Industry-Faces-a-Costly-Encryption-Reset-After-NSAs-AI-Warning.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings?traffic_source=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/news/video/2026/dec/03/has-ai-cracked-encryption-the-latest"
+        }
+      ]
+    },
+    {
+      "storyline": "middle-east",
+      "new_storyline_name": null,
+      "headline": "Houthis hit Saudi bases, a Gaza force gets a date and Lebanon's army faces Hezbollah",
+      "story": "Syria says its naval chief was killed in a Houthi strike during a Saudi exercise, and the Houthis say they attacked two Saudi bases. The US says 500 international troops will deploy to Israeli-held Gaza within two months with a vague mandate to 'facilitate demilitarisation'. In Lebanon, Hezbollah supporters are protesting after the army seized an explosives shipment, in the country's worst civil confrontation in almost 20 years.",
+      "so_what": "A Houthi attack on Saudi soil widens the Iran-era conflict to the Gulf, while Gaza's force and Lebanon's arms fight both depend on armed groups agreeing to disarm, which they have not.",
+      "last_time": {
+        "run_id": "2026-12-04-0000",
+        "text": "The story was Israel's opposition splitting. Now it has moved to the Gulf, Gaza and Lebanon."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd73/live/433764a0-ef4d-11f1-8981-7532b4bad465.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months?traffic_source=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/03/lebanon-government-hezbollah-clashes-arms-shipment-israel"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Huang follow-up and chip rules",
+    "text": "Schumer promised more investigations. Watch for any export-rule change or Commerce action aimed at Nvidia."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-11-21-0000-1",
+      "verdict": "open",
+      "text": "I said not to pay up for a Hormuz risk premium. Brent is $90.15 against $89.22 at the take, about 1% higher and well under the $100 line that would prove me wrong. Still open."
+    }
+  ],
+  "heat": {
+    "us-china": 7,
+    "bangladesh-politics": 7,
+    "russia-ukraine": 8,
+    "ai-tech-power": 7,
+    "middle-east": 7,
+    "oil-energy": 4,
+    "taiwan": 2
+  }
+}
