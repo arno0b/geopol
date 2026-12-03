@@ -1,0 +1,151 @@
+{
+  "run_id": "2026-12-04-0000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "bangladesh-politics",
+    "new_storyline_name": null,
+    "headline": "Hasina's return slips, but her camp says it is still coming by Dec 31",
+    "story": "Sheikh Hasina's aide says her return is 'inevitable' but the date could now be any day between 16 and 31 December, or even earlier, and the route is being kept secret over sabotage fears. Dhaka's interim government says she will be arrested on arrival, and one minister said her execution would be shown live. Reports also say she has no travel papers, and 120 border guard platoons are now deployed in Dhaka and six other districts. A rights group counts at least 17 killed in political violence in November.",
+    "so_what": "A secret date keeps Dhaka on edge for weeks, not days, and that hurts the garment factories and investor nerves. Foreign leaders are backing off too: Malaysia's PM postponed a visit and Bangladesh was dropped from a senior US official's trip.",
+    "last_time": {
+      "run_id": "2026-12-03-1000",
+      "text": "Foreign visitors were already backing away from Dhaka. Now the return date has slipped and the Dec 31 deadline replaces Dec 16."
+    },
+    "money_angle": null,
+    "my_take": null,
+    "image": null,
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/3/sheikh-hasina-says-return-to-bangladesh-could-be-delayed?traffic_source=rss"
+      },
+      {
+        "name": "The Daily Star",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTUZEUVZiNGtaRVAyZFZITERaNGNKTy1sOUFzN2Y0eFhFaVM5NlY3cUxYVWRqNXRIdjZqYXpodENfVV9TQ01CVmtKelQxWnJadjNxekZKT3lKMS1CXzQzM0hLb19BTG5XMEJ0Zm9INUJWNmI5NGRCcXNKNDR0QnRReVpQTW1KYjBYSU1EeDluZHRlMWRvZ2UyUDQ5TUhZZldFNjRpRFZ4cHZhcWsyWHhqeVp0cC1pWjlZc3FvXzQ0UF9GSjhhYTNpRGRkaTQ1Vm02dUdF?oc=5"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "us-china",
+      "new_storyline_name": null,
+      "headline": "Huang goes public: 'I did not see clearly' China's risks",
+      "story": "Nvidia's Jensen Huang told Congress he does not believe he gave sensitive information to an alleged Chinese spy, and said he 'did not see clearly' the geopolitical risks. Republicans called him evasive after about 12 hours of closed-door questions and accused him of 'wilful blindness'. A lawmaker says the suspected spy, Alice Huang, once asked him for a job at Nvidia.",
+      "so_what": "The hearing keeps chip-export rules and China exposure a live risk for the AI trade.",
+      "last_time": {
+        "run_id": "2026-12-03-0000",
+        "text": "Huang had just faced nearly 12 hours of closed-door questions. Now he has answered in public."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa1/live/afee4db0-eea9-11f1-82d5-51079f518ba6.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "russia-ukraine",
+      "new_storyline_name": null,
+      "headline": "Kyiv is overwhelmed by drones as Rubio warns the war could spill over",
+      "story": "Russia hit a shopping centre in Kyiv as drones and missiles overwhelmed air defences. Germany's defence minister warned the attacks 'have potential to escalate' after German and British embassies in the city were damaged. At a NATO meeting in Brussels, Marco Rubio said the war could spread to other countries.",
+      "so_what": "Allies are now openly worried about hostile acts on NATO soil, which raises the odds of a harder European response.",
+      "last_time": {
+        "run_id": "2026-12-03-1000",
+        "text": "Strikes killed 25 and damaged Germany's embassy. Now the UK embassy is hit too and the US is warning of spillover."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries"
+        }
+      ]
+    },
+    {
+      "storyline": "oil-energy",
+      "new_storyline_name": null,
+      "headline": "Iran calls the US blockade 'worse than war' as Brent holds in the low $90s",
+      "story": "Iran's parliament speaker says the US naval blockade is worse than conventional war, and Tehran is looking to regional trade ties to get round it. Iranian media report tankers hitting mines in Hormuz daily. Even so, Brent is about $91 and WTI about $86, a little lower on the day.",
+      "so_what": "Traders still don't believe physical supply is really short. That can change fast if mine strikes start to cut flows.",
+      "last_time": {
+        "run_id": "2026-12-03-0000",
+        "text": "Brent was near $96 as mines hit three more tankers. It has since eased back."
+      },
+      "money_angle": "Brent $91.29, down from the $96 touch earlier this week.",
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/3/can-iran-break-the-us-economic-blockade-using-the-regional-eco-group?traffic_source=rss"
+        },
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Edge-Lower-Despite-Mounting-Middle-East-Supply-Risks.html"
+        }
+      ]
+    },
+    {
+      "storyline": "middle-east",
+      "new_storyline_name": null,
+      "headline": "Israel's opposition splits as six MPs break from Bennett",
+      "story": "Six Israeli MPs have left Naftali Bennett's party to keep talking with Gadi Eisenkot, after Bennett threatened to veto a new minority government. That leaves Eisenkot with fewer ways to build a coalition to unseat Netanyahu. Separately, Israeli troops demolished six settler outposts in the West Bank.",
+      "so_what": "A divided opposition makes a change of government less likely and keeps Netanyahu's war and Gaza policy in place.",
+      "last_time": {
+        "run_id": "2026-12-03-1000",
+        "text": "Washington was opening doors to Syria and Saudi Arabia. The story has now moved inside Israel."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/3/bennetts-party-dumps-him-what-it-means-for-eisenkot-israel-govt-talks?traffic_source=rss"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Dec 12 Dhaka march",
+    "text": "The NCP's anti-hegemony march lands inside Hasina's return window."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-11-21-0000-1",
+      "verdict": "open",
+      "text": "I said not to pay up for a Hormuz risk premium. Brent is $91.29 against $89.22 at the take, up about 2% and well under the $100 line that would prove me wrong. Mines keep hitting tankers, so it stays open."
+    }
+  ],
+  "heat": {
+    "bangladesh-politics": 7,
+    "us-china": 6,
+    "russia-ukraine": 8,
+    "oil-energy": 5,
+    "middle-east": 6,
+    "taiwan": 2
+  }
+}
