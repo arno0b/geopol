@@ -1,0 +1,177 @@
+{
+  "run_id": "2026-12-05-1000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "fed-rates-dollar",
+    "new_storyline_name": null,
+    "headline": "US jobs shrink by 6,000 just as the AI trade wobbles",
+    "story": "The US economy lost 6,000 jobs in November. Economists had expected a gain of 90,000. It lands just before the Fed's rate decision, and on the same day Nvidia and the wider US market slid on AI worries. Trump, meanwhile, defended Jensen Huang and called chips 'the most powerful weapon in the world'.",
+    "so_what": "Weak jobs usually mean rate cuts, but with oil near $90 and a war-driven energy shock, the Fed has less room than the data suggests. A weak economy plus a shaky AI market is a harder mix for share prices than either alone.",
+    "last_time": {
+      "run_id": "2026-12-05-0000",
+      "text": "The OECD had named an AI-driven market crash plus the Middle East energy shock as the main threat to growth. Now the jobs data adds a real-economy crack."
+    },
+    "money_angle": "The S&P 500 closed at 7,297, down from about 7,406 at the last briefing. Bitcoin is near $47,850 and gold is $3,820.",
+    "my_take": null,
+    "image": {
+      "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6acd/live/cdb15520-efeb-11f1-94e8-f5fc2bd6120d.jpg",
+      "credit": "BBC"
+    },
+    "sources": [
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "middle-east",
+      "new_storyline_name": null,
+      "headline": "Iran claims three more mined tankers, Hezbollah takes to the streets, and Israel's Eisenkot races the clock",
+      "story": "Iran's Revolutionary Guards say three more tankers hit mines in Hormuz overnight. OilPrice notes it made almost the same claim on Tuesday. In Lebanon, Hezbollah called a 'day of rage' after explosives were seized and members arrested, and protesters clashed with police in south Beirut. In Israel, Gadi Eisenkot has until Sunday to build a coalition to replace Netanyahu, backed by 67 lawmakers but needing Arab and ultra-Orthodox parties.",
+      "so_what": "A Netanyahu exit would change Israel's war posture, but the coalition is fragile. Lebanon is now a second pressure point alongside Hormuz.",
+      "last_time": {
+        "run_id": "2026-12-05-0000",
+        "text": "Tanker attacks were intensifying and Houthi missiles had reached Saudi Arabia. Now Iran claims more mine hits, Lebanon has erupted, and Israel's government is in play."
+      },
+      "money_angle": "Brent is $91.44, about $5 down on the week as US stocks rise and Chinese demand weakens, despite the mine claims.",
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/b410a15cb09f873253035017f6dce9efa7ba9dec/0_1079_2490_1992/master/2490.jpg?width=140&quality=85&auto=format&fit=max&s=3a2f13595f6e0e157f7cfc3ac956a2ff",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Tankers-Hit-Mines-in-Hormuz.html"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/protests-clashes-in-lebanon-as-hezbollah-calls-day-of-rage/a-80144708?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline"
+        },
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Prices-Tumble-as-Demand-Fears-Overshadow-Hormuz-Risks.html"
+        }
+      ]
+    },
+    {
+      "storyline": "russia-ukraine",
+      "new_storyline_name": null,
+      "headline": "Allies vow a tougher squeeze on Russia's shadow fleet, but NATO is split on shooting missiles down",
+      "story": "About 40 countries met in Paris and promised stricter inspections, sanctions and interdictions on tankers that carry Russian oil and supply it with fuel. Separately, NATO's Mark Rutte admitted there is 'no consensus' on shooting down Russian missiles heading for the alliance over Ukraine. London and Paris called Moscow's fake-call claim 'a new low', and the Sarov nuclear centre incident is still unexplained beyond five deaths.",
+      "so_what": "Europe is choosing the economic route because the military one divides it. Boarding tankers at sea is a real escalation risk if Russia answers with escorts.",
+      "last_time": {
+        "run_id": "2026-12-05-0000",
+        "text": "Moscow had summoned the UK and French envoys and a fire killed five at Sarov. Now the allies have answered with a shadow-fleet plan."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fbb/live/dfdfac00-f000-11f1-8e99-17a57ee02872.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet?traffic_source=rss"
+        },
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Geopolitics/Europe/NATO-Divided-Over-Shooting-Down-Russian-Missiles-Over-Ukraine.html"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "bangladesh-politics",
+      "new_storyline_name": null,
+      "headline": "Four security personnel killed in a hill-tracts border attack; three still missing",
+      "story": "Army and BGB personnel were killed on Thursday near the Bangladesh–India–Myanmar tri-junction in Rangamati, in a clash with the armed KNF group. One BGB member and two civilian drivers are still missing, and the BGB says it has images showing them alive. A parliamentary committee also hopes to finish its constitutional reform recommendations this month, but disputes over the July Charter and opposition participation could stall it.",
+      "so_what": "This is the second deadly border clash in days, with Hasina's Dec 31 return threat still hanging. The state is stretched between the hills and Dhaka.",
+      "last_time": {
+        "run_id": "2026-12-05-0000",
+        "text": "Three BGB members had been found dead after a KNF gunfight. Now the toll is four and a rescue operation is underway for the missing."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/government-affairs/426654/cht-minister-pays-tribute-to-four-security"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/426651/bgb-gets-images-of-missing-member-two-civilians"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/parliament/426662/constitutional-reform-report-faces-three-key"
+        }
+      ]
+    },
+    {
+      "storyline": "southeast-asia",
+      "new_storyline_name": null,
+      "headline": "Papua riots kill at least 64 in Indonesia",
+      "story": "Two days of riots linked to Papua's independence movement have killed at least 64 people and displaced thousands across several cities, police say. The violence began after an attack on a university residence for Papuan students and the anniversary of Papua's independence declaration. Police say more than 50 of the dead were civilians.",
+      "so_what": "It is Indonesia's worst unrest in the region in years, right on Australia's northern doorstep. Canberra will watch for refugee flows and for pressure on Jakarta's security forces.",
+      "last_time": null,
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0bb9/live/cf018cc0-eff4-11f1-94e8-f5fc2bd6120d.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Eisenkot's Sunday deadline",
+    "text": "If he fails to form a government, Israel heads back toward elections and Netanyahu stays in place."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-11-21-0000-1",
+      "verdict": "open",
+      "text": "I said not to pay up for a Hormuz risk premium. Brent is $91.44 against $89.22 at the take, and it is $5 down on the week. My wrong-if of a close above $100 has not been hit, so this is still open."
+    }
+  ],
+  "heat": {
+    "fed-rates-dollar": 6,
+    "middle-east": 8,
+    "russia-ukraine": 7,
+    "bangladesh-politics": 7,
+    "southeast-asia": 6,
+    "ai-tech-power": 7,
+    "us-china": 5,
+    "oil-energy": 5,
+    "taiwan": 2
+  }
+}
