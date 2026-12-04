@@ -1,0 +1,147 @@
+{
+  "run_id": "2026-12-05-0000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "middle-east",
+    "new_storyline_name": null,
+    "headline": "Iran pushes to break the US blockade, and the Gulf war edges wider",
+    "story": "Tanker attacks near the Strait of Hormuz are intensifying, which Al Jazeera reads as Iran trying to break the US blockade. In the south, Houthi missiles have got through to Saudi Arabia's biggest refinery at Ras Tanura and its export terminal, and bodies of Syrian officers killed in Saudi Arabia are being returned to Damascus. US radio NPR now says the Gulf war 'could expand' after those strikes.",
+    "so_what": "The fight is moving from ships to the oil plants themselves. Oil has not spiked because US output is at a record and a surplus is forecast for 2027, but a hit on Saudi export capacity would test that calm quickly.",
+    "last_time": {
+      "run_id": "2026-12-04-1000",
+      "text": "Houthis had hit Saudi bases and a Gaza force got a date. Now the attacks around Hormuz are growing and the Syrian dead have widened the circle."
+    },
+    "money_angle": "Brent is $90.5 and WTI $82.1. WTI traded as high as $88 this week before record US output and rising stocks pushed it back.",
+    "my_take": null,
+    "image": null,
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next?traffic_source=rss"
+      },
+      {
+        "name": "OilPrice",
+        "url": "https://oilprice.com/Energy/Energy-General/Oil-Markets-Torn-Between-Tanker-Attacks-and-Record-US-Production.html"
+      },
+      {
+        "name": "OilPrice",
+        "url": "https://oilprice.com/Energy/Energy-General/Saudi-Arabias-Oil-Infrastructure-Faces-a-Growing-Houthi-Threat.html"
+      },
+      {
+        "name": "NPR World",
+        "url": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "ai-tech-power",
+      "new_storyline_name": null,
+      "headline": "OpenAI misses its revenue targets, tech sells off, and the FTSE hits a record",
+      "story": "OpenAI is behind its own sales targets for the last three months of the year, which hit tech shares just as it eyes a stock-market listing. Money moved into 'old economy' stocks, and London's FTSE 100 broke 11,000 for the first time. The OECD warned that an AI-driven market crash, plus the Middle East energy shock, is now the main threat to world growth. Senators also subpoenaed Nvidia's board after Jensen Huang's testimony.",
+      "so_what": "The worry has shifted from chips to whether AI revenue can justify the prices. A crash is not the base case, but the OECD naming it shows how nervous the system is.",
+      "last_time": {
+        "run_id": "2026-12-04-1000",
+        "text": "Bitcoin had dropped on encryption fears and Huang faced the Senate. Now the doubt has spread to AI's business model, and Nvidia's board is being subpoenaed."
+      },
+      "money_angle": "The S&P 500 sits near highs at about 7,406, so there is a lot of room to fall if the AI story cracks.",
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/afa227f056660d072021f84c9ba658f3100733f4/441_141_2662_2131/master/2662.jpg?width=140&quality=85&auto=format&fit=max&s=35c39a2ed5a4718460b819de51af248d",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates"
+        }
+      ]
+    },
+    {
+      "storyline": "russia-ukraine",
+      "new_storyline_name": null,
+      "headline": "Moscow summons UK and French envoys over a 'fake' call; a fire kills five at a Russian nuclear centre",
+      "story": "Russia summoned the British and French ambassadors over a 'transcript' of a supposed leaders' call about prolonging the war. London and Paris say it is fake. Separately, five people died in a fire at the Federal Nuclear Centre near Sarov, and officials say radiation is normal.",
+      "so_what": "The fake call is a pretext story for the Kremlin, and it will be repeated. The Sarov fire is probably an accident, but any incident at a Russian nuclear site will be read through the war.",
+      "last_time": {
+        "run_id": "2026-12-04-1000",
+        "text": "Kyiv had been bombed three days running and the fake call first appeared. Now Moscow has made it a formal diplomatic row."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/8af18a1211c1e28872163b467da5d17ff125ba4c/519_0_4371_3497/master/4371.jpg?width=140&quality=85&auto=format&fit=max&s=da8c26ce262d66f111eec1762963af0f",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know?traffic_source=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident"
+        }
+      ]
+    },
+    {
+      "storyline": "bangladesh-politics",
+      "new_storyline_name": null,
+      "headline": "Border deaths in Bandarban, Assam talks of 'shoot-at-sight', and a Dec 6 election dialogue",
+      "story": "The BGB has named three of its members found dead after a gunfight with the KNF armed group in Bandarban, with one still missing. Across the border, an Assam panel wants 'shoot-at-sight' orders and a sealed frontier with Bangladesh. At home, the 11-party alliance will join an Election Commission dialogue on 6 December, and the President is calling for political dialogue to counter 'sabotage directed from abroad'.",
+      "so_what": "Security pressure is building on the border and in the hills just as Hasina's Dec 31 return deadline nears. A hard line from Assam would be a new strain with India.",
+      "last_time": {
+        "run_id": "2026-12-04-1000",
+        "text": "Hasina vowed to return by Dec 31 and a soldier was killed in Bandarban. The toll there has now risen and India's border politics have turned harsher."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://media.prothomalo.com/prothomalo-english/2026-12-04/safk5aa9/President-Mirza-Fakhrul-Islam-Alamgir.jpg",
+        "credit": "Prothom Alo"
+      },
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/world/south-asia/426619/assam-panel-seeks-%E2%80%98shoot-at-sight%E2%80%99-orders-along"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/politics/426608/11-party-alliance-to-join-ec-dialogue-on-december"
+        },
+        {
+          "name": "Prothom Alo English",
+          "url": "https://en.prothomalo.com/bangladesh/nuc9e7epww"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Saudi export terminals",
+    "text": "Another Houthi hit on Ras Tanura or Jazan would be the first real test of the oil market's calm."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-11-21-0000-1",
+      "verdict": "open",
+      "text": "I said not to pay up for a Hormuz risk premium. Brent is $90.5 against $89.22 at the take, about 1% higher and well under the $100 line that would prove me wrong. But attacks are rising, so it is still open."
+    }
+  ],
+  "heat": {
+    "middle-east": 8,
+    "oil-energy": 5,
+    "ai-tech-power": 8,
+    "us-china": 6,
+    "russia-ukraine": 8,
+    "bangladesh-politics": 7,
+    "taiwan": 2
+  }
+}
