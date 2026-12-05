@@ -1,0 +1,59 @@
+{
+  "slug": "pakistan-balochistan",
+  "versions": [
+    {
+      "date": "2026-12-05",
+      "how_we_got_here": "Balochistan is Pakistan's largest and poorest province, rich in gas, copper, gold and ports, and home to a decades-long Baloch separatist insurgency. Many Baloch say the province's wealth is taken by Islamabad and outsiders while locals get little. Separatist groups such as the Balochistan Liberation Army have targeted soldiers, police, Chinese-linked projects around Gwadar port, and trains and highways.\n\nReko Diq, near the Afghan and Iranian borders, holds one of the world's biggest undeveloped copper-gold deposits. A foreign-led venture was blocked by Pakistan in 2011, which led to a long international arbitration. A settlement later brought in Barrick Mining as operator alongside Pakistani state companies and the Balochistan government.",
+      "players": [
+        {
+          "name": "Baloch separatists",
+          "wants": "To stop outsiders taking the province's resources, and to force Islamabad to give up control or share far more of the wealth."
+        },
+        {
+          "name": "Pakistan's government and army",
+          "wants": "To bring Reko Diq into production, attract foreign money and keep the province inside the state, while avoiding a hostage disaster."
+        },
+        {
+          "name": "Barrick Mining",
+          "wants": "A safe, profitable mine and the safe return of its staff and contractors."
+        },
+        {
+          "name": "Foreign governments, including Australia",
+          "wants": "The safe release of their citizens held at the camp."
+        }
+      ],
+      "stakes": "Reko Diq is Pakistan's biggest mining bet and is meant to earn foreign currency for an economy that needs it. If foreign workers can be seized from a flagship site, insurers, lenders and other investors will price Balochistan as unsafe. The money angle is long-term: the project's future copper and gold output, and how much security it needs, rather than today's metal prices.",
+      "current_state": "On 5 December 2026, Baloch separatists stormed a camp at the Reko Diq project. Five people were killed and 14 wounded, and about 30 people were taken hostage, including at least two Australians and two South Africans. Security forces have begun rescue operations and about two dozen hostages were still held on Saturday.",
+      "watch_next": "Whether the hostages are freed and how: a raid, a negotiation or an exchange. Look for a Barrick pause at the site, a stronger army presence in Balochistan, a change of tone from Canberra, and whether other foreign-linked projects in the province are hit next.",
+      "timeline": [
+        {
+          "date": "2011",
+          "event": "Pakistan blocks a foreign-led plan to mine Reko Diq, setting off a long arbitration."
+        },
+        {
+          "date": "2022",
+          "event": "A settlement brings in Barrick Mining as operator with Pakistani partners."
+        },
+        {
+          "date": "2026-12-05",
+          "event": "Separatists storm a Reko Diq camp, kill five and take about 30 hostages including Australians."
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb"
+        }
+      ],
+      "change_note": null
+    }
+  ]
+}

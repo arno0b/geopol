@@ -1,0 +1,140 @@
+{
+ "run_id": "2026-12-06-0000",
+ "kind": "full",
+ "story_of_day": {
+  "storyline": "middle-east",
+  "new_storyline_name": null,
+  "headline": "A US F-16 goes down near Hormuz, and the UN chief floats a way out",
+  "story": "A US F-16 went down near the Strait of Hormuz on Friday. The pilot ejected near the coast of Oman and was picked up by a US drone boat, and Trump says he is in great shape. The cause is unknown: Iran claims another F-16 shot it down by mistake, while the US has not said. Separately, outgoing UN chief António Guterres said the war could be settled if Iran reopens Hormuz and the US accepts Iran's right to enrich uranium.",
+  "so_what": "This is the first US jet lost near the strait in this war, and nobody knows why. If it was shot down, pressure on Washington to hit back rises. Guterres's formula is the first public sketch of a trade, but neither side has said yes.",
+  "last_time": {
+   "run_id": "2026-12-05-1000",
+   "text": "Iran claimed three more mined tankers and Hezbollah called a 'day of rage'. Now a US fighter has been lost near the strait, and Lebanon's protests are still going."
+  },
+  "money_angle": "Brent closed at $91.63 and WTI at $83.15, so the market is not pricing a jump yet.",
+  "my_take": null,
+  "image": {
+   "url": "https://i.guim.co.uk/img/media/666e7dcd1a6fb50eaa1c41d249f340d6af5b0854/411_0_2388_1912/master/2388.jpg?width=140&quality=85&auto=format&fit=max&s=764c53fbd0f01f9caab377d109c65b22",
+   "credit": "The Guardian"
+  },
+  "sources": [
+   {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz"
+   },
+   {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general"
+   },
+   {
+    "name": "DW",
+    "url": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-world-4025-rdf"
+   },
+   {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "storyline": "pakistan-balochistan",
+   "new_storyline_name": "Pakistan & Balochistan",
+   "headline": "Separatists seize about 30 miners at Pakistan's biggest copper-gold project",
+   "story": "Baloch militants stormed a camp at the Reko Diq mine in south-west Pakistan, run by Barrick Mining. Five people were killed and 14 wounded. About 30 people were taken hostage, including at least two Australians and two South Africans. Security forces have started rescue operations.",
+   "so_what": "Reko Diq is Pakistan's biggest mining bet, and foreign hostages test whether any investor can be kept safe there. Two Australians involved will make this a live issue in Canberra.",
+   "last_time": null,
+   "money_angle": "Barrick is the listed owner. The risk is to future copper and gold supply from the project, not today's prices.",
+   "my_take": null,
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
+    "credit": "BBC"
+   },
+   "sources": [
+    {
+     "name": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb"
+    },
+    {
+     "name": "NPR World",
+     "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "storyline": "bangladesh-politics",
+   "new_storyline_name": null,
+   "headline": "Four security men killed in a hill-tracts ambush; Dhaka says it was planned",
+   "story": "One army member and three BGB border guards were killed in gunfire by armed groups on Friday in the Chittagong Hill Tracts. Funeral prayers for the three BGB men were held at Pilkhana. The home minister says there was no intelligence failure, calling it a pre-planned ambush, and promises the army and BGB will protect 'every inch' of Bangladesh. More BGB and Coast Guard platoons have also been sent to Madaripur.",
+   "so_what": "With Hasina's promised return date three weeks off, a deadly ambush on the border force adds to the sense of a security squeeze. Watch whether the hills become a second front.",
+   "last_time": {
+    "run_id": "2026-12-04-1000",
+    "text": "Hasina vowed to return by Dec 31, and a soldier was killed with six missing in Bandarban. Now four more security personnel are dead and Dhaka is reinforcing."
+   },
+   "money_angle": null,
+   "my_take": null,
+   "image": null,
+   "sources": [
+    {
+     "name": "Dhaka Tribune",
+     "url": "https://www.dhakatribune.com/bangladesh/426696/home-minister-army-bgb-to-make-every-effort-to"
+    }
+   ]
+  },
+  {
+   "storyline": "us-china",
+   "new_storyline_name": null,
+   "headline": "Huang said 'I don't recall' or 'I don't know' more than 250 times",
+   "story": "Transcripts of Jensen Huang's closed-door testimony were released. Across nearly 12 hours he said 'I don't recall' 138 times and 'I do not know' 122 times, including on his affair with a woman suspected of being a Chinese spy. Nvidia has also admitted control failures, while Trump keeps defending him.",
+   "so_what": "The transcript keeps the pressure on Congress to tighten chip-export enforcement, which is the real risk to Nvidia's China business.",
+   "last_time": {
+    "run_id": "2026-12-04-1000",
+    "text": "Huang had admitted chips were smuggled to China in public. Now the closed-door transcript shows how often he said he could not recall."
+   },
+   "money_angle": "The S&P 500 is at 7,297 and Nvidia is the stock to watch if export rules tighten.",
+   "my_take": null,
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04e7/live/d1446220-f047-11f1-ae32-31dc6dbf9c2e.jpg",
+    "credit": "BBC"
+   },
+   "sources": [
+    {
+     "name": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-transcript-congressional-testimony-released"
+    }
+   ]
+  }
+ ],
+ "watch": {
+  "title": "Eisenkot's Sunday deadline",
+  "text": "Gadi Eisenkot must form a coalition to replace Netanyahu by Sunday. Albanese also heads to Mar-a-Lago this month for Trump's G20 dinner."
+ },
+ "takes_review": [
+  {
+   "take_id": "2026-11-21-0000-1",
+   "verdict": "open",
+   "text": "I said not to pay up for a Hormuz risk premium. Brent is $91.63 against $89.22 at the take, about 3% higher and well under the $100 line that would prove me wrong. A US jet loss is a new risk, so it stays open."
+  }
+ ],
+ "heat": {
+  "middle-east": 8,
+  "pakistan-balochistan": 6,
+  "bangladesh-politics": 7,
+  "us-china": 5,
+  "oil-energy": 5,
+  "ai-tech-power": 6,
+  "fed-rates-dollar": 5
+ }
+}
