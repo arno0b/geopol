@@ -1,0 +1,131 @@
+{
+  "run_id": "2026-12-06-1000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "middle-east",
+    "new_storyline_name": null,
+    "headline": "Houthis name a Riyadh skyscraper as a target, and Iran says it will hit US bases",
+    "story": "The Houthis told staff at the Aramco headquarters and Riyadh's Al Faisaliah Tower to evacuate, and Saudi forces say they intercepted a Houthi missile fired at the capital. In Doha, Iran's foreign minister Abbas Araghchi said Iran cannot hit US soil but can bomb US bases in nearby countries. Trump says the downed F-16 pilot is 'in great shape' and 'nobody knows exactly what happened to the plane'.",
+    "so_what": "Threats against the Saudi capital's business core move the war from oil terminals to cities. Araghchi's line tells Gulf hosts of US bases that they are the exposed party.",
+    "last_time": {
+      "run_id": "2026-12-06-0000",
+      "text": "A US F-16 went down near Hormuz and the UN chief floated a deal. Since then the threats have widened to Riyadh and Iran has named US bases as its targets."
+    },
+    "money_angle": "Brent last closed at $91.63 and WTI at $83.15. A strike on Aramco's headquarters would be a new kind of risk the market has not priced.",
+    "my_take": null,
+    "image": {
+      "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
+      "credit": "BBC"
+    },
+    "sources": [
+      {
+        "name": "Dhaka Tribune",
+        "url": "https://www.dhakatribune.com/world/middle-east/426733/houthis-say-will-target-skyscraper-aramco"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss"
+      },
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "middle-east",
+      "new_storyline_name": null,
+      "headline": "Hezbollah says it will fight for its existence through politics",
+      "story": "After days of protests by its supporters against disarmament, Hezbollah's chief said the group is launching a political movement to defend its existence. Supporters have also been blocking roads. Separately, Israel's Eisenkot faces a December 6 deadline to say he has a government, and ultra-Orthodox and Arab parties hold the outcome.",
+      "so_what": "Hezbollah is shifting from the street to the ballot box to protect its weapons and standing. That makes disarmament a political fight inside Lebanon, not just a deal with Israel.",
+      "last_time": {
+        "run_id": "2026-12-05-1000",
+        "text": "Hezbollah called a 'day of rage'. Now it has turned the protests into a declared political movement."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/464a/live/ddbe78a0-f0cf-11f1-a094-5fdc692f3e33.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "bangladesh-economy",
+      "new_storyline_name": null,
+      "headline": "Garment unrest costs about Tk7,000 crore, and 93 workers are sacked",
+      "story": "BGMEA estimates nearly Tk7,000 crore of financial strain from factory shutdowns and wage rises, though the survey covered only 208 factories. Two Gazipur factories sacked 93 workers after wage protests. The prime minister promised a second Jamuna Bridge and 40 reopened mills by 2027.",
+      "so_what": "Wage fights are raising costs just as buyers watch Bangladesh's stability. Sackings after protests risk more unrest.",
+      "last_time": null,
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/business/commerce/426744/bgmea-estimates-nearly-tk7000c-financial-strain"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/426740/pm-tarique-promises-second-jamuna-bridge-40"
+        }
+      ]
+    },
+    {
+      "storyline": "ai-tech-power",
+      "new_storyline_name": null,
+      "headline": "Marchers in London demand AI rules as MI6 warns of 'catastrophic risks'",
+      "story": "Protesters marched in London to demand AI regulation. The MI6 chief warned of catastrophic risks from AI and Russian cognitive warfare, and a UK spy chief urged people to 'act now' on AI weapons. Anthropic and OpenAI say they are speeding up AI safeguards.",
+      "so_what": "Pressure for rules is coming from the street and from spy chiefs at once, which makes lighter-touch regulation harder to defend.",
+      "last_time": null,
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/265d229aad9f1a5228e00bd3cd1bda624e4bf3d4/579_0_6693_5357/master/6693.jpg?width=140&quality=85&auto=format&fit=max&s=508a37ae6f2271f6e93fa7e2585ff614",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Eisenkot's deadline",
+    "text": "Whether he tells Israel's president he has a government today, and any Houthi strike on Riyadh."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-11-21-0000-1",
+      "verdict": "open",
+      "text": "Brent is $91.63 against $89.22 at the take, still well under the $100 line that would prove me wrong. The Houthi threat to Riyadh is a new risk, so it stays open."
+    }
+  ],
+  "heat": {
+    "middle-east": 8,
+    "bangladesh-economy": 5,
+    "ai-tech-power": 6,
+    "bangladesh-politics": 6,
+    "pakistan-balochistan": 5,
+    "us-china": 4,
+    "russia-ukraine": 5,
+    "oil-energy": 5,
+    "fed-rates-dollar": 4
+  }
+}
