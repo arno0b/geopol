@@ -1,0 +1,152 @@
+{
+ "run_id": "2026-12-07-0000",
+ "kind": "full",
+ "story_of_day": {
+  "storyline": "middle-east",
+  "new_storyline_name": null,
+  "headline": "Israel kills Hamas's military chief as Eisenkot's government deadline arrives",
+  "story": "Israel says it killed Nafez Sabih, head of Hamas's military wing, in an overnight strike in Gaza, and a relative has confirmed his death. Iran separately released video it says shows a US sea drone, the one that rescued the downed F-16 pilot in Hormuz. In Lebanon, President Aoun urged calm after days of pro-Hezbollah protests. In Israel, ultra-Orthodox leaders were weighing Gadi Eisenkot's coalition offer before the Sunday deadline.",
+  "so_what": "Killing a top commander can stall any Gaza ceasefire talks while Israel's politics are in flux. Every front (Gaza, Lebanon, Hormuz) is now running on the same fuse.",
+  "last_time": {
+   "run_id": "2026-12-06-1000",
+   "text": "Last time the Houthis threatened Riyadh and Hezbollah launched its political campaign. Since then Israel hit Hamas's top military leader, and Eisenkot's deadline has arrived."
+  },
+  "money_angle": "Brent was $91.63 at Friday's close, and markets are shut for the weekend, so Monday's open is the first real reaction.",
+  "my_take": null,
+  "image": {
+   "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e72f/live/8546bc80-f171-11f1-99a1-253766e7ad8b.jpg",
+   "credit": "BBC"
+  },
+  "sources": [
+   {
+    "name": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo"
+   },
+   {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack"
+   },
+   {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot"
+   },
+   {
+    "name": "The Guardian World",
+    "url": "https://www.theguardian.com/world/2026/dec/06/israeli-ultra-orthodox-leaders-meet-eisenkot-for-coalition-talks-before-sunday-deadline"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "storyline": "pakistan-balochistan",
+   "new_storyline_name": null,
+   "headline": "Barrick halts Reko Diq after militants kill eight hostages",
+   "story": "Canada's Barrick has suspended work at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans. It is one of the world's biggest undeveloped copper-gold deposits.",
+   "so_what": "Foreign miners will price in more risk in Balochistan, and Pakistan loses a flagship investment it was counting on.",
+   "last_time": null,
+   "money_angle": null,
+   "my_take": null,
+   "image": null,
+   "sources": [
+    {
+     "name": "NPR World",
+     "url": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8"
+    }
+   ]
+  },
+  {
+   "storyline": "bangladesh-politics",
+   "new_storyline_name": null,
+   "headline": "Hill-tracts hostages still held as Dhaka vows revenge and local polls loom",
+   "story": "One BGB member and two civilian drivers are still held by the KNF three days after the ambush that killed four soldiers. The home minister vows to avenge the deaths and says all efforts are underway to get the three back alive. Meanwhile the Jamaat-led alliance handed the Election Commission a 29-point demand before the first-phase union polls.",
+   "so_what": "A botched rescue or a hostage death would push Dhaka into a harder security response in the hills, while the local polls test whether the parties will accept the EC's referee role.",
+   "last_time": {
+    "run_id": "2026-12-05-1000",
+    "text": "Last time we reported the ambush and the three missing. They are still missing, and the government's tone has hardened."
+   },
+   "money_angle": null,
+   "my_take": null,
+   "image": null,
+   "sources": [
+    {
+     "name": "Dhaka Tribune",
+     "url": "https://www.dhakatribune.com/bangladesh/426778/home-minister-vows-to-avenge-deaths-of-four"
+    },
+    {
+     "name": "Dhaka Tribune",
+     "url": "https://www.dhakatribune.com/bangladesh/nation/426795/bgb-member-two-civilians-still-held-by-knf-after"
+    },
+    {
+     "name": "Dhaka Tribune",
+     "url": "https://www.dhakatribune.com/bangladesh/politics/426797/jamaat-led-11-party-alliance-on-sunday-submitted-a"
+    }
+   ]
+  },
+  {
+   "storyline": "bangladesh-economy",
+   "new_storyline_name": null,
+   "headline": "Wage board sets garment minimum wage at Tk 17,000",
+   "story": "The wage board has set the garment workers' minimum wage at Tk 17,000, according to The Daily Star. It follows weeks of factory unrest.",
+   "so_what": "Higher labour costs squeeze thin-margin factories, but a settled number could calm the shop floor.",
+   "last_time": {
+    "run_id": "2026-12-06-1000",
+    "text": "Last time BGMEA put the unrest's cost at about Tk7,000 crore. A figure for the wage is now set."
+   },
+   "money_angle": null,
+   "my_take": null,
+   "image": null,
+   "sources": [
+    {
+     "name": "The Daily Star",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOR0doSjR0WWVZZEx1QW1JQ1BOVG5NQTJ5YlpwRzlQdHEwVnYzSEVQci1kTEhlRlk3OG1WMklIY0p6eERUdzFfQnR1OS1JTTNPc2lwdnZLbHZISjhrNlNYcUQ3R2xpMjhrWVl0Uk1xSjRlOXhkaEZnWlZFQ0U0b1ZUczBTSG9WMGhuQmhBbmVQSHRxVHRnX3g3cU5xR0dNY2J0OHEzdUZYMjBwX0RCZjVZelQ4VjlRVGc?oc=5"
+    }
+   ]
+  },
+  {
+   "storyline": "ai-tech-power",
+   "new_storyline_name": null,
+   "headline": "After Jensen Huang's Senate grilling, Big Tech braces for a Democratic Congress",
+   "story": "Nvidia's Jensen Huang said 'I do not recall' or 'I don't know' well over 100 times in closed-door testimony, according to the transcript. BBC reports that tech, which allied with Trump's Republicans, is rethinking as Democrats are set to take Congress.",
+   "so_what": "Expect more hearings and subpoenas on chips and AI, which adds regulatory risk for the sector.",
+   "last_time": null,
+   "money_angle": null,
+   "my_take": null,
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4d53/live/7eb12c50-f001-11f1-99b6-a35a62fa4264.jpg",
+    "credit": "BBC"
+   },
+   "sources": [
+    {
+     "name": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po"
+    },
+    {
+     "name": "The Guardian Business",
+     "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-transcript-congressional-testimony-released"
+    }
+   ]
+  }
+ ],
+ "watch": {
+  "title": "Eisenkot's government and Monday's oil open",
+  "text": "Whether Eisenkot has a government, and how Brent trades on Monday after the Hamas strike."
+ },
+ "takes_review": [
+  {
+   "take_id": "2026-11-21-0000-1",
+   "verdict": "open",
+   "text": "Brent is $91.63 against $89.22 at the take, still well under the $100 line that would prove me wrong. Markets are closed, so the Hamas strike has not been priced yet."
+  }
+ ],
+ "heat": {
+  "middle-east": 8,
+  "pakistan-balochistan": 5,
+  "bangladesh-politics": 6,
+  "bangladesh-economy": 5,
+  "ai-tech-power": 6,
+  "russia-ukraine": 5,
+  "us-china": 4,
+  "oil-energy": 5,
+  "fed-rates-dollar": 4
+ }
+}
