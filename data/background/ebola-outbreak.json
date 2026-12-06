@@ -1,0 +1,71 @@
+{
+  "slug": "ebola-outbreak",
+  "versions": [
+    {
+      "date": "2026-12-07",
+      "how_we_got_here": "In 2026 the Democratic Republic of the Congo's eastern provinces, led by Ituri, saw an Ebola outbreak caused by the Bundibugyo species. It is a rarer relative of the Zaire strain, and unlike Zaire it has no approved vaccine or treatment. By late May the WHO chief was warning of a 'catastrophic collision' of Ebola, war and hunger.\n\nThe east is a conflict zone, with armed groups attacking towns and health facilities. That makes it hard to trace contacts, isolate patients and vaccinate or treat anyone. Uganda had 20 cases and was declared Ebola-free in August. By late November reports put DR Congo above 12,000 cases and 6,000 deaths, in about eight provinces.",
+      "players": [
+        {
+          "name": "WHO",
+          "wants": "To stop spread by tracing contacts and isolating cases, and to get safe access to conflict areas."
+        },
+        {
+          "name": "DR Congo's government",
+          "wants": "To contain the outbreak while it fights armed groups in the east."
+        },
+        {
+          "name": "Armed groups in Ituri and North Kivu",
+          "wants": "Control of territory, and their attacks are what keep derailing the response."
+        },
+        {
+          "name": "Australian and other health authorities",
+          "wants": "To catch imported cases early without panic."
+        }
+      ],
+      "stakes": "The human cost is the main thing: thousands dead and a region with no good tools to stop it. Beyond Congo, the risk is travellers carrying it to other countries, which brings isolation scares like the one in NSW. Airlines, mining and aid operations in central Africa face disruption, but there is no direct market angle for most investors.",
+      "current_state": "On 7 December 2026 NSW Health said a person who recently returned from DR Congo is isolating with non-specific symptoms that could be Ebola, malaria or typhoid. They had no symptoms on the flight and would not have been infectious then. The WHO chief says violence is worsening the outbreak and derailing the response in the epicentre.",
+      "watch_next": "The NSW test result, which is likely to be another illness. Also whether cases keep growing in North Kivu and beyond, any new country reporting a case, and progress on a vaccine or treatment candidate for Bundibugyo.",
+      "timeline": [
+        {
+          "date": "2026-05-27",
+          "event": "WHO chief warns of a 'catastrophic collision' of Ebola and war in DR Congo."
+        },
+        {
+          "date": "2026-08-01",
+          "event": "Uganda is declared Ebola-free after 20 cases and two deaths (approximate date, August)."
+        },
+        {
+          "date": "2026-09-25",
+          "event": "The outbreak spreads to two new health zones, WHO says."
+        },
+        {
+          "date": "2026-11-26",
+          "event": "DR Congo cases pass 12,000 as fighting disrupts the response."
+        },
+        {
+          "date": "2026-12-07",
+          "event": "A traveller returning from DR Congo isolates in NSW as a possible Ebola case."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/26/dr-congo-ebola-cases-surpass-12000-as-fighting-disrupts-response-in-east"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://euronews.com/2026/11/30/ebola-outbreak-kills-more-than-6000-in-dr-congo-as-violence-slows-response"
+        },
+        {
+          "name": "Health Policy Watch",
+          "url": "https://healthpolicy-watch.news/six-months-into-ebola-bundibugyo-outbreak-conflict-is-biggest-obstacle-to-response/"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia"
+        }
+      ],
+      "change_note": null
+    }
+  ]
+}

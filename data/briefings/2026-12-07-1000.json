@@ -1,0 +1,158 @@
+{
+  "run_id": "2026-12-07-1000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "middle-east",
+    "new_storyline_name": null,
+    "headline": "Eisenkot says he has the votes to topple Netanyahu, and the Houthis hit a Riyadh tower",
+    "story": "Gadi Eisenkot announced late on Sunday that he has formed an 'emergency government' and will put it to a Knesset confidence vote this week. If it passes, the former army chief becomes Israel's 15th prime minister and Netanyahu is out. Washington is sceptical: the Guardian says US support for Israel has been badly damaged and he faces an uphill job resetting the relationship. Separately, Iran-backed Houthis hit a skyscraper in Riyadh with a drone, after a coalition strike on Sanaa, and Qatar's PM said a partnership with the US cannot justify Iranian attacks.",
+    "so_what": "A new Israeli government could change the Gaza talks, but it takes office with Hamas's military chief just killed and the Houthis now hitting the Saudi capital. The risk to Gulf energy keeps rising, whoever governs Israel.",
+    "last_time": {
+      "run_id": "2026-12-07-0000",
+      "text": "Last time Israel had just killed Hamas's military chief and Eisenkot's deadline had arrived. Since then he says he has the government, and the Houthis have hit Riyadh."
+    },
+    "money_angle": "Brent closed Friday at $91.63. Markets are shut, so Monday's open is the first reaction to the Riyadh strike and the Hamas killing.",
+    "my_take": null,
+    "image": {
+      "url": "https://i.guim.co.uk/img/media/a15be6238ef56fd54818567236892c0c6c2b08ee/261_0_2855_2284/master/2855.jpg?width=140&quality=85&auto=format&fit=max&s=71877c0914e6f6f17cb0366062be8965",
+      "credit": "The Guardian"
+    },
+    "sources": [
+      {
+        "name": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change"
+      },
+      {
+        "name": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/dec/06/gadi-eisenkot-uphill-battle-reset-israel-relationship-us"
+      },
+      {
+        "name": "NPR World",
+        "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "ebola-outbreak",
+      "new_storyline_name": "Ebola outbreak (DR Congo)",
+      "headline": "A traveller is isolating in NSW as a possible Ebola case",
+      "story": "NSW Health says a person who recently returned from the Democratic Republic of the Congo is isolating with non-specific symptoms that could be Ebola, malaria or typhoid. Authorities say the traveller had no symptoms on the flight and would not have been infectious then. Meanwhile the WHO chief says fighting is 'derailing' the response in the outbreak's epicentre. Reports put the DR Congo toll above 12,000 cases and 6,000 deaths, and this Bundibugyo strain has no approved vaccine or treatment.",
+      "so_what": "Most suspected cases turn out to be something else, so this is probably a false alarm. But the outbreak is large and the war is stopping contact tracing, so more travel scares will follow.",
+      "last_time": null,
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/ce63ee55602fa5cfeb387bf22cb1d48350fff1e0/1067_0_6748_5401/master/6748.jpg?width=140&quality=85&auto=format&fit=max&s=4d8bec9ccb0f5dc6dfe17b97769eb11d",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/26/dr-congo-ebola-cases-surpass-12000-as-fighting-disrupts-response-in-east"
+        }
+      ]
+    },
+    {
+      "storyline": "pakistan-balochistan",
+      "new_storyline_name": null,
+      "headline": "Reko Diq attackers used a car bomb with tonnes of explosives",
+      "story": "Pakistani officials say the militant attack on the Reko Diq copper-gold camp used a car packed with tonnes of explosives. That is a far bigger operation than a gun raid. Barrick has already halted work after militants killed eight hostages, including an Australian.",
+      "so_what": "A planned, heavy attack on a flagship foreign project makes investors price Balochistan as unsafe. The restart will depend on how much security Pakistan can guarantee.",
+      "last_time": {
+        "run_id": "2026-12-07-0000",
+        "text": "Last time Barrick had suspended work after eight hostages were killed. Since then officials have said a car bomb with tonnes of explosives was used."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/massive-car-bomb-used-in-pakistani-mining-camp-attack-officials-say?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "bangladesh-politics",
+      "new_storyline_name": null,
+      "headline": "Dhaka opens talks with the KNF over three captives, and Jamaat wants the army at local polls",
+      "story": "The government has opened talks with the KNF to free a BGB member and two drivers, warning the group it will bear full responsibility for any harm. The home minister had earlier vowed revenge for the four security men killed in the hill-tracts ambush. Separately, the Jamaat-led alliance gave the Election Commission a 29-point list of demands, including army deployment at the union parishad polls. BNP's Rizvi says the attacks on security forces are part of a wider pattern aimed at creating instability.",
+      "so_what": "Talks alongside threats shows Dhaka wants the hostages back alive before any crackdown. The army-at-the-polls demand shows how little trust there is going into local elections.",
+      "last_time": {
+        "run_id": "2026-12-07-0000",
+        "text": "Last time the three hostages were still held and Dhaka vowed revenge. Since then the government has opened talks with the KNF."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/426838/govt-opens-talks-with-knf-to-secure-release-of-3"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/politics/426826/rizvi-says-attacks-on-security-forces-in-hill"
+        },
+        {
+          "name": "Google News: Bangladesh politics",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOU1ZqZnpFRWs4UFRVT1h0VXhNOFRqdkJrNF9TaEVmUng3cjF2VGlLX3N5U3ZQWEcyV2hYLVFEWHpCdUZQOEYwTHhFdmFnWUZQeG13YVJNbnlaZUUxN3A0d3JRU0xib0xsLTZaTEx2a0E2WHl3QjBlRFY4eHNobFZYWnBST2pMYjdIMTFSMDZMbVhKdHYxU0MyRW5OcXJkdkZCSWFNdnJkaFNLMTZzZ2JGbWhIdHlHMEdxWjEw?oc=5"
+        }
+      ]
+    },
+    {
+      "storyline": "india",
+      "new_storyline_name": null,
+      "headline": "India has not answered Bangladesh as the Ganges water treaty nears expiry",
+      "story": "Bangladesh's water resources state minister says Dhaka has repeatedly asked India for talks on renewing the Ganges treaty but has had no reply. The treaty is close to expiring and Bangladesh is weighing its options.",
+      "so_what": "The treaty sets how the dry-season river flow is shared. Without a deal, south-west Bangladesh's farms and water supply face a worse dry season, and it adds friction to an already tense relationship with Delhi.",
+      "last_time": null,
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/foreign-affairs/426815/india-yet-to-respond-as-ganges-treaty-nears"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Knesset vote and Monday's oil open",
+    "text": "Whether Eisenkot's government wins its confidence vote this week, how Brent opens after the Riyadh strike, and the NSW Ebola test result. The RBA also meets Tuesday and is expected to hold."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-11-21-0000-1",
+      "verdict": "open",
+      "text": "Brent is $91.63 against $89.22 at the take, still well under the $100 line that would prove me wrong. The Riyadh strike is a new risk to Gulf supply, so it stays open until Monday's trading shows how it is priced."
+    }
+  ],
+  "heat": {
+    "middle-east": 8,
+    "ebola-outbreak": 5,
+    "pakistan-balochistan": 5,
+    "bangladesh-politics": 6,
+    "india": 3,
+    "bangladesh-economy": 4,
+    "ai-tech-power": 5,
+    "russia-ukraine": 4,
+    "us-china": 3,
+    "oil-energy": 5,
+    "fed-rates-dollar": 4
+  }
+}
