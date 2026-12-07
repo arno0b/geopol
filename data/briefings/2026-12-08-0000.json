@@ -1,0 +1,171 @@
+{
+  "run_id": "2026-12-08-0000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "middle-east",
+    "new_storyline_name": null,
+    "headline": "Eisenkot heads for a confidence vote, and his party says he is open to hitting Iran",
+    "story": "Gadi Eisenkot says he has the votes to form a government and unseat Netanyahu, and is still talking to Netanyahu's former partners to broaden the coalition before the vote. His Yashar party denies he would stop the war on Iran, saying he is open to a new Israeli-US attack. Defence Minister Katz accuses him of rushing the announcement to head off just such a strike. Meanwhile the US admits an F-16 shot down near Hormuz was hit by another American aircraft.",
+    "so_what": "A change of prime minister does not mean a change on Iran. Eisenkot's team is signalling continuity on the war, and the US has no clear exit, so Gulf shipping stays exposed whoever governs Israel.",
+    "last_time": {
+      "run_id": "2026-12-07-1000",
+      "text": "Last time Eisenkot had just announced his 'emergency government' and the Houthis had hit Riyadh. Since then his party has said he is open to attacking Iran, and the US confirmed its F-16 loss near Hormuz was friendly fire."
+    },
+    "money_angle": "Brent is $91.91, up from Friday's $91.63. A calm open says the market does not yet see a change in the Gulf risk.",
+    "my_take": null,
+    "image": {
+      "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/738e/live/7d65a6e0-f22d-11f1-9783-c7064e7ae82a.jpg",
+      "credit": "BBC"
+    },
+    "sources": [
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "name": "The Guardian World",
+        "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/7/eisenkots-party-says-he-is-open-to-new-israeli-us-attack-on-iran?traffic_source=rss"
+      },
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/7/does-the-us-have-an-exit-strategy-for-the-iran-war?traffic_source=rss"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "bangladesh-economy",
+      "new_storyline_name": null,
+      "headline": "The Ganges treaty ends in six days and India is not offering to renew it",
+      "story": "The 1996 water-sharing treaty expires in six days. Dhaka wrote to India asking for talks, and New Delhi's reply made no specific mention of renewal. Bangladesh's Nahid says Indian goods will not enter Bangladesh without a water-sharing deal.",
+      "so_what": "Dry-season flow in the Ganges matters for farming and for the south-west. A lapse with no deal also puts trade with India, a major supplier, in play.",
+      "last_time": null,
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/foreign-affairs/426906/official-india-responds-to-bangladesh%E2%80%99s-letter-on"
+        },
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSmE4N0pjNlRkdW10elFZY1lZMlV5b1F6LWQ5bG14b2tnVDlESTI2SExSR0VkQmxqRjBrNFNEWHFncExuclFwb2tlMjZISlJhTzRJVFo5RF9fempZMm82TERtTlZwS21JTjBBaVlzRXFwV2kzRkpfY1FMSkZneXpTeU94Zk9qWnFBVHlaZmZ4ZXc0TmZMbW5wM3NWQ256R2dQdFhzbkRKVmtZcEVqMHdERkZYblpxUVRWdW1oZC1jMUtnSGpjejljc3ZVZFBONDB6aEdv?oc=5"
+        },
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYldyX1VvMi1SMUl5WGc0UmlIb2pLWmR2OHhrSGJoMmZpeVF0c25oVjRuXzNpckNPWDkxbTMwbnczOUhkM3lxbnFETWVpZk9WZlBBTUVWYUl1WEFMejBnWlJxdXE4OGxGVUlXcnBxVG81ek56V1MxX1d6V0RuWVl4QlRyQjRoS1JfaFBQT3ZBS0xqZzBIX2FvbzhjcGI0cEFkbW52TlAxckNGMHNEdERvWk00NEpxcWY0VUtXU3Z1UkF0dW9sOWZlSVVR?oc=5"
+        }
+      ]
+    },
+    {
+      "storyline": "oil-energy",
+      "new_storyline_name": null,
+      "headline": "Tanker attacks have spread beyond Hormuz to Fujairah",
+      "story": "Attacks on tankers have now reached waters outside the strait and offshore Fujairah, the UAE port that carries crude exports bypassing Hormuz. The US military also says it disabled an LPG tanker in the Gulf of Oman.",
+      "so_what": "Fujairah is the main escape route for Gulf oil. If it is not safe, the usual workaround for Hormuz stops working and the risk premium has more room to grow.",
+      "last_time": null,
+      "money_angle": "Brent is $91.91, still under $100. WTI is $83.26.",
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Tanker-Attacks-Beyond-Hormuz-Threaten-Gulf-Oil-Export-Recovery.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-military-attacks-lpg-tanker-in-gulf-of-oman?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "global-cyberattacks",
+      "new_storyline_name": "Cyberattacks on industry",
+      "headline": "A wave of cyberattacks hits LG, a Japanese IPO and South African ports",
+      "story": "LG Energy Solution has halted battery production worldwide after a cyberattack on its cloud systems that also hit other LG Group affiliates. Japan's biggest IPO of 2026 was suspended after a data breach, and South Africa's ports faced a cyber threat that was contained. Al Jazeera ties the wave to AI advances making systems easier to attack.",
+      "so_what": "Battery supply and port operations are now cyber targets. A longer LG shutdown would hit carmakers and storage projects that depend on its cells.",
+      "last_time": null,
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30e2/live/97c73750-f210-11f1-aa37-a9310bdd8731.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Cyberattack-Forces-LG-Energy-Solution-to-Halt-Battery-Production-Worldwide.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/7/japans-biggest-ipo-of-2026-suspended-after-cyberattack?traffic_source=rss"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "pakistan-balochistan",
+      "new_storyline_name": null,
+      "headline": "Pakistan blames India's spy agency for the Reko Diq attack",
+      "story": "Pakistan accuses India's intelligence agency of masterminding the attack on the copper mine that killed eight. India rejects the claim as baseless.",
+      "so_what": "Naming India turns a security failure into a diplomatic row between two nuclear states. It also gives Islamabad a reason to be tough in Balochistan, which could delay any restart of the mine.",
+      "last_time": {
+        "run_id": "2026-12-07-1000",
+        "text": "Last time officials had said a car bomb with tonnes of explosives was used. Since then Pakistan has named India's spy agency as the planner."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31e9/live/f1f6ef50-f200-11f1-a167-498c6a0dbb76.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Ganges treaty expiry on 13 December",
+    "text": "Watch for any Indian offer of talks or an interim arrangement before the treaty lapses."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-11-21-0000-1",
+      "verdict": "open",
+      "text": "Brent is $91.91 against $89.22 at the take, up about 3% and still well under the $100 line that would prove me wrong. The tanker attacks at Fujairah are a new risk, so the call is still open."
+    }
+  ],
+  "heat": {
+    "middle-east": 8,
+    "oil-energy": 6,
+    "bangladesh-economy": 6,
+    "bangladesh-politics": 5,
+    "pakistan-balochistan": 5,
+    "global-cyberattacks": 5,
+    "india": 4,
+    "russia-ukraine": 4,
+    "ai-tech-power": 4,
+    "us-china": 3,
+    "fed-rates-dollar": 3,
+    "ebola-outbreak": 4
+  }
+}

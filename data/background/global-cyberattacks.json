@@ -1,0 +1,71 @@
+{
+  "slug": "global-cyberattacks",
+  "versions": [
+    {
+      "date": "2026-12-07",
+      "how_we_got_here": "Cyberattacks on companies and infrastructure have moved from data theft to **stopping physical operations**. In 2017 the NotPetya malware, aimed at Ukraine, spread worldwide and halted shipping giant Maersk and others, with damage in the billions of dollars. In 2021 a ransomware attack on the Colonial Pipeline cut fuel supply to much of the US East Coast, and a 2023 attack on DP World disrupted Australian ports for days.\n\nTwo things changed since. Companies moved more of their work onto shared cloud and IT-service providers, so one breach can reach many firms at once. And AI tools lower the skill needed to find and use weaknesses, which is the link Al Jazeera drew in its December 2026 coverage of the latest wave.",
+      "players": [
+        {
+          "name": "Criminal ransomware groups",
+          "wants": "Money. They shut systems down and sell the key back."
+        },
+        {
+          "name": "State-linked hackers",
+          "wants": "Leverage and disruption against rivals, usually with deniability."
+        },
+        {
+          "name": "Targeted firms and ports",
+          "wants": "To restart quickly, and to avoid being blamed for weak security."
+        },
+        {
+          "name": "Governments and regulators",
+          "wants": "Rules and reporting that make critical firms secure, without choking business."
+        }
+      ],
+      "stakes": "Battery cells, ports and listings are now cyber targets. A long outage at a firm like LG Energy Solution can slow carmakers and grid-storage projects, and port disruption raises shipping costs and delays. Markets also react: a suspended IPO shows a breach can stop a deal. For Australia, ports and energy are the obvious exposure.",
+      "current_state": "As of 8 December 2026, LG Energy Solution has halted battery production worldwide after an attack detected early on Sunday on cloud-based PC systems run by its IT provider LG CNS, which said several LG Group affiliates were hit. Japan's biggest IPO of 2026 (WHI Holdings) was postponed after a data breach. South Africa's ports faced a cyber threat that was contained but adds pressure to an already struggling network. No one has been named as responsible in the reports we have.",
+      "watch_next": "- How long LG's production stays down, and whether customers report shortages.\n- Whether the attacker is named, and whether it looks criminal or state-linked.\n- Whether the IT provider (LG CNS) is the common weak point.\n- New incidents at ports or energy firms.",
+      "timeline": [
+        {
+          "date": "2017-06-27",
+          "event": "NotPetya malware spreads from Ukraine and halts firms such as Maersk."
+        },
+        {
+          "date": "2021-05-07",
+          "event": "Colonial Pipeline shuts after a ransomware attack, disrupting US East Coast fuel."
+        },
+        {
+          "date": "2023-11-10",
+          "event": "A cyber incident at DP World disrupts major Australian ports for days."
+        },
+        {
+          "date": "2026-12-06",
+          "event": "Cyberattack detected at LG Energy Solution; production halted worldwide."
+        },
+        {
+          "date": "2026-12-07",
+          "event": "Japan's biggest IPO of 2026 suspended after a data breach; South African ports report a contained cyber threat."
+        }
+      ],
+      "sources": [
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Cyberattack-Forces-LG-Energy-Solution-to-Halt-Battery-Production-Worldwide.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/7/japans-biggest-ipo-of-2026-suspended-after-cyberattack?traffic_source=rss"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "change_note": null
+    }
+  ]
+}
