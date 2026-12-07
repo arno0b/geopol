@@ -1,0 +1,171 @@
+{
+  "run_id": "2026-12-08-1000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "middle-east",
+    "new_storyline_name": null,
+    "headline": "The Houthis keep hitting Saudi Arabia, and Israel starts a seven-day clock on Eisenkot",
+    "story": "The Houthis struck Riyadh's Al Faisaliah Tower and a power plant on Farasan Island, then a second wave killed nine people, and a missile was intercepted over Riyadh on Monday night. Iran's Guards also say five tankers caught fire in the Strait of Hormuz, according to The Daily Star. In Israel the Knesset speaker formally told parliament that Gadi Eisenkot is ready to form a government, which starts a seven-day countdown to the confidence vote. Iran's foreign ministry says it makes no difference to Tehran who leads Israel.",
+    "so_what": "Saudi Arabia is now being hit in its capital, so the Gulf war is no longer just a shipping story. A new Israeli prime minister next week will not by itself calm Iran.",
+    "last_time": {
+      "run_id": "2026-12-08-0000",
+      "text": "Last time Eisenkot said he had the votes and his party said he was open to hitting Iran. Since then the Knesset clock has formally started, the Houthi attacks on Saudi Arabia have killed nine more people, and Iran reports five tankers on fire in Hormuz."
+    },
+    "money_angle": "Brent is $89.44, below Friday's $91.63, so the market is not yet pricing the Saudi strikes or the tanker fires as a lasting supply loss. Those fires are Iranian claims and not yet confirmed.",
+    "my_take": null,
+    "image": {
+      "url": "https://i.guim.co.uk/img/media/35336e97408c6e87f64ff838bb72421173a161b5/2638_0_6933_5545/master/6933.jpg?width=140&quality=85&auto=format&fit=max&s=217b6b7d1fba6969bee2edda04b41f26",
+      "credit": "The Guardian"
+    },
+    "sources": [
+      {
+        "name": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia"
+      },
+      {
+        "name": "The Guardian World",
+        "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates"
+      },
+      {
+        "name": "The Daily Star (via Google News)",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZjhzOFU4ZFlTUzRRSEM5VmJWal82ZUZaRjFKc2J3Y3o0S3RIY1Z6bS12Y"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "bangladesh-politics",
+      "new_storyline_name": null,
+      "headline": "Bangladesh says nine Indian drones crossed its airspace",
+      "story": "The army's media wing says nine suspected Indian drones entered Bangladesh through its western and north-western border on Monday, and the Air Force took 'preventive measures'. India has not been reported as responding in the feeds we have. It lands in the same week the Ganges water treaty runs out and a minister said Indian goods will not enter Bangladesh without a water deal.",
+      "so_what": "Water, trade and now airspace are piling up in one dispute with Bangladesh's biggest neighbour. Watch whether Delhi explains the drones or ignores them.",
+      "last_time": {
+        "run_id": "2026-12-07-1000",
+        "text": "Last time Dhaka was talking to the KNF over three hostages. This is a new border dispute with India on top of that."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/foreign-affairs/426936/ispr-nine-suspected-indian-drones-violate"
+        },
+        {
+          "name": "The Daily Star (via Google News)",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYldyX1VvMi1SMUl5WGc0UmlIb2pLWmR2OHhrSGJoMmZpeVF0c25oVjRuXzNpckNPWDkxbTMwbnczOUhkM3lxbnFETWVpZk9WZlBBTUVWYUl1WEFMejBnWlJxdXE4OGxGVUlXcnBxVG81ek56V1MxX1d6V0RuWVl4QlRyQjRoS1JfaFBQT3ZBS0xqZzBIX2FvbzhjcGI0cEFkbW52TlAxckNGMHNEdERvWk00NEpxcWY0VUtXU3Z1UkF0dW9sOWZlSVVR?oc=5"
+        }
+      ]
+    },
+    {
+      "storyline": "russia-ukraine",
+      "new_storyline_name": null,
+      "headline": "Britain sends more Storm Shadows as Russia's fuel supply cracks",
+      "story": "The UK will give Ukraine more Storm Shadow missiles as Zelenskyy met Prime Minister Burnham in London. At home, Ukrainian drones are hitting Russian refineries so hard that Tatneft joined Rosneft and Gazprom Neft in capping fuel sales nationwide. Russia has also banned publishing data on its power grid. The CIA director says Putin is unlikely to end the war this winter and may face pressure to negotiate in spring.",
+      "so_what": "Both sides are settling in for a long winter, but Russia's fuel and power systems are the weak spot Kyiv is exploiting.",
+      "last_time": {
+        "run_id": "2026-12-05-1000",
+        "text": "This storyline had been quiet since 5 December. Since then Britain has pledged more missiles and Russian fuel limits have spread."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/2d9ddc5043d966732c341275cd04a2db4aa3944c/1006_1190_4958_3966/master/4958.jpg?width=140&quality=85&auto=format&fit=max&s=94261db1fdc574634132dff4d87811e6",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manc"
+        },
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Tatneft-Caps-Fuel-Sales-as-Ukrainian-Drones-Cripple-Russian"
+        },
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Geopolitics/Europe/CIA-Warns-Ukraine-War-Will-Drag-On-Through-Winter.html"
+        }
+      ]
+    },
+    {
+      "storyline": "ebola-outbreak",
+      "new_storyline_name": null,
+      "headline": "The NSW traveller has malaria, not Ebola",
+      "story": "NSW Health says the man isolating at Westmead after returning from the Democratic Republic of Congo tested negative for Ebola and positive for malaria. He is receiving care. The UN has meanwhile raised its 2027 aid appeal, citing Ebola and El Niño.",
+      "so_what": "The scare for Australia is over. The outbreak in Congo is still driving a bigger aid bill.",
+      "last_time": {
+        "run_id": "2026-12-07-1000",
+        "text": "Last time he was isolating as a possible Ebola case. The test has now cleared him."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/7f6ccb70c68123b1105cb58ed26ba74c82e56d52/393_33_1665_1333/master/1665.jpg?width=140&quality=85&auto=format&fit=max&s=4ec4bc7a23dbe2b3de099e7c4561124b",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/08/nsw-man-tests-negative-for-ebola-after-returning-from-trip-to-democratic-republic-of-congo-with-symptoms"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/7/un-increases-2027-aid-appeal-citing-ebola-and-el-nino"
+        }
+      ]
+    },
+    {
+      "storyline": "ai-tech-power",
+      "new_storyline_name": null,
+      "headline": "Nvidia finds 'material weaknesses' after Huang's affair delays its filing",
+      "story": "Nvidia says it found material weaknesses in its internal financial controls tied to Jensen Huang's affair, and its shares fell further. An investor has also sued the board over rehiring Huang. Elsewhere, Tesla and SpaceX have called off their merger talks over valuation.",
+      "so_what": "A late filing at the world's biggest AI chip firm raises governance questions at the centre of the AI trade.",
+      "last_time": {
+        "run_id": "2026-12-07-0000",
+        "text": "Last time Huang was being questioned by the Senate. Now the fallout has reached Nvidia's financial reporting."
+      },
+      "money_angle": "The S&P 500 is 7,222, down from 7,297 on Friday's recorded run. The Nvidia fall is part of that, but the data here cannot isolate it.",
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc9e/live/fcdb04b0-f255-11f1-a7b6-7f8dac36caa4.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/7/nvidia-investor-sues-board-for-damage-caused-by-rehiring-huang"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Ganges treaty and Eisenkot's vote",
+    "text": "Whether India answers Dhaka on the drones and treaty talks before the Ganges deal lapses on 13 December, and how the Knesset vote goes within seven days. The RBA decision is also due today."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-11-21-0000-1",
+      "verdict": "open",
+      "text": "Brent is $89.44 against $89.22 at the take, essentially flat and well under the $100 line that would prove me wrong. The Saudi strikes and Iran's claim of five burning tankers are risks, so the call stays open."
+    }
+  ],
+  "heat": {
+    "middle-east": 8,
+    "oil-energy": 6,
+    "bangladesh-politics": 6,
+    "india": 5,
+    "russia-ukraine": 5,
+    "ebola-outbreak": 3,
+    "ai-tech-power": 5,
+    "bangladesh-economy": 5,
+    "pakistan-balochistan": 4,
+    "global-cyberattacks": 4,
+    "us-china": 3,
+    "fed-rates-dollar": 3
+  }
+}
