@@ -1,0 +1,158 @@
+{
+  "run_id": "2026-12-09-0000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "germany-far-right",
+    "new_storyline_name": "Germany's far right (AfD)",
+    "headline": "Germany's far right takes a state government for the first time since 1945",
+    "story": "Ulrich Siegmund of the AfD was elected premier of Saxony-Anhalt after winning votes from members of other parties in a secret ballot. An earlier vote had failed, and there were protests outside the parliament in Magdeburg and disturbances inside the chamber. Opponents had tried hard to block the AfD from forming its first regional government.",
+    "so_what": "The wall that kept the AfD out of power at state level has cracked, and the secret ballot shows some mainstream members were willing to help. That puts pressure on the 'firewall' in Berlin and on how Europe reads German politics.",
+    "last_time": null,
+    "money_angle": null,
+    "my_take": null,
+    "image": {
+      "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3861/live/7ca805b0-f2fd-11f1-b77b-4144a083dc41.jpg",
+      "credit": "BBC"
+    },
+    "sources": [
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "name": "The Guardian World",
+        "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "middle-east",
+      "new_storyline_name": null,
+      "headline": "A Qatari gas carrier is hit and burning in Hormuz",
+      "story": "An unknown projectile struck a Qatari LNG carrier, the Umm Slal, in the Strait of Hormuz late Monday and the fire was not contained, according to UKMTO. Qatar condemned Iran's attacks. It follows another LNG carrier hit last week, in what OilPrice calls increasingly intense Iranian attacks in retaliation for the US blockade of its ports.",
+      "so_what": "Attacks have moved from oil tankers to gas carriers, which hits Asian and European gas buyers. It also keeps talks to end the war under pressure.",
+      "last_time": {
+        "run_id": "2026-12-08-1000",
+        "text": "Last time Iran's Guards claimed five tankers were on fire in Hormuz. Now a specific Qatari ship is confirmed hit and burning."
+      },
+      "money_angle": "Brent is $90.37, up from $89.44 last run but still under $100. The market is not pricing a lasting supply loss yet.",
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/8/qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm?traffic_source=rss"
+        },
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Qatari-LNG-Tanker-Ablaze-After-Strike-in-Strait-of-Hormuz.html"
+        }
+      ]
+    },
+    {
+      "storyline": "russia-ukraine",
+      "new_storyline_name": null,
+      "headline": "Pentagon readies troop pull-backs and a Ukraine aid halt if the US shuts down",
+      "story": "The Pentagon is preparing to pull troops from Europe and halt Ukraine aid if the US government shuts down after the 11 December budget deadline, BBC reports. The move is meant to pressure both parties into a deal. Trump says a shutdown would force withdrawals from Asia, Europe and Africa, though analysts question whether he can do that.",
+      "so_what": "Ukraine and NATO allies now have a date, 11 December, on which US support could be used as a bargaining chip in a domestic budget fight.",
+      "last_time": {
+        "run_id": "2026-12-08-1000",
+        "text": "Last time Britain was sending more Storm Shadows. Now the question is whether US support holds."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "global-cyberattacks",
+      "new_storyline_name": null,
+      "headline": "Woolworths shuts online shopping and Australia Post says 5 million customers were hit",
+      "story": "Woolworths closed its online shopping and Everyday Rewards across Australia and New Zealand after a second cyber-attack within days. Separately, Australia Post says the personal details of five million customers were affected. Nestlé is also investigating a cyber-attack where hackers reportedly demand $80m.",
+      "so_what": "Two of Australia's most-used household brands are hit in one week. Expect scam messages that use leaked details.",
+      "last_time": {
+        "run_id": "2026-12-08-0000",
+        "text": "Cyber-attacks were already in the picture last run. This round hits Australian retail and the postal service directly."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/f034c27ead66c4e73877c5ee47ed52c78944d21a/1333_0_6663_5331/master/6663.jpg?width=140&quality=85&auto=format&fit=max&s=7da6431ae8938a924f6fc286ef1ff32e",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "bangladesh-politics",
+      "new_storyline_name": null,
+      "headline": "India says it doesn't know Hasina's plans as Dhaka summons its envoy",
+      "story": "Foreign Secretary Vikram Misri says India is unaware of any plan by Sheikh Hasina to return to Bangladesh, and that Dhaka's extradition request is being examined under existing law. Bangladesh summoned India's acting high commissioner, and the Ganges water treaty lapses this week with no talks on its future.",
+      "so_what": "Extradition, water and the border drones are now one dispute with India, days before the treaty expires.",
+      "last_time": {
+        "run_id": "2026-12-08-1000",
+        "text": "Last time Dhaka said nine Indian drones crossed its airspace. Now India has answered on Hasina, and the summons shows tensions are rising."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/foreign-affairs/427008/vikram-misri-india-unaware-of-hasina%E2%80%99s-return"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/8/bangladesh-and-india-face-a-ganges-dilemma-as-water-treaty-nears-expiry?traffic_source=rss"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "11 December budget deadline",
+    "text": "Whether the US government shuts down and the Pentagon follows through on Europe and Ukraine, plus the Ganges treaty lapse and Eisenkot's confidence vote."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-11-21-0000-1",
+      "verdict": "open",
+      "text": "Brent is $90.37 against $89.22 at the take, well under the $100 line that would prove me wrong. The burning Qatari carrier is a risk, but flows have not visibly collapsed, so the call stays open."
+    }
+  ],
+  "heat": {
+    "germany-far-right": 6,
+    "middle-east": 8,
+    "oil-energy": 6,
+    "russia-ukraine": 6,
+    "global-cyberattacks": 6,
+    "bangladesh-politics": 6,
+    "india": 5,
+    "ai-tech-power": 4,
+    "ebola-outbreak": 2,
+    "bangladesh-economy": 4,
+    "pakistan-balochistan": 3,
+    "us-china": 3,
+    "fed-rates-dollar": 3
+  }
+}

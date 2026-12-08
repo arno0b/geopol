@@ -1,0 +1,51 @@
+{
+  "slug": "germany-far-right",
+  "versions": [
+    {
+      "date": "2026-12-08",
+      "how_we_got_here": "The Alternative for Germany (AfD) was founded in 2013 and moved steadily to the right, growing into a major force in eastern German states. Other German parties have long kept a 'firewall', refusing to govern with it or rely on its votes. Saxony-Anhalt, in the east, has been one of its strongest regions.",
+      "players": [
+        {
+          "name": "AfD",
+          "wants": "To turn its regional strength into government power and break the firewall."
+        },
+        {
+          "name": "Mainstream parties (CDU, SPD, Greens)",
+          "wants": "To keep the AfD out of power without losing voters to it."
+        },
+        {
+          "name": "Ulrich Siegmund",
+          "wants": "To run Saxony-Anhalt as the AfD's first state premier."
+        }
+      ],
+      "stakes": "A first far-right state government since 1945 tests whether the firewall can hold in Berlin. It also affects how Germany's allies and markets read its stability, and its Ukraine and EU policy.",
+      "current_state": "On 8 December 2026 Ulrich Siegmund was elected premier of Saxony-Anhalt in a secret ballot, helped by votes from members of other parties, after an earlier vote failed. There were protests outside the parliament in Magdeburg and disturbances inside the chamber.",
+      "watch_next": "Who in the other parties voted for him and what consequences they face; the first AfD government's moves on policing, media and Ukraine; calls to ban the party; and whether the firewall holds at federal level.",
+      "timeline": [
+        {
+          "date": "2013-02-06",
+          "event": "AfD is founded."
+        },
+        {
+          "date": "2026-12-08",
+          "event": "An earlier vote to put the AfD in control of Saxony-Anhalt fails."
+        },
+        {
+          "date": "2026-12-08",
+          "event": "Ulrich Siegmund is elected premier of Saxony-Anhalt."
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates"
+        }
+      ],
+      "change_note": null
+    }
+  ]
+}
