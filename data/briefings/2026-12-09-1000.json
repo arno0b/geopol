@@ -1,0 +1,167 @@
+{
+  "run_id": "2026-12-09-1000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "ai-tech-power",
+    "new_storyline_name": null,
+    "headline": "The US charges three over Nvidia chips sent to China, and the trail leads to Megaspeed",
+    "story": "The Justice Department charged three people with illegally diverting servers built with Nvidia technology to China. One is a Chinese executive who allegedly worked for Megaspeed, the Singapore firm already at the centre of the scandal around Nvidia boss Jensen Huang's affair with a suspected Chinese spy. Nvidia's top lawyer also told Congress the company made a 'non-public' agreement with China. Nvidia shares fell further as the affair delayed its financial filing.",
+    "so_what": "Export controls are now being enforced through criminal cases, not just rules on paper, and they are landing on the world's most valuable chip firm. Expect more scrutiny of middlemen in Singapore and elsewhere.",
+    "last_time": {
+      "run_id": "2026-12-08-1000",
+      "text": "Last time Nvidia had found 'material weaknesses' after Huang's affair delayed its filing. Since then the US has filed criminal charges tied to Megaspeed, and a 'non-public' deal with China has come out in Congress."
+    },
+    "money_angle": "Nvidia shares fell further today; the risk is a legal and policy overhang, not weaker chip demand.",
+    "my_take": null,
+    "image": {
+      "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b394/live/785bc720-f32b-11f1-be71-e7f20e05de79.png",
+      "credit": "BBC"
+    },
+    "sources": [
+      {
+        "name": "The Guardian World",
+        "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china"
+      },
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "name": "BBC Business",
+        "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "middle-east",
+      "new_storyline_name": null,
+      "headline": "Eisenkot says he has the votes to replace Netanyahu, and Israel kills Hamas's military chief",
+      "story": "Gadi Eisenkot says he has secured enough support to form a governing coalition, and reports say an attempt to torpedo him backfired. Hurdles remain before a new government is sworn in. Separately, Israel says it killed Hamas's military chief in Gaza.",
+      "so_what": "A change of prime minister would reshape Israel's approach to Iran, Gaza and Washington, but the Gaza killing is a reminder that fighting does not wait for politics.",
+      "last_time": {
+        "run_id": "2026-12-08-1000",
+        "text": "Last time the Houthi strikes on Saudi Arabia were pressing and Israel had started a seven-day clock on Eisenkot. He now says he has the numbers."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f751/live/f4e601e0-f261-11f1-96a0-edd3735fea89.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcDJwT2NCbWdLNHJ6Y1JxUnFYbzU4OXJfUDhoSmJyNG54dVo2Z1B2UGFCelJrZEFNV1pnU1ZFMkhIRGJHUEZKN2lxempPRWphVnBTcGZnaTcydjB2a2JyV2pnQzk3eGJpdURGZWViU0h5NTRzS0lJUUsxSTJnT1hRaG1YRkt2NDZuQXJyeFQ0VXhNMU8tbnVXSlpfbnVibXpHQ0p1SmZKeVZCOUhrZ0ZNS0xlQTZhQzl3WVBtTg?oc=5"
+        },
+        {
+          "name": "NPR World",
+          "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz"
+        },
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxON210S3FMNzhGTGpEQVRfTXdOekJlWEJyV3BVWEVRRWVmQl9IWVhLLXBnX1d5dEFDdkFxcEpxaHpncWFEWU1QbDl4LTdqc0k5VU5GWWQxSFB1M1ZoTmV6YTMyY3hmS1hXeTh5MzlMMTZnRXQtRlVrVmpVTU10WmJtUUczcGQzdnVvQzJhRjFOWkZTOE1mR0xWUXRFM19fNVR4YUxIdWlB?oc=5"
+        }
+      ]
+    },
+    {
+      "storyline": "bangladesh-politics",
+      "new_storyline_name": null,
+      "headline": "Three Bangladesh border guards die in a hill tracts ambush as the Ganges clock runs down",
+      "story": "Three BGB members were killed in an ambush blamed on the KNF in the Chittagong Hill Tracts. Three other guards are held hostage and the BGB says it is confident they are alive as talks go on. The army says operations and talks with the KNF will run together. Meanwhile Delhi is reported to be linking the Ganges water treaty to leadership talks. Separately, Moody's rated Bangladesh's macro picture 'Very Weak+' and called its banks 'very weak'.",
+      "so_what": "Dhaka is dealing with an armed group on its southeast edge while its biggest neighbour holds back on water. Both test how firm the new government can be.",
+      "last_time": {
+        "run_id": "2026-12-08-1000",
+        "text": "Last time Bangladesh said nine Indian drones had crossed its airspace; India now denies any drone flights, and the Ganges treaty is days from lapsing."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSExRRkcxOVdKUFFhbkNjcVIzb0lWTWd4Wm5KUFViRnpKSUIzZENGNlBrdzBqMEdtdnJhUG5BbEZWaW9JY0NwNjF2bmpIVWlwZWVoWjcyZ0w5OGN3dkZ2MmdXOUVXX1FWNHMwQ2RxUkQ5MS1nWkpXSHJhT0l5eTRMQ2J4V2VQbHRaX3dzcl8zWUQxUQ?oc=5"
+        },
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdkJjMjhIMHQ1SElFZDZxUEtMTVVsVVNnZjNqUDhRakNYN2hZRTN6Umpua2xsVEdfZUpOX0hsODJjZWU4YmdSZFAwN19UQ2FZVHdtclBnR3hFR3hhSHFHOVhESUNKUkgyR1k4b24xa3lfZkdaeVV3Mkl4MHpCZjROQUFhdFlKVXM3d3p4U1hFck9vaUR1cUJuNnpaRE9yUF9iNl9vTTlIdnU?oc=5"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/427039/bgb-confident-three-knf-hostages-alive-as-talks"
+        },
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcVFsQU5pQ0pONURuWmI0MkFERmFTT1pIbXc2NTNyZm1xdUlrZ1l0VmlwMklIMFlnNTFfMklsQmkxeFZ1Uld3TER3ZFQ3NW1IWGdZdHlfVXdBbkV5Vmp6UFlHdHZyeW13VWZ5VFhyS0JLRFQ0c0F3Y1BLQjI0eFpqX3RzMGNERkVOYkNrN0pEUUo5cDh2X3MxOVZPUVFIMlhG?oc=5"
+        },
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbmpPaVpFaWtkeVlZN3BNUFBCTzVrdlh1YV9BdDMyY3FXaUtEcVVQcGd3WUhGYklLRklrUUdOMzBuZFVRYlc1Y1NqTjVPdXRsQVRGQlNma0pkZDRFWHJmODJiSUpMRXYyek5JX2hMT2dEQlhyZ0NLVE9XdGRiOUtyWGtfWWNZN0pmT3J6cVRHOUw4U0dkQjlLRlFibmZteHdxa0N2aE9NWWs?oc=5"
+        },
+        {
+          "name": "Google News: Bangladesh economy",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNTR2eW1leVkyUTBlYTRJNmtEeGVoenhWV05STVZvRklMalhJcG15Qy1iWjl4S05zWHM1V2pmX1VYdmJKbFd3WEhYLTdaTjZZc3NpQTJ5UkJHclFEdFV0N0hFN19xMHJESWd4SDJlS3Fzbk55Qjc1RWI1NkpfRHBLTm80MFhkYUFIZzE2UndfcklVdldwU3NBRS00ZDhXeGRJRm1iZnppZzcxRkthSTA0V2JHX2o0dnpRSnFsYQ?oc=5"
+        }
+      ]
+    },
+    {
+      "storyline": "pakistan-balochistan",
+      "new_storyline_name": null,
+      "headline": "Pakistan strikes inside Afghanistan after the Reko Diq mine attack",
+      "story": "Pakistan says it killed dozens of militants in an overnight strike in Afghanistan's Nimroz province. Islamabad blames Afghanistan-based militants for the deadly attack on the Reko Diq copper-gold mine in Balochistan.",
+      "so_what": "Pakistan is staking its mining push on security it does not yet have, and cross-border strikes risk a wider fight with the Taliban.",
+      "last_time": {
+        "run_id": "2026-12-08-0000",
+        "text": "Last time Pakistan blamed India's spy agency for the attack. It is now pointing at militants based in Afghanistan and has hit back across the border."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/will-balochistan-militancy-harm-pakistan-s-foreign-investment-push/a-80161468?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/business/materials/deadly-attack-on-reko-diq-copper-gold-mine-in-pakistan-5-things-to-know"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "11 December budget deadline",
+    "text": "The US shutdown deadline that could trigger Pentagon pull-backs, plus Eisenkot's swearing-in and the Ganges treaty lapse."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-11-21-0000-1",
+      "verdict": "open",
+      "text": "Brent is $90.72 against $89.22 at the take, up under 2% and well below the $100 line that would prove me wrong. OilPrice reports it dipping under $90 on weak 2027 demand, so supply fears are not winning yet."
+    }
+  ],
+  "heat": {
+    "ai-tech-power": 6,
+    "middle-east": 8,
+    "bangladesh-politics": 7,
+    "bangladesh-economy": 5,
+    "pakistan-balochistan": 5,
+    "us-china": 4,
+    "germany-far-right": 5,
+    "global-cyberattacks": 5,
+    "russia-ukraine": 6,
+    "oil-energy": 5
+  }
+}
