@@ -1,0 +1,177 @@
+{
+  "run_id": "2026-12-10-0000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "fed-rates-dollar",
+    "new_storyline_name": null,
+    "headline": "The Fed is set to raise rates into a jobs slump, while Trump's team leans on it to cut",
+    "story": "The Federal Reserve is expected to raise interest rates this week, even though the US lost 6,000 jobs in November. Trump has posted that rates are too high, and reports say his executive assistant Natalie Harp emailed Fed board members over the weekend urging a cut. The Fed is caught between war-driven energy inflation and a weakening labour market.",
+    "so_what": "A hike under open White House pressure tests how independent the Fed really is. If it holds firm, borrowing costs stay high for mortgages and businesses, including in Australia, where the RBA has warned 2027 will be difficult.",
+    "last_time": {
+      "run_id": "2026-12-05-1000",
+      "text": "Last time US jobs had shrunk by 6,000 just before the Fed's decision. Since then the market has priced a hike anyway, and Trump's team has gone public in pushing for a cut."
+    },
+    "money_angle": "The US dollar index is at 104.7 and gold at $3,794. A hike supports the dollar; a Fed seen bowing to pressure would hurt it and help gold.",
+    "my_take": null,
+    "image": {
+      "url": "https://i.guim.co.uk/img/media/f5ba7fb9893245be78209a25dbfb677e5bcbc0a3/55_326_3682_2947/master/3682.jpg?width=140&quality=85&auto=format&fit=max&s=5ac76a9e46b7808132008baa4a52eb76",
+      "credit": "The Guardian"
+    },
+    "sources": [
+      {
+        "name": "The Guardian World",
+        "url": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp"
+      },
+      {
+        "name": "The Guardian World",
+        "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "middle-east",
+      "new_storyline_name": null,
+      "headline": "Israel's Knesset votes Thursday on Eisenkot, and Hezbollah shuts down Beirut",
+      "story": "Gadi Eisenkot's confidence vote is Thursday and could come down to a single member, after days of tense talks. Separately the Knesset overturned Netanyahu's judicial reforms. In Lebanon, Hezbollah supporters held their ninth and biggest day of protests, closing roads across Beirut.",
+      "so_what": "A new Israeli government could change how the war with Iran and Hamas is run. Lebanon's streets add a second front of instability just as the Gulf is already under strain.",
+      "last_time": {
+        "run_id": "2026-12-09-1000",
+        "text": "Last time Eisenkot said he had the votes. The vote now has a date, Thursday, and it looks tight."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-overturns-netanyahus-judicial-reforms?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/9/beirut-roads-reopen-after-ninth-and-largest-day-of-hezbollah-protests?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "russia-ukraine",
+      "new_storyline_name": null,
+      "headline": "Putin says Russia will take all of Donetsk and Zaporizhzhia as US support wobbles",
+      "story": "Putin said Russia will capture all of the Donetsk and Zaporizhzhia regions, and his top commander says troops are near Zaporizhzhia city and preparing to storm it. Zelenskyy has suggested the White House does not want Ukraine to win. The Pentagon is preparing to halt Ukraine aid if the US government shuts down after 11 December.",
+      "so_what": "Moscow is pushing at the moment Washington is distracted and threatening to cut support. Europe is left to cover the gap.",
+      "last_time": {
+        "run_id": "2026-12-09-0000",
+        "text": "Last time the Pentagon was readying troop pull-backs and an aid halt. Now Putin has set maximalist goals and Zelenskyy is openly doubting Washington."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions?traffic_source=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "oil-energy",
+      "new_storyline_name": null,
+      "headline": "Iran shuts down for a day to save fuel, and Brent is back near $88",
+      "story": "Iran closed government offices and businesses for a day to conserve fuel, an open admission that the war and US strikes on its gas infrastructure are hurting at home. Leaders warned the winter will be worse. Washington also announced new sanctions on a shipping network it says smuggled Iranian oil past its blockade. Goldman says Gulf exports in November were still 88% of last year's level.",
+      "so_what": "Iran is under real pressure, but oil flows are holding up, so prices are not spiking. Asian diesel premiums for 2027 have tripled, which is where the pain shows.",
+      "last_time": {
+        "run_id": "2026-12-09-1000",
+        "text": "Last time Brent was about $90.7. It is now $88.45, so the tanker attacks have not tightened supply."
+      },
+      "money_angle": "Brent is $88.45 and WTI $82.48. Morgan Stanley cut its Q1 2027 forecast to $95 on a looming supply glut.",
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/091011c070cc5eaad1e0622d575c62ed77854d8a/426_0_4373_3499/master/4373.jpg?width=140&quality=85&auto=format&fit=max&s=e02e87eb3f71fdaca94d7a24b7942ecb",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies"
+        },
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Climbs-Back-Above-90-as-Middle-East-Tensions-Rise.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target?traffic_source=rss"
+        },
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Sees-Gulf-Oil-Exports-Recovering-Despite-Tanker-Attacks.html"
+        }
+      ]
+    },
+    {
+      "storyline": "bangladesh-economy",
+      "new_storyline_name": null,
+      "headline": "Bangladesh's economy shrinks again as ADB cuts growth to 3.5% and Moody's calls banks very weak",
+      "story": "The ADB cut Bangladesh's FY27 growth forecast to 3.5%, following the IMF and World Bank, and expects inflation of 9.5%. A purchasing managers' survey shows the economy back in contraction in November amid unrest. Moody's rated the banking sector 'very weak'.",
+      "so_what": "Weak growth, high prices and fragile banks leave little room for the next government. Garment exports and the new wage rise are under more strain.",
+      "last_time": {
+        "run_id": "2026-12-08-0000",
+        "text": "Last time the focus was the Ganges treaty and the garment wage. The numbers now confirm how weak the economy is going into the election season."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Google News: Bangladesh economy",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPR1l2M0paZkRjUUp1UWFINDRORGE0dDY3VlFWamJQYWZMWC1DdzlnSURPc2F3RGlBMkR1R0Fnd0k4OFdNMC1jYkZhTF9iTDBKZ1l3eVFaMjN5QWlkOFFCTTJLaFFSbm8tczcxWDZ4VERmYjBESzN3R0pNYnJKM0RMNkNLeU9PMW9aLXp0Ym5JVUZNOHNqZTB5cF9CY2FIcFo3VFh4bW9UeFQ0RGtNeWlHVkxfRkNkd3lNTEgzNg?oc=5"
+        },
+        {
+          "name": "The Daily Star (via Google News)",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcXJoXzRBZDZiUFFKOXZDUTEyT2JVRkJ2U041VzFsQTdDZGNCTHVuT0JmRExwVVh5SnMzT3VYY2FaZlRMa0JleldvTUZ0OU1fLThuMEpJV1pCek5mSGUtN0ZpMTlnZ1dCT2V4SzdqNzY4TXVVR0JIM24tTFVPb0R1cWRlNXo4akQ2c2plbzZvYWRHaTN4NVJIYUl1UnRFdjJzUldZNW5aakJHbGdjV1ln?oc=5"
+        },
+        {
+          "name": "The Daily Star (via Google News)",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbmpPaVpFaWtkeVlZN3BNUFBCTzVrdlh1YV9BdDMyY3FXaUtEcVVQcGd3WUhGYklLRklrUUdOMzBuZFVRYlc1Y1NqTjVPdXRsQVRGQlNma0pkZDRFWHJmODJiSUpMRXYyek5JX2hMT2dEQlhyZ0NLVE9XdGRiOUtyWGtfWWNZN0pmT3J6cVRHOUw4U0dkQjlLRlFibmZteHdxa0N2aE9NWWs?oc=5"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Fed decision, 11 December deadline",
+    "text": "Whether the Fed hikes and how Trump reacts, the US budget deadline on 11 December, Eisenkot's Thursday vote, and the Ganges treaty lapse on 13 December."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-11-21-0000-1",
+      "verdict": "open",
+      "text": "Brent is $88.45 against $89.22 at the take, slightly lower and well under the $100 line that would prove me wrong. Flows have held up, so waiting for a clear break was the right call so far, but the call stays open."
+    }
+  ],
+  "heat": {
+    "fed-rates-dollar": 5,
+    "middle-east": 8,
+    "russia-ukraine": 6,
+    "oil-energy": 5,
+    "bangladesh-economy": 5,
+    "bangladesh-politics": 5,
+    "ai-tech-power": 5,
+    "pakistan-balochistan": 4,
+    "global-cyberattacks": 4,
+    "germany-far-right": 4,
+    "us-china": 3,
+    "india": 4
+  }
+}
