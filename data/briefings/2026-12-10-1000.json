@@ -1,0 +1,180 @@
+{
+  "run_id": "2026-12-10-1000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "fed-rates-dollar",
+    "new_storyline_name": null,
+    "headline": "The Fed hikes anyway, unanimously, and says more is coming",
+    "story": "The Federal Reserve raised interest rates by a quarter point, its second hike this year, and the vote was unanimous. It signalled more increases in 2027 to fight inflation, despite Trump calling higher rates 'very unfair' and his team pushing for a cut. The central bank chose inflation over a weakening jobs market.",
+    "so_what": "The Fed just showed it will not bend to open White House pressure, at least for now. Borrowing costs stay high for mortgages and businesses, including in Australia.",
+    "last_time": {
+      "run_id": "2026-12-10-0000",
+      "text": "Last time a hike was expected and Trump's team was pushing for a cut. The hike has now happened, with no dissent, and more are flagged."
+    },
+    "money_angle": "The US dollar index is 104.6 and gold $3,859. A Fed that holds firm supports the dollar; any sign of bowing to Trump would hit it.",
+    "my_take": null,
+    "image": {
+      "url": "https://i.guim.co.uk/img/media/e775d7c1d92457939118a449ae566f81ede4cc7d/0_0_1920_1536/master/1920.jpg?width=140&quality=85&auto=format&fit=max&s=971d86aa31af954b26a55217a21f2009",
+      "credit": "The Guardian"
+    },
+    "sources": [
+      {
+        "name": "The Guardian Business",
+        "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation"
+      },
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year?traffic_source=rss"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "germany-far-right",
+      "new_storyline_name": null,
+      "headline": "Germany's first far-right state leader since 1945 takes office, and Merz is fighting claims his own party helped",
+      "story": "The AfD's Ulrich Siegmund has become premier of Saxony-Anhalt and named an all-male eight-member cabinet. Chancellor Merz furiously denied that members of his own CDU helped put him in, and threatened to expel anyone found to have done so. Farage says he would speak to the AfD.",
+      "so_what": "The wall against the far right is now broken at state level, and the question of whether the CDU cooperates will shape Merz's coalition and Europe's politics.",
+      "last_time": null,
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/f4ed0ae323853a27e5eb6819d8aa1a51b0b65ad4/0_0_3668_2935/master/3668.jpg?width=140&quality=85&auto=format&fit=max&s=791b8a50444c1e9044df7d489f629923",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/09/germany-friedrich-merz-afd-saxony-anhalt"
+        },
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/09/whos-who-in-the-all-male-afd-cabinet-appointed-by-ulrich-siegmund-in-saxony-anhalt"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/9/why-has-the-far-right-won-power-in?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "middle-east",
+      "new_storyline_name": null,
+      "headline": "Houthis hit Riyadh's Kingdom Tower as Saudi forces strike back, with Israel's vote due Thursday",
+      "story": "A Houthi projectile hit Saudi Arabia's Kingdom Tower, injuring 13, the second strike on a Riyadh skyscraper in a week. The Saudi-led coalition and Yemeni government forces then hit Houthi areas including Sanaa. In Israel, Eisenkot has secured an ultra-Orthodox party and the Knesset votes on his government on Thursday.",
+      "so_what": "The Gulf war is widening into a direct Saudi-Houthi fight. A new Israeli government could change how the wider war is run.",
+      "last_time": {
+        "run_id": "2026-12-10-0000",
+        "text": "Last time the focus was Eisenkot's vote and Beirut protests. Now Saudi Arabia is hit directly and has hit back."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/a749f10a183cdb3bd1762ab115f5eb7f09b33123/111_0_3780_3024/master/3780.jpg?width=140&quality=85&auto=format&fit=max&s=dd64a7a69e2725b10ec7413e16fd114d",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike?traffic_source=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "russia-ukraine",
+      "new_storyline_name": null,
+      "headline": "Rubio calls Zelenskyy 'ungrateful' as a US shutdown threatens Ukraine aid",
+      "story": "Rubio said Zelenskyy should show gratitude, and backed Trump's threats over troops and Ukraine aid, after Zelenskyy said Washington does not want Ukraine to win. The House passed a stopgap funding bill, but its Senate fate is unclear before Friday's deadline.",
+      "so_what": "Kyiv's relationship with Washington is getting worse just as Russia presses its offensive, leaving Europe to cover the gap.",
+      "last_time": {
+        "run_id": "2026-12-10-0000",
+        "text": "Last time Putin vowed to take all of Donetsk and Zaporizhzhia. Now the US has publicly rebuked Zelenskyy."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0fa5/live/65011040-f3fd-11f1-a443-271e54337b63.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/9/rubio-backs-trumps-troop-ukraine-aid-threats-makes-all-the?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "bangladesh-economy",
+      "new_storyline_name": null,
+      "headline": "Bangladesh's banks rated 'very weak' while Dhaka seeks support for LDC graduation",
+      "story": "Moody's very weak assessment of Bangladesh's banks has economists pointing to a deep banking crisis. Separately, Dhaka is asking for stronger global support to manage its graduation from least-developed-country status.",
+      "so_what": "Fragile banks and the loss of LDC trade perks would squeeze an economy already contracting, leaving the next government little room.",
+      "last_time": {
+        "run_id": "2026-12-10-0000",
+        "text": "Last time the ADB cut growth to 3.5% and Moody's was first mentioned. Economists now say the banking problem is the core issue."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Google News: Bangladesh economy",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ0dQNy1fR2JuTVJBa3FkNFRUSTA5cGcwN0VfSTB4Wjh6NGlDSG1pU0pBZkItbjFxcTAtMm1kM3JyaDlfRnVqdnBSbFhMWUh3NjFERHNTV3gtMVBVOWdVTlJvajhCejhkcmY4TUx6WFR5VURfbnRNZXAwd1FJb3ZxazNVODJGZzItTWdUcUVJb2dmMW05RlVWNlhTckNYemRPM1Z5RUR5M05PSnBLa1pLMkZjMmtBdXUtbGRodWln?oc=5"
+        },
+        {
+          "name": "Google News: Bangladesh economy",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdjV4Vm5vVmlaSm5icHlLSWRmMFcwUEpGSno0NU40aUdNakQyc0xXcWhBb1dYSkpfVDYxbDBEY2hUREpiY1U5VW1YMzQ1cmNwQjkwS1ktOXBnYnV6cC1kb0c3Q0N0TmVXWXZoVlNVV0xJS3lXb2dYbnBPaUgzLUpVVkNlRXJqWlIwTmU0cUI4UWlxQ201bmVLeDBlVXl3a2J6OXN4NXNXZw?oc=5"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Knesset vote, US shutdown deadline",
+    "text": "Eisenkot's confidence vote Thursday, and the US funding deadline on Friday that could halt Ukraine aid."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-11-21-0000-1",
+      "verdict": "open",
+      "text": "Brent is $88.13 against $89.22 at the take, well under the $100 line that would prove me wrong. Flows are holding, so waiting was right so far, but the call stays open."
+    }
+  ],
+  "heat": {
+    "fed-rates-dollar": 6,
+    "middle-east": 8,
+    "russia-ukraine": 6,
+    "germany-far-right": 6,
+    "bangladesh-economy": 5,
+    "oil-energy": 4,
+    "bangladesh-politics": 4,
+    "ai-tech-power": 4,
+    "pakistan-balochistan": 3,
+    "global-cyberattacks": 4,
+    "us-china": 3,
+    "india": 4
+  }
+}
