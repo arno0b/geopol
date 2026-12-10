@@ -1,0 +1,167 @@
+{
+  "run_id": "2026-12-11-1000",
+  "kind": "full",
+  "story_of_day": {
+    "new_storyline_name": null,
+    "last_time": {
+      "run_id": "2026-12-10-1000",
+      "text": "The Fed hiked unanimously and signalled more in 2027. Now the inflation data shows why, and the market is reacting."
+    },
+    "money_angle": "S&P 500 at 7,046.57 after the fall. US dollar index 105.67, AUD/USD 0.6507, gold $3,705.",
+    "my_take": null,
+    "image": {
+      "url": "https://i.guim.co.uk/img/media/af5ba4661bee33d67a68bb3dda34f5bfe9c0f84a/333_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=bbb68b31f8a1a02a88fbe00c4fb25b27",
+      "credit": "The Guardian"
+    },
+    "storyline": "fed-rates-dollar",
+    "headline": "Inflation is stuck at 3.7% and Wall Street drops 2.9%",
+    "story": "A day after the Fed hiked and promised more, November inflation came in at 3.7% a year. The S&P 500 fell 2.9% and the Dow lost 3.1%, more than 1,500 points. Investors are worried about two things at once: higher rates, and the huge sums being spent on AI.",
+    "so_what": "Higher-for-longer rates hit the expensive AI stocks that carried the market. For Australians, a stronger US dollar and weaker shares can push the AUD and the ASX around when they open today.",
+    "sources": [
+      {
+        "name": "The Guardian World",
+        "url": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "new_storyline_name": null,
+      "last_time": {
+        "run_id": "2026-12-11-0000",
+        "text": "Huang took a $1 salary and faced the hearing. Now he has testified and promised a new sales model."
+      },
+      "money_angle": "AI overspending fears were named as one cause of today's Wall Street fall.",
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/c20d4ee566b6b36094da3b19c25fd73d05092d37/1176_133_3904_3123/master/3904.jpg?width=140&quality=85&auto=format&fit=max&s=dd71664eabaf327d50868397bbe11425",
+        "credit": "The Guardian"
+      },
+      "storyline": "ai-tech-power",
+      "headline": "Nvidia's CEO says sorry to Congress, and a datacentre for Anthropic is paused",
+      "story": "Jensen Huang told a classified House hearing he regrets the China chip scandal and confirmed he once held security clearances. He also said Nvidia will overhaul how it sells chips to curb smuggling. Separately, Nscale, backed by Nvidia, paused construction at a West Virginia datacentre built for Anthropic, citing financing pressure.",
+      "so_what": "Washington is tightening its grip on who gets top chips, while the money behind the AI buildout looks less certain. Both feed the market jitters.",
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+        },
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian Business",
+          "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing"
+        }
+      ]
+    },
+    {
+      "new_storyline_name": null,
+      "last_time": {
+        "run_id": "2026-12-11-0000",
+        "text": "Dhaka was waiting on the hill tracts abductees. Hostage release now looks closer, and the treaty deadline is almost here."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "storyline": "bangladesh-politics",
+      "headline": "The Ganges treaty lapses with no deal as political violence flares at home",
+      "story": "The 30-year Ganges water treaty with India runs out on 13 December. Dhaka wants guaranteed flows and is keeping a UN route open, while Delhi wants revised terms. At home, three Jamaat leaders' houses were torched after a Jubo Dal leader was shot dead, and hopes are rising that the three KNF hostages will be freed.",
+      "so_what": "A lapsed water treaty on top of the drone dispute makes Dhaka-Delhi relations worse. Violence between BNP and Jamaat supporters tests the new government.",
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/foreign-affairs/427246/ganges-treaty-expires-tomorrow-no-new-deal-in"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/nation/427250/three-jamaat-leaders%E2%80%99-houses-torched-after-jubo"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/427247/hopes-rise-for-release-of-three-knf-hostages"
+        }
+      ]
+    },
+    {
+      "new_storyline_name": null,
+      "last_time": {
+        "run_id": "2026-12-11-0000",
+        "text": "The Knesset approved his government. Now he is sworn in and the focus moves to what he does."
+      },
+      "money_angle": "Brent is $89.59, little changed.",
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/9bf231ed755eb2b877f7485db696b92922a221b8/290_137_3447_2758/master/3447.jpg?width=140&quality=85&auto=format&fit=max&s=3817c80c5bd15fb147861097f9be6990",
+        "credit": "The Guardian"
+      },
+      "storyline": "middle-east",
+      "headline": "Eisenkot is sworn in, and the US says Iran has lost $35 billion",
+      "story": "Gadi Eisenkot took office as Israel's prime minister, promising to heal national division and restore Israel's standing. Trump said he will 'be excellent'. US Central Command says its naval blockade has cost Iran over $35 billion in oil income, and Iran shut public offices for a day to save fuel.",
+      "so_what": "A new Israeli leader may change Washington's tone, but the Gulf war and the blockade still drive oil. Iran's strain raises the chance of both a deal and a lashing out.",
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu"
+        },
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Claims-Iran-Has-Lost-35-Billion-in-Oil-Revenue.html"
+        },
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Energy/Energy-General/Iran-Shuts-Down-Public-Institutions-as-Energy-Crisis-Deepens.html"
+        }
+      ]
+    },
+    {
+      "new_storyline_name": null,
+      "last_time": {
+        "run_id": "2026-12-11-0000",
+        "text": "Putin offered 'security guarantees'. The same press conference also set a spring target for Donetsk."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3b3/live/efecbb40-f4d0-11f1-9160-45f9eb3457b6.jpg",
+        "credit": "BBC"
+      },
+      "storyline": "russia-ukraine",
+      "headline": "A Ukrainian strike kills 14 in Taganrog as Putin sets spring for Donetsk",
+      "story": "Authorities say a Ukrainian strike on the Russian city of Taganrog killed 14, with nine still missing. Putin said at his year-end conference that Russia aims to control all of Donetsk by spring. The US funding deadline today could stall American aid to Ukraine.",
+      "so_what": "Both sides are escalating while US support is uncertain, which makes a quick ceasefire unlikely.",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/putins-year-in-review-in-russia-what-are-the-key-takeaways?traffic_source=rss"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "US funding deadline and Ganges lapse",
+    "text": "Whether the US government shuts down today, how the ASX and AUD react to the Wall Street fall, and what Dhaka does when the Ganges treaty lapses on 13 December."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-11-21-0000-1",
+      "verdict": "open",
+      "text": "Brent is $89.59 against $89.22 at the take, essentially flat and well under the $100 line that would prove me wrong. Flows are holding, so waiting was right so far, but the call stays open."
+    }
+  ],
+  "heat": {
+    "fed-rates-dollar": 7,
+    "ai-tech-power": 6,
+    "bangladesh-politics": 6,
+    "middle-east": 8,
+    "russia-ukraine": 7,
+    "oil-energy": 4,
+    "germany-far-right": 4,
+    "us-china": 3
+  }
+}
