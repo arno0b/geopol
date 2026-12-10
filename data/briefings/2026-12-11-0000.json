@@ -1,0 +1,151 @@
+{
+  "run_id": "2026-12-11-0000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "middle-east",
+    "new_storyline_name": null,
+    "headline": "Netanyahu is out: Eisenkot's government takes over, and Iran is watching",
+    "story": "Israel's Knesset approved Gadi Eisenkot's government, ending Netanyahu's long run as prime minister. The new cabinet includes rival hawks and returning ultra-Orthodox ministers, and it has already moved to undo parts of Netanyahu's judicial changes. Tehran expects no big strategic shift but will watch whether Israel's threshold for war changes.",
+    "so_what": "Expect a more cautious style but not a different Gaza or Iran policy. The real test is whether the coalition can hold while a Gulf war is spreading.",
+    "last_time": {
+      "run_id": "2026-12-10-1000",
+      "text": "Last time Eisenkot's vote was still pending. Now the government has been confirmed and is already moving on the courts."
+    },
+    "money_angle": null,
+    "my_take": null,
+    "image": null,
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/10/netanyahu-out-eisenkot-in-what-changes-for-iran?traffic_source=rss"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/10/eisenkots-government-takes-its-first-swing-at-netanyahus-judicial-legacy?traffic_source=rss"
+      },
+      {
+        "name": "NPR World",
+        "url": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "russia-ukraine",
+      "new_storyline_name": null,
+      "headline": "Putin offers 'security guarantees' while the FBI director quietly visits Moscow",
+      "story": "At his annual press conference Putin gave no timeline for ending the war, said Russia is ready to sign security guarantees, and promised upgraded military assets in Kaliningrad. Separately, the US confirmed FBI Director Kash Patel made an unannounced trip to Russia, reportedly meeting the FSB chief, the first FBI director visit since 2013. EU states also agreed to fast-track military movement across Europe.",
+      "so_what": "Washington is talking to Moscow through new channels while Europe prepares for a Russian threat. That gap is what Kyiv and Brussels will worry about.",
+      "last_time": {
+        "run_id": "2026-12-10-1000",
+        "text": "Last time Rubio was attacking Zelenskyy and a US shutdown threatened aid. Now a direct US-Russia contact has surfaced."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d538/live/f47af690-f47b-11f1-a84a-317f12e8f123.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/russia-to-deploy-upgraded-military-assets-in-kaliningrad-putin?traffic_source=rss"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/eu-states-agree-deal-to-fast-track-military-movement-across-europe?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "ai-tech-power",
+      "new_storyline_name": null,
+      "headline": "Nvidia's CEO takes a $1 salary as Congress grills him over China",
+      "story": "Nvidia cut Jensen Huang's pay to $1 and warned of possible fines after an alleged China spy scandal. Huang faces a classified House intelligence hearing, his fourth round of lawmaker questions in two weeks.",
+      "so_what": "Chip export control is now a leadership problem for the world's biggest AI company, not just a policy one.",
+      "last_time": {
+        "run_id": "2026-12-09-1000",
+        "text": "Last time the US charged three people over Nvidia chips sent to China. Now the scrutiny has reached the CEO."
+      },
+      "money_angle": "Nvidia is a big weight in the S&P 500, so fines or new controls would matter beyond one stock.",
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/320f/live/d064dfd0-f432-11f1-a177-cdd300155b36.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates"
+        }
+      ]
+    },
+    {
+      "storyline": "bangladesh-politics",
+      "new_storyline_name": null,
+      "headline": "Dhaka waits on the hill tracts abductees as Jamaat plans border protests",
+      "story": "The home minister says Dhaka will wait 'a certain period' for talks with the KNF, whose attack on 3 December killed an Army member and three border guards. Another minister says the government awaits the safe return of abductees. Jamaat has announced an 11-day programme with protests at six border points, and a petrol bomb hit a BNP leader's home in Rajbari. A state minister says on the Ganges treaty that Dhaka will go to the UN if talks fail.",
+      "so_what": "Security in the hills, street politics and the Ganges water dispute are all peaking at once for a young government.",
+      "last_time": {
+        "run_id": "2026-12-09-1000",
+        "text": "Last time the focus was the border guards killed in the ambush. Now it is the hostage wait and opposition protest plans."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://media.prothomalo.com/prothomalo-english/2026-12-10/skl1ncoj/prothomalo-bangla2026-12-10tsk0mk0pjamat.avif",
+        "credit": "Prothom Alo"
+      },
+      "sources": [
+        {
+          "name": "Prothom Alo English",
+          "url": "https://en.prothomalo.com/bangladesh/city/phx7cl086x"
+        },
+        {
+          "name": "Prothom Alo English",
+          "url": "https://en.prothomalo.com/bangladesh/politics/gzkrwf3gdj"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/427198/salahuddin-awaiting-safe-return-of-knf-abductees"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/foreign-affairs/427188/shama-obaed-both-bangladesh-india-risk-losses"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/nation/427197/petrol-bomb-explodes-at-bnp-leader%E2%80%99s-rajbari-home"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "US funding deadline, Ganges treaty",
+    "text": "The US government funding deadline today (Friday) with Ukraine aid at stake, and the Ganges treaty lapsing on 13 December."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-11-21-0000-1",
+      "verdict": "open",
+      "text": "Brent is $90.12 against $89.22 at the take, up about 1% and well under the $100 line that would prove me wrong. Waiting has cost nothing so far, but the call stays open."
+    }
+  ],
+  "heat": {
+    "middle-east": 8,
+    "russia-ukraine": 7,
+    "ai-tech-power": 6,
+    "bangladesh-politics": 6,
+    "us-china": 3,
+    "oil-energy": 4,
+    "fed-rates-dollar": 5
+  }
+}
