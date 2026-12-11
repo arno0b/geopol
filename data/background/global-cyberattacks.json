@@ -66,6 +66,88 @@
         }
       ],
       "change_note": null
+    },
+    {
+      "date": "2026-12-11",
+      "how_we_got_here": "Cyberattacks on companies and infrastructure have moved from data theft to **stopping physical operations**. In 2017 the NotPetya malware, aimed at Ukraine, spread worldwide and halted shipping giant Maersk and others, with damage in the billions of dollars. In 2021 a ransomware attack on the Colonial Pipeline cut fuel supply to much of the US East Coast, and a 2023 attack on DP World disrupted Australian ports for days.\n\nTwo things changed since. Companies moved more of their work onto shared cloud and IT-service providers, so one breach can reach many firms at once. And AI tools lower the skill needed to find and use weaknesses, which is the link Al Jazeera drew in its December 2026 coverage of the latest wave.",
+      "players": [
+        {
+          "name": "Criminal ransomware groups",
+          "wants": "Money. They shut systems down and sell the key back."
+        },
+        {
+          "name": "State-linked hackers",
+          "wants": "Leverage and disruption against rivals, usually with deniability."
+        },
+        {
+          "name": "Targeted firms and ports",
+          "wants": "To restart quickly, and to avoid being blamed for weak security."
+        },
+        {
+          "name": "Governments and regulators",
+          "wants": "Rules and reporting that make critical firms secure, without choking business."
+        }
+      ],
+      "stakes": "Battery cells, ports and listings are now cyber targets. A long outage at a firm like LG Energy Solution can slow carmakers and grid-storage projects, and port disruption raises shipping costs and delays. Markets also react: a suspended IPO shows a breach can stop a deal. For Australia, ports and energy are the obvious exposure.",
+      "current_state": "As of 12 December 2026, the wave has reached Australia's front door. Woolworths has been offline after two attacks and Australia Post says 5 million customers were affected. David Jones says customer data was stolen, and the attorney general's department was also hit. Prime Minister Albanese said 'we are in an active conflict' but that Australia is not being singled out; the government blames criminal gangs using AI, and the intelligence chief says hundreds of criminal groups are involved. Singapore's Changi Airport says data on 1.7 million passengers was exposed, and UK authorities are investigating claims that a researcher accessed passport details of world leaders through flaws in six nations' immigration systems. LG Energy Solution's earlier shutdown remains part of the picture.",
+      "watch_next": "- Whether more Australian firms or agencies report breaches, and whether Woolworths is back online.\n- Whether a common supplier or technique links David Jones, Woolworths, Australia Post and the department.\n- Whether the government announces new cyber rules or reporting duties.\n- Whether anyone is named as responsible.",
+      "timeline": [
+        {
+          "date": "2017-06-27",
+          "event": "NotPetya malware spreads from Ukraine and halts firms such as Maersk."
+        },
+        {
+          "date": "2021-05-07",
+          "event": "Colonial Pipeline shuts after a ransomware attack, disrupting US East Coast fuel."
+        },
+        {
+          "date": "2023-11-10",
+          "event": "A cyber incident at DP World disrupts major Australian ports for days."
+        },
+        {
+          "date": "2026-12-06",
+          "event": "Cyberattack detected at LG Energy Solution; production halted worldwide."
+        },
+        {
+          "date": "2026-12-07",
+          "event": "Japan's biggest IPO of 2026 suspended after a data breach; South African ports report a contained cyber threat."
+        },
+        {
+          "date": "2026-12-09",
+          "event": "Woolworths shuts online shopping after a second attack; Australia Post says 5 million customers were hit."
+        },
+        {
+          "date": "2026-12-11",
+          "event": "David Jones and the attorney general's department hit; Albanese says Australia is in 'an active conflict'; Changi Airport reports 1.7 million passengers exposed."
+        }
+      ],
+      "sources": [
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Cyberattack-Forces-LG-Energy-Solution-to-Halt-Battery-Production-Worldwide.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/7/japans-biggest-ipo-of-2026-suspended-after-cyberattack?traffic_source=rss"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates"
+        }
+      ],
+      "change_note": "Cyberattacks reached Australia's big retailers and a federal department; Changi Airport also breached."
     }
   ]
 }

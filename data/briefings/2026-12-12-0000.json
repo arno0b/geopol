@@ -1,0 +1,187 @@
+{
+  "run_id": "2026-12-12-0000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "global-cyberattacks",
+    "new_storyline_name": null,
+    "headline": "Australia's cyber crisis spreads: David Jones, a government department and more",
+    "story": "David Jones has become the latest victim, saying customer data was stolen, while the attorney general's department was also hit and Woolworths is still offline. Albanese says 'we are in an active conflict' and that Australia is not being singled out. The government blames criminal gangs using AI, and spy chiefs say hundreds of criminal groups are involved. Elsewhere, Singapore's Changi Airport says 1.7 million passengers' data was exposed.",
+    "so_what": "This is no longer one company's bad week. Expect more of your own data to be exposed, and expect pressure on the government to act on cyber rules and response.",
+    "last_time": {
+      "run_id": "2026-12-09-0000",
+      "text": "Woolworths shut online shopping and Australia Post said 5 million customers were hit. Since then the attacks have spread to David Jones and a federal department, and the prime minister has addressed the country."
+    },
+    "money_angle": null,
+    "my_take": null,
+    "image": {
+      "url": "https://i.guim.co.uk/img/media/5afa03d6ebb5fa632d8aada8b20408c28762d72c/278_0_6532_5226/master/6532.jpg?width=140&quality=85&auto=format&fit=max&s=06904cf146489039dc1bd5d155639d5a",
+      "credit": "The Guardian"
+    },
+    "sources": [
+      {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline"
+      },
+      {
+        "name": "The Guardian live",
+        "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates"
+      },
+      {
+        "name": "The Daily Star",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeHRJaUR6OUlxbUVtWXpxcXNpNmN3SnpReUZib0xmUWRfMW9MWTlPcEltRkZOZWpHUDdLcDN6UzBMdUgtd1pQZ1JITVNIR0dVbW12YVZyTTVCV2hxbGdoaHNFWVl5RFFXZTlJM1duaVJpMzFSV1lOWTUtMWQtT01WZUJaX243bnNCcUg3TzhPX1hFZ0dVaG5aaEZ4TDBlOW4tcGJJWkRwanNUU2xndzFuYi1GQzl4d3gxeXlSdkU1dElRT2tvbXJrakNqdzNmbTJZazlEeGtn?oc=5"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "russia-ukraine",
+      "new_storyline_name": null,
+      "headline": "A car bomb in central Kyiv kills a Ukrainian general",
+      "story": "A blast in the middle of Kyiv killed at least four people. Sources told the BBC that Brig Gen Serhi Sirchenko was among the dead, and prosecutors are treating it as a terrorist act. Russia also hit bridges and infrastructure across Ukraine, killing at least 16, and Zelenskyy says Moscow is trying to split the country in two.",
+      "so_what": "A killing this deep in the capital shows how exposed Ukraine's leaders are, even as Putin tells his people Russia is winning and says little about peace talks.",
+      "last_time": {
+        "run_id": "2026-12-11-1000",
+        "text": "Ukraine hit Taganrog and Putin said he wants all of Donetsk by spring. Now Russia has struck bridges nationwide and a bomb has hit Kyiv itself."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41b4/live/59d8fbd0-f54f-11f1-a3b0-edb0cfb0b68a.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine?traffic_source=rss"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "oil-energy",
+      "new_storyline_name": null,
+      "headline": "Oil slides to $83 as Gulf exports recover",
+      "story": "Brent has fallen to about $83 a barrel, down from nearly $90 yesterday, as Gulf exports hold up and US stocks build. Goldman expects Gulf exports to rise in December despite tanker attacks, and forecasts of a 2027 glut are piling up. Meanwhile Iran has announced a 24-month Hormuz ban on ships that visit Israeli ports, and the US says its blockade has cost Iran $35 billion.",
+      "so_what": "Markets are betting the war disrupts less oil than feared. That helps petrol prices and inflation, but a bad attack on a tanker could flip it quickly.",
+      "last_time": {
+        "run_id": "2026-12-10-0000",
+        "text": "Brent was near $88 as Iran closed offices to save fuel. It has since dropped a further five dollars or so."
+      },
+      "money_angle": "Brent $83.36, WTI $77.36, both down sharply on the week.",
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Slide-as-Recovering-Gulf-Exports-Ease-Supply-Fears.html"
+        },
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Sees-Gulf-Oil-Exports-Rising-Despite-Attacks.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know?traffic_source=rss"
+        },
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Claims-Iran-Has-Lost-35-Billion-in-Oil-Revenue.html"
+        }
+      ]
+    },
+    {
+      "storyline": "bangladesh-politics",
+      "new_storyline_name": null,
+      "headline": "Ganges treaty expires tomorrow, and Dhaka's talk of hanging Hasina inflames things",
+      "story": "The 30-year Ganges water treaty with India lapses on 13 December and Bangladesh accuses Delhi of stalling talks. At home, the law minister said Sheikh Hasina's execution would end the politics of murder and disappearances. Crisis Group warns that her campaign to return is fuelling a dangerous wave of unrest, and Jamaat plans protests in 12 cities.",
+      "so_what": "Losing the treaty hurts Dhaka's leverage over dry-season water, while talk of executing Hasina makes a thaw with India harder.",
+      "last_time": {
+        "run_id": "2026-12-11-1000",
+        "text": "The treaty was set to lapse and violence was flaring between BNP and Jamaat backers. Now the lapse is a day away and the argument over Hasina's fate is louder."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c841/live/ac944c20-f51e-11f1-9171-8bc9b93f0ad4.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Daily Sun",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObGppOHFCaW9Qai1mTDFTSkxtS1A0WDVJaHRMZEtYRnJqWkNtM20zSFRrU1poN2pOSWx3UkRHSmJWc2ZlcE5IVGVyRERRVUlkRDBtOUlPUVBHTlg3cWd2VzY4RVdZWnpYVE93SWFTNDBjZjYzd1BKVEx6c3RsOVNOWmQ4MjdKd1NWUFlWMXkyOV93ZUV2SlhfaVRDVHZsNkZSUVpMRF9aWk5yNTZ3cS10YkJlZEFQNXIwYlNJTXpSNFg0MmhrcnBjTzRFaGlGRkdP?oc=5"
+        },
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdUlKTl9yMVAwbXZJYXNzNlZLN1JaRjNBMGF6dy1QanJsZDl2bDRMd3hSYnhFYTQ5R0l5aHEyb2o1QnREenpyOWdHVTdEQ0V0aVJCUlpTYkxPOFlEeGExX256WWoyaDJ6dEFjNUpGN1NoSG1IR3pQYzVGaGp4SjdQNW5fQ3dxUGg0ektoRVlpRjl1NjlXN2hZdTZENGxuZ1hnalhkdzFXNkNJTC1yUWpfTFBmR0o?oc=5"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNW5CYTN1Z3l1ZEhUU1UzbzZsTHR4WkVtZlVJVlJDOGVqOXJUN0NLR01OSnZ0NGd4bW1lcXUwazVlU2l6ZXFTYzdabmFtcUd2Z3VyTEpodGtBaEVnR292anN0NTRWek1XMnA5OHNsOVdtTFFHZTAwMlJZZTk0NFBJaEN0RXh1dEFpYklSMnFLY05EdnZlNWhaLTZDM3NNUGplTmstdHNFQdIBrAFBVV95cUxPV2Q2dDlhd29rZENNbWduTGpsOFlRRkxIMEw2MUZoTVJXUW4xMGMxZkZwVkZ5bHR1R0ZYWXVMbV80VVR2ckY2TmJMNlN4VENFUHM1YUs4VE5NUHBmY3hLTEw3b0xwZEduRk5wX190ZXpQak5MTEdqbGJJaVZLUjd0bV9wMWtQWEZyWDl3MG0ycERDQ0xNSXRrbnZrckJZdWVpTUhnOFl5Y2pObHdm?oc=5"
+        }
+      ]
+    },
+    {
+      "storyline": "fed-rates-dollar",
+      "new_storyline_name": null,
+      "headline": "Asia's markets plunge as AI and rate fears spread, with a US shutdown deadline looming",
+      "story": "Taiwan and South Korea led an Asian sell-off, with their main indexes down 5.3%, after Wall Street's drop on sticky 3.7% inflation. Investors fear higher rates and overspending on AI. In Washington, the Senate raced to pass a funding bill before the Friday deadline, and hopes of avoiding a shutdown were growing.",
+      "so_what": "The AI trade is wobbling worldwide. Chip-heavy markets like Taiwan and Korea take the hardest hit, and a shutdown would add more uncertainty.",
+      "last_time": {
+        "run_id": "2026-12-11-1000",
+        "text": "Inflation of 3.7% knocked the S&P 500 down 2.9%. Now the fall has hit Asia."
+      },
+      "money_angle": "S&P 500 7,046.57, US dollar index 105.14, AUD/USD 0.653, ASX 200 8,874.8.",
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors?traffic_source=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know?traffic_source=rss"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Cyber fallout and the Ganges lapse",
+    "text": "Whether more Australian firms or agencies report breaches, and what India and Bangladesh do after the Ganges treaty lapses on 13 December."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-11-21-0000-1",
+      "verdict": "right",
+      "text": "I said not to pay up for a Hormuz risk premium and to wait for flows to break. Flows held, and Brent is $83.36 against $89.22 at the take, down about 7%. The $100 line was never close, so waiting avoided a premium that has since drained away."
+    }
+  ],
+  "heat": {
+    "global-cyberattacks": 7,
+    "russia-ukraine": 7,
+    "oil-energy": 5,
+    "bangladesh-politics": 7,
+    "fed-rates-dollar": 7,
+    "middle-east": 7,
+    "ai-tech-power": 5
+  }
+}
