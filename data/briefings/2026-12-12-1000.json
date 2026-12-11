@@ -1,0 +1,143 @@
+{
+  "run_id": "2026-12-12-1000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "russia-ukraine",
+    "new_storyline_name": null,
+    "headline": "Putin and Zelenskyy both back a Christmas and New Year ceasefire",
+    "story": "After separate calls with Trump, both leaders said they support short ceasefires over New Year and Orthodox Christmas, plus a prisoner swap. It comes straight after a car bomb in Kyiv and Russian strikes on buses in Zaporizhzhia that killed about 25 people. US envoy Kushner warned that 'considerable' work is still left to end the war, and the EU has delayed its next budget, leaving long-term Ukraine funding in limbo.",
+    "so_what": "A pause of a few days is not peace, and the last 24 hours show how fragile it would be. The real test is whether it opens the way to proper talks, or just gives both armies time to rest.",
+    "last_time": {
+      "run_id": "2026-12-12-0000",
+      "text": "A car bomb killed a Ukrainian general in Kyiv and Russia hit bridges across the country. Now both sides say they would stop firing for the holidays."
+    },
+    "money_angle": null,
+    "my_take": null,
+    "image": {
+      "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg",
+      "credit": "BBC"
+    },
+    "sources": [
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war?traffic_source=rss"
+      },
+      {
+        "name": "DW",
+        "url": "https://www.dw.com/en/eu-s-delayed-budget-showdown-puts-ukraine-support-in-limbo/a-80202489?maca=en-rss-en-world-4025-rdf"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "middle-east",
+      "new_storyline_name": null,
+      "headline": "Eisenkot takes over in Israel, and oil falls on the hope of calmer Gulf",
+      "story": "Gadi Eisenkot, a former army chief, became Israel's prime minister after a 58-50 Knesset vote, and says he will follow Trump's Gaza plan. Israeli strikes still killed 10 people in Gaza on his first full day, and Netanyahu's ambassador in Washington is reportedly resigning. Oil traders read the change as lowering the risk of renewed war in the Gulf: Brent fell about 7% on the week.",
+      "so_what": "A new leader may change the tone, but the first day shows the strikes have not stopped. Cheaper oil is good news for petrol prices if it lasts.",
+      "last_time": {
+        "run_id": "2026-12-11-1000",
+        "text": "Eisenkot was just sworn in and the US said Iran had lost $35 billion. Now oil has priced in the change of government."
+      },
+      "money_angle": "Brent $82.74 and WTI $76.95, both well down on the week.",
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/23a377b80976bafd587f1fd75fa2e4443f9a9834/39_0_3752_3000/master/3752.jpg?width=140&quality=85&auto=format&fit=max&s=db1788ccec1ef4ef632b16239e31b4ac",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/israels-ambassador-to-the-us-to-resign-amid-change-of-govt-reports?traffic_source=rss"
+        },
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Slide-7-as-Peace-Hopes-Outrun-Gulf-Risks.html"
+        }
+      ]
+    },
+    {
+      "storyline": "global-cyberattacks",
+      "new_storyline_name": null,
+      "headline": "The cyber wave reaches the US, and a passport leak hits six countries",
+      "story": "Maryland's governor declared a state of emergency after attacks forced several US states to shut government websites, including an unemployment portal. Separately, a security researcher says flaws in six countries' immigration systems let him reach millions of passports and visas, including those of Prince Harry, Meghan and former prime ministers. The UK government is investigating.",
+      "so_what": "Australia is no longer the only target. Passport data is hard to replace, so this kind of leak lingers in a way a password leak does not.",
+      "last_time": {
+        "run_id": "2026-12-12-0000",
+        "text": "David Jones and a federal department were hit and Woolworths was still offline. Now the attacks are hitting US states and a global passport leak has emerged."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/7fa9f0d670721e0a02f94741471ea13e6cf0bad1/1733_54_5897_4718/master/5897.jpg?width=140&quality=85&auto=format&fit=max&s=d1955b0903febf713bde9fe2360d671f",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "fed-rates-dollar",
+      "new_storyline_name": null,
+      "headline": "US Senate moves to dodge a shutdown, with no limits on Iran war funding",
+      "story": "The Senate took a key step toward passing a short-term funding bill, with a final vote expected today. Democrats made a last push to attach limits on Iran war funding, but Congress looks set to pass the bill without them. A federal appeals court also blocked the Pentagon from punishing Senator Mark Kelly over his comments on unlawful orders.",
+      "so_what": "Avoiding a shutdown removes one source of market jitters after this week's sell-off. A stopgap only delays the argument, and Iran war powers will come back.",
+      "last_time": {
+        "run_id": "2026-12-12-0000",
+        "text": "Asian markets plunged on inflation and AI worries while the Senate raced the Friday deadline. Wall Street closed with the S&P 500 at 7,066."
+      },
+      "money_angle": "S&P 500 7,066, US dollar index 105.49, AUD/USD 0.6526, gold $3,753.",
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/799becb610bfadfac7aa385b024cd612648bc3a7/503_0_5010_4010/master/5010.jpg?width=140&quality=85&auto=format&fit=max&s=66baa3398af86ccc3b2ad118ff089bc0",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/us-dems-make-last-minute-push-to-stop-iran-war-funding-in-shutdown-standoff?traffic_source=rss"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Holiday ceasefire details and the Ganges lapse",
+    "text": "Whether Russia and Ukraine agree exact ceasefire dates and the prisoner swap, and what India and Bangladesh do after the Ganges treaty lapses on 13 December."
+  },
+  "takes_review": [],
+  "heat": {
+    "russia-ukraine": 7,
+    "middle-east": 6,
+    "global-cyberattacks": 7,
+    "fed-rates-dollar": 6,
+    "oil-energy": 4,
+    "bangladesh-politics": 6
+  }
+}
