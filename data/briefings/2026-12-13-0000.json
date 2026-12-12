@@ -1,0 +1,135 @@
+{
+  "run_id": "2026-12-13-0000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "serbia-factory-blast",
+    "new_storyline_name": "Serbia explosives factory blast",
+    "headline": "A blast at a Serbian explosives factory wrecks a town near Belgrade",
+    "story": "At about 3am local time, a huge explosion hit the Prva Iskra defence factory in Barič, a town of about 6,600 people near Belgrade. Serbia's health ministry says more than 1,000 people were hurt, and some were killed. A local official said almost no house has escaped damage. Authorities say they are looking at every cause, including sabotage.",
+    "so_what": "With cyberattacks and strikes on infrastructure in the news, 'sabotage' will be the word to watch. If it is an accident, it is a safety failure at a plant that makes TNT beside homes. If it is sabotage, it becomes a security story for Europe.",
+    "last_time": null,
+    "money_angle": null,
+    "my_take": null,
+    "image": {
+      "url": "https://i.guim.co.uk/img/media/094f5bc9fcf490e9be907df8d0d584a68594c5c9/836_0_4164_3333/master/4164.jpg?width=140&quality=85&auto=format&fit=max&s=c85702d46220357eb900f79406a90d8d",
+      "credit": "The Guardian"
+    },
+    "sources": [
+      {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area"
+      },
+      {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates"
+      },
+      {
+        "name": "NPR World",
+        "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "germany-far-right",
+      "new_storyline_name": null,
+      "headline": "Far-right gains in Germany and Spain embolden Le Pen",
+      "story": "The AfD now runs Saxony-Anhalt, and some voters there say 'they're not fascists'. In Spain, Catalan separatist Carles Puigdemont came home after nine years in exile, following an amnesty decision by the Supreme Court. DW says the German result is encouraging France's Marine Le Pen, who leads polls for the 2027 presidential election, and has raised the question of what is left of the 'cordon' against the far right.",
+      "so_what": "Each barrier that falls in one country makes it easier for the next to fall. France in 2027 is the big test.",
+      "last_time": {
+        "run_id": "2026-12-10-1000",
+        "text": "The AfD's Siegmund had just been elected premier with help from other parties' votes. Now the effects are being felt in France."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/12/theyre-not-fascists-some-welcome-afd-win-in-germany-amid-disdain?traffic_source=rss"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/nationalist-gains-in-germany-and-spain-embolden-france-s-le-pen-and-rn/a-80173387?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-world-4025-rdf"
+        }
+      ]
+    },
+    {
+      "storyline": "fed-rates-dollar",
+      "new_storyline_name": null,
+      "headline": "US shutdown avoided: funding runs to 19 March",
+      "story": "The Senate passed the stopgap funding bill the House had already approved, and it now goes to President Trump. It keeps federal agencies funded until 19 March, by which time Al Jazeera says Democrats will control both the House and the Senate.",
+      "so_what": "One source of market jitters is gone for three months. The fight over spending and Iran war powers is only postponed, and it returns with a very different Congress.",
+      "last_time": {
+        "run_id": "2026-12-12-1000",
+        "text": "The Senate had taken a key step toward the bill, with Iran war funding limits likely to be left out. Now it has passed."
+      },
+      "money_angle": "S&P 500 7,066, US dollar index 105.49, AUD/USD 0.6526.",
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "bangladesh-politics",
+      "new_storyline_name": null,
+      "headline": "Ganges treaty runs out as Dhaka waits on KNF hostages",
+      "story": "The India–Bangladesh Ganges water treaty expires within days, and Bangladesh accuses India of stalling on renewal. Separately, the defence adviser says the hostages held by the KNF are alive and healthy, with 'significant progress' in talks, and a mediator said the KNF would announce a decision on releasing them. Crisis Group warns that Hasina's return campaign is fuelling dangerous unrest.",
+      "so_what": "Water is now a live issue with India just as the PM prepares to visit. A hostage release would ease pressure at home, but the Hasina question complicates relations with Delhi.",
+      "last_time": {
+        "run_id": "2026-12-12-1000",
+        "text": "The Ganges lapse on 13 December was on the watch list. Now it is days away with no deal."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c841/live/ac944c20-f51e-11f1-9171-8bc9b93f0ad4.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Prothom Alo English",
+          "url": "https://en.prothomalo.com/bangladesh/rs1gs6coa0"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/427351/defence-adviser-hostages-held-by-knf-healthy"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Cause of the Serbian blast",
+    "text": "Whether investigators call it an accident or sabotage, and whether the KNF releases its hostages and the Ganges treaty lapses unrenewed."
+  },
+  "takes_review": [],
+  "heat": {
+    "serbia-factory-blast": 6,
+    "germany-far-right": 6,
+    "fed-rates-dollar": 4,
+    "bangladesh-politics": 7,
+    "russia-ukraine": 6,
+    "middle-east": 5,
+    "oil-energy": 4,
+    "global-cyberattacks": 6
+  }
+}

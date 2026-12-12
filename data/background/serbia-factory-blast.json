@@ -1,0 +1,51 @@
+{
+  "slug": "serbia-factory-blast",
+  "versions": [
+    {
+      "date": "2026-12-12",
+      "how_we_got_here": "Prva Iskra is a Serbian defence-industry company whose factory in Barič, a town of about 6,600 near Belgrade, makes TNT and other high explosives. Serbia has a long arms-manufacturing tradition, and its factories have supplied ammunition to buyers abroad. Details of this plant's history and safety record are still being reported.",
+      "players": [
+        {
+          "name": "Serbian authorities",
+          "wants": "To establish the cause, care for the injured and rehouse people, and avoid blame for safety failures."
+        },
+        {
+          "name": "Prva Iskra",
+          "wants": "To explain how a blast of this size happened at its plant."
+        },
+        {
+          "name": "Barič residents",
+          "wants": "Safety, compensation and repaired homes."
+        }
+      ],
+      "stakes": "A blast that damaged nearly every house in a town puts a spotlight on how explosives plants are sited and regulated. If sabotage is confirmed, it becomes a European security issue.",
+      "current_state": "At about 3am local time on 12 December 2026 a huge explosion hit the factory. Serbia's health ministry says more than 1,000 people were injured, and officials say some people died. Authorities are investigating all causes, including sabotage.",
+      "watch_next": "The death toll, the official cause, any arrests or findings of negligence, and compensation and rebuilding for Barič.",
+      "timeline": [
+        {
+          "date": "2026-12-12",
+          "event": "A huge blast hits the Prva Iskra factory in Barič at about 3am local time."
+        },
+        {
+          "date": "2026-12-12",
+          "event": "Serbia's health ministry says more than 1,000 people are injured."
+        },
+        {
+          "date": "2026-12-12",
+          "event": "Authorities say they are investigating all possible causes, including sabotage."
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area"
+        },
+        {
+          "name": "NPR World",
+          "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds"
+        }
+      ],
+      "change_note": null
+    }
+  ]
+}
