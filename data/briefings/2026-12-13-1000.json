@@ -1,0 +1,165 @@
+{
+  "run_id": "2026-12-13-1000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "russia-ukraine",
+    "new_storyline_name": null,
+    "headline": "Trump shouts at Zelenskyy and tells him to go to Moscow",
+    "story": "In a tense 50-minute call reported by the Financial Times, Trump reportedly raised his voice at Zelenskyy, questioned whether he really wants the war to end, and urged him to travel to Moscow to strike a deal. It came a day after both Putin and Zelenskyy said they would back short holiday ceasefires. World leaders are now arriving in Miami for a G20 hosted by Trump, where Ukraine and Iran are on the agenda.",
+    "so_what": "A short ceasefire may be easy to agree. A push to make Kyiv go to Moscow is a much harder ask, and it shows where Washington is leaning. Watch what Europeans say to Trump at the G20.",
+    "last_time": {
+      "run_id": "2026-12-12-1000",
+      "text": "Putin and Zelenskyy had both backed a Christmas and New Year ceasefire after calls with Trump. Now the call with Zelenskyy is reported to have been angry."
+    },
+    "money_angle": null,
+    "my_take": null,
+    "image": {
+      "url": "https://i.guim.co.uk/img/media/9af550fc5cb01bb1d5d3def43295e1ff45902af1/213_0_2563_2051/master/2563.jpg?width=140&quality=85&auto=format&fit=max&s=bbfc77172dc2dc93126ddbdac59a4774",
+      "credit": "The Guardian"
+    },
+    "sources": [
+      {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia"
+      },
+      {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump"
+      },
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "bangladesh-politics",
+      "new_storyline_name": null,
+      "headline": "KNF suspends hostage release as bombs go off in Dhaka",
+      "story": "The KNF says it is suspending the release of its hostages and wants the Red Cross to mediate, though a government team says talks are continuing. The home ministry had not confirmed it received the letter. Separately, The Daily Star reports five bombs exploded across Dhaka. Details were not available to me, so treat the link between the two as unknown. Bangladesh also faces its first dry season in three decades without a Ganges water treaty.",
+      "so_what": "Hopes of an early hostage release have faded, and the government now has pressure from the border, the capital and the river at the same time.",
+      "last_time": {
+        "run_id": "2026-12-13-0000",
+        "text": "The defence adviser said the hostages were alive and well, with significant progress in talks. Now the KNF says it is pausing the release."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/427398/knf-says-hostage-release-suspended-seeks-red"
+        },
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbkxzWjhCaDdpZVhLT0E2N0RiUXhUS01HN25kbkJpcUhmU2h3MEdmWDZfa2JmTkNaVmxweUVqWU91Z1JCbW05RUM5dTF4Q2RsT1E3Zk5jWFV1aVFUa0pYc1JKRTVLaEZVN3BRYmdTdFgwZXZJYUhwN2c5cWp4QmFwZTdXbUJkZVlRX19rOEFZR2NFVVE?oc=5"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/427385/will-the-padma-pay-the-price-of-a-treaty-less"
+        }
+      ]
+    },
+    {
+      "storyline": "middle-east",
+      "new_storyline_name": null,
+      "headline": "Iran shuts offices again as energy runs short, and Houthi drones hit Aden",
+      "story": "Iran closed schools and government offices for the second time in a week because of energy shortages. In Yemen, the army says the Houthis hit the coastguard headquarters in Aden with three suicide drones, killing four. Meanwhile new US sanctions target a network moving Iranian oil, and Israel's new prime minister Eisenkot has named Ron Prosor as ambassador to Washington.",
+      "so_what": "Iran is under real strain at home, which can push its leaders either towards a deal or towards lashing out. The Houthi strike shows the wider fight is not over.",
+      "last_time": {
+        "run_id": "2026-12-12-1000",
+        "text": "Eisenkot had just taken over in Israel and oil fell on hopes of calm. Now Iran's domestic strain and a Houthi attack are in view."
+      },
+      "money_angle": "Brent $83.04 and WTI $77.20, near their lowest since August.",
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/iran-shuts-down-schools-offices-as-energy-shortage-bites?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/12/israeli-pm-eisenkot-names-diplomat-ron-prosor-as-next-ambassador-to-us?traffic_source=rss"
+        },
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html"
+        }
+      ]
+    },
+    {
+      "storyline": "belgium-government-crisis",
+      "new_storyline_name": "Belgium government crisis",
+      "headline": "Belgium's prime minister resigns over the budget",
+      "story": "Bart De Wever handed his resignation to King Philippe after his five-party coalition failed to agree on cost-cutting savings despite an end-of-year deadline. He said he was deeply disappointed. The Daily Star reports he is to resubmit the resignation, so the king may not accept it straight away.",
+      "so_what": "Belgium is the home of NATO and the EU's institutions, and it now has no agreed budget. Belgium has a history of long government gaps, so expect weeks of talks.",
+      "last_time": null,
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/cb5e4118b7fcb26a793221cf70d2632005ef2d8d/318_14_2833_2266/master/2833.jpg?width=140&quality=85&auto=format&fit=max&s=c7cee01a8dfc26e47cba9cfb52d5b562",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa2R3dW9oZ3N2V0l4NmlNdEhjZjVMMFlBZkZ1OUgwdllYUDBmTUp6QU41ZHFFNnNCT3k5MFNQUmVwb2EtMG9sZFl2SERHYTZINkFham9OX0hWSXJjaWxjZHZ5VDZfSnZ1VzZMU3E0OTdMdFY0VG5lVC1oOGpiZ0lOTDltZUpwZHpfWnRETnp3QnNicnNUWFpMcjdFWmRpUVFJNTRJbFFfNA?oc=5"
+        }
+      ]
+    },
+    {
+      "storyline": "global-cyberattacks",
+      "new_storyline_name": null,
+      "headline": "UK nuclear research agency hit by a cyber breach",
+      "story": "The UK Atomic Energy Authority confirmed a breach, found earlier this week, that forced it to suspend a range of its operations. It has not said what caused it or who is behind it. The Guardian calls it the latest in a spate of attacks on government, political and company systems.",
+      "so_what": "The wave that hit Australian shops and US state websites is now reaching sensitive state bodies. Who did it matters more than the breach itself.",
+      "last_time": {
+        "run_id": "2026-12-12-1000",
+        "text": "The attacks had reached US states and a passport leak hit six countries. Now a UK nuclear body has been hit."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/d52113a60a5cf982d9afd1b6281b13b607e9b259/0_0_4160_3328/master/4160.jpg?width=140&quality=85&auto=format&fit=max&s=bbc2187b06eaec103c12612613533c30",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "The Miami G20",
+    "text": "Whether Trump gets backing on Ukraine and Iran, and whether the KNF hostages are freed."
+  },
+  "takes_review": [],
+  "heat": {
+    "russia-ukraine": 7,
+    "bangladesh-politics": 7,
+    "middle-east": 5,
+    "oil-energy": 4,
+    "belgium-government-crisis": 4,
+    "global-cyberattacks": 6,
+    "serbia-factory-blast": 5,
+    "germany-far-right": 5,
+    "fed-rates-dollar": 3,
+    "us-china": 3
+  }
+}

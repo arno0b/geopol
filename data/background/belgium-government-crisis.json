@@ -1,0 +1,55 @@
+{
+  "slug": "belgium-government-crisis",
+  "versions": [
+    {
+      "date": "2026-12-13",
+      "how_we_got_here": "Belgium is split between Dutch-speaking Flanders, French-speaking Wallonia and bilingual Brussels, and its governments are coalitions of many parties from both sides. That makes deals slow: after the 2010 election it went 541 days without a full government, a world record. After the 2024 election, Bart De Wever, the Flemish conservative leader, took 7 months to form a five-party coalition, which took office in February 2025 promising to cut spending and reform pensions and the budget.",
+      "players": [
+        {
+          "name": "Bart De Wever",
+          "wants": "A budget with real savings, and a government that survives to do it. He has said he is deeply disappointed."
+        },
+        {
+          "name": "The coalition partners",
+          "wants": "Savings that do not fall on their own voters. Parties from the left and the right of the five could not agree who pays."
+        },
+        {
+          "name": "King Philippe",
+          "wants": "A workable government. He decides whether to accept the resignation and starts the search for a new coalition."
+        },
+        {
+          "name": "The EU and NATO",
+          "wants": "A stable host country, and a Belgian budget that meets EU deficit rules."
+        }
+      ],
+      "stakes": "Belgium has a high deficit and debt, and the EU expects it to fix them. Without a budget, spending and savings plans are in limbo. The country also hosts the EU's institutions and NATO's headquarters, so a long political gap is awkward for Europe, although the civil service keeps running.",
+      "current_state": "On 12 December 2026 De Wever handed his government's resignation to the king after months of failed talks and a missed end-of-year deadline. The Daily Star reports he will resubmit the resignation, so it is not yet clear whether the king will accept it or ask the government to carry on while talks continue.",
+      "watch_next": "Whether the king accepts the resignation, whether the coalition tries one more deal, any call for early elections, and what the EU says about Belgium's deficit.",
+      "timeline": [
+        {
+          "date": "2011-12-06",
+          "event": "Belgium ends a 541-day gap without a full government after the 2010 election."
+        },
+        {
+          "date": "2025-02-03",
+          "event": "De Wever's five-party coalition takes office after about 7 months of talks."
+        },
+        {
+          "date": "2026-12-12",
+          "event": "De Wever hands his resignation to King Philippe after the coalition fails to agree on a budget."
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "change_note": null
+    }
+  ]
+}
