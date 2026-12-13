@@ -1,0 +1,152 @@
+{
+  "run_id": "2026-12-14-1000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "us-china",
+    "new_storyline_name": null,
+    "headline": "Trump opens the G20 by declaring the era of globalism over",
+    "story": "The Trump administration set an assertive America First tone before the Miami summit, which is being held at the president's own golf course. Brazil's Lula is using the gathering to meet Xi and to hold a three-way meeting with Canada's Carney and Mexico's Sheinbaum, but has no one-on-one slot with Trump. Others are lining up to talk to each other instead of Washington.",
+    "so_what": "When the host says globalism is over, middle powers start building their own links. Watch the side meetings and the Trump-Xi dinner more than the official communique.",
+    "last_time": {
+      "run_id": "2026-12-14-0000",
+      "text": "Putin was joining by video, Zelenskyy was left out and a Trump-Xi dinner was planned. Now the host's own framing and the side-deals between everyone else are coming into view."
+    },
+    "money_angle": null,
+    "my_take": null,
+    "image": null,
+    "sources": [
+      {
+        "name": "NPR World",
+        "url": "https://www.npr.org/2026/12/13/nx-s1-6072193/the-era-of-globalism-is-over-says-the-trump-administration-ahead-of-g20-summit"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/13/why-is-lula-meeting-xi-carney-and-sheinbaum-at-trumps-g20?traffic_source=rss"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "india",
+      "new_storyline_name": null,
+      "headline": "India and Canada conclude a trade deal after years of tension",
+      "story": "Leaders of the two countries say they have finished negotiating a trade deal, with most bilateral tariffs to be cut or removed, Carney says. It comes after relations broke down over the 2023 killing and a diplomatic spat.",
+      "so_what": "Canada, like Brazil, is spreading its bets away from the US. India gains another market while its own US trade talks drag on.",
+      "last_time": null,
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f30c/live/4b0efbc0-f691-11f1-8bfd-71fd1cda83ea.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/india-canada-seek-to-rebuild-ties-after-2023-killing-diplomatic-spat/a-80208203?maca=en-rss-en-world-4025-rdf"
+        }
+      ]
+    },
+    {
+      "storyline": "middle-east",
+      "new_storyline_name": null,
+      "headline": "Israel's new government meets a violent protest; Saudi strike in Yemen still unconfirmed",
+      "story": "Thousands joined an anti-government protest in Tel Aviv on Saturday night, chanting \"death to Arabs\", injuring police and threatening a Palestinian-Israeli Knesset member, the Guardian reports; it says Netanyahu endorsed the protest. Foreign minister Lapid called violent West Bank settlers 'terrorists'. The Daily Star's report of a Saudi strike on a Yemen detention site killing 55 is still headline-only to me.",
+      "so_what": "Eisenkot's coalition faces pressure from the far right on day three, and Lapid's language on settlers sets up a clash inside it.",
+      "last_time": {
+        "run_id": "2026-12-14-0000",
+        "text": "The Saudi strike report and Houthi attacks were in focus. Now the story moves inside Israel."
+      },
+      "money_angle": "Brent $83.04, WTI $77.20 (Friday close). No market reaction to any of this yet.",
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/f2bc2bffc8ab3d5bce8aa9b62dd9b5b440b437bf/520_0_5200_4160/master/5200.jpg?width=140&quality=85&auto=format&fit=max&s=ce47666ffd38a9f61fb32e1a1e83c35a",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/13/israel-fm-lapid-says-violent-west-bank-settlers-are?traffic_source=rss"
+        },
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV0VkV1djYnJ2b1J4NzkzZ2hvNmUyaGt4YTUxMVFUblppYUlQd0xDblJ6dmFzNlR6aVVCOHctNzFqUGVWZlpjYWt2Q3N2LVlRWTl6d1lJeHJSa2R0TUx4aE5yYWx5NHBETVBHc0VvU0dlYl9WVkt3MDVmUnBOMFlSZVFvUkU3aEI5TXItaHZzM1RzcWNuRnd4Tkd1dkJfZVpiZWpDVHZGNW82cktxYTZlVEV3?oc=5"
+        }
+      ]
+    },
+    {
+      "storyline": "bangladesh-politics",
+      "new_storyline_name": null,
+      "headline": "Bombs inside the Secretariat while the hostage talks run through the Red Cross",
+      "story": "The Daily Star reports two crude bombs exploded inside the Secretariat, and a petrol bomb was thrown at a car belonging to Asif Mahmud; the NCP wants a probe into an attack on two of its leaders. The ICRC confirms it received the KNF's request to mediate for three hostages, and a minister says they will be freed through talks. I only saw headlines for the bomb reports, so who is behind them is unknown.",
+      "so_what": "Attacks on government and party targets just before local polls on January 21 raise the cost of any security failure. The Red Cross role gives the hostage talks a way forward.",
+      "last_time": {
+        "run_id": "2026-12-14-0000",
+        "text": "Five bombs went off across Dhaka and the ICRC role was confirmed. Now bombs have reached the Secretariat itself."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPejBvV1AzZmRjbFpCTU1wVG5KaW92enZuLW9DT2pSQ3dDTV9uUDRTTlE4S2ZlZjlFYzZMWjJyLTU2YmNNN1BIaWVKeC16Q3d6YnJFbjZQWi0yaGlKaUNaaXdxZklYUHh2T0ZENXZpM0lzdHd0NU9pc3lISmpRLUpqOXNzY1dqN3dSMVc4OTRYbEdHa0ptNFA4SFNYM1pSckF0QzFjczJB?oc=5"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/427482/minister-bandarban-hostages-to-be-rescued-through"
+        }
+      ]
+    },
+    {
+      "storyline": "serbia-factory-blast",
+      "new_storyline_name": null,
+      "headline": "Serbia's blast toll hits 14 and the cause is still unknown",
+      "story": "The death toll from the Barič explosives-factory blast has risen to 14, with more than 1,700 injured and thousands displaced. Officials warn against speculation about the cause. Serbia has convened its Security Council after the blasts hit its defence industry.",
+      "so_what": "Serbia is a notable arms exporter, so a damaged factory matters beyond the disaster itself. Expect a fight over blame.",
+      "last_time": {
+        "run_id": "2026-12-13-1000",
+        "text": "The toll was 13 and the cause unclear. It is now 14, still unexplained."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a046/live/463ab3f0-f72c-11f1-9e95-1bf3157f852a.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade?traffic_source=rss"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Trump-Xi dinner",
+    "text": "Whether anything concrete comes from it, and whether Lula's three-way with Canada and Mexico produces a joint line."
+  },
+  "takes_review": [],
+  "heat": {
+    "us-china": 5,
+    "india": 4,
+    "middle-east": 6,
+    "bangladesh-politics": 7,
+    "serbia-factory-blast": 4,
+    "russia-ukraine": 6,
+    "global-cyberattacks": 5,
+    "belgium-government-crisis": 3,
+    "oil-energy": 3
+  }
+}
