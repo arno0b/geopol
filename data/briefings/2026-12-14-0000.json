@@ -1,0 +1,168 @@
+{
+  "run_id": "2026-12-14-0000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "russia-ukraine",
+    "new_storyline_name": null,
+    "headline": "Trump's Miami G20: Putin on a screen, Zelenskyy left out",
+    "story": "Trump opens the G20 in Florida with a 'back to basics' agenda. Putin has declined an in-person invite and will join by video, while Zelenskyy was not invited. Trump's reason: Russia is a G20 member and Ukraine is not. A dinner with Xi is also planned. Analysts say the summit may achieve little, with few concrete trade deals expected.",
+    "so_what": "Ukraine will watch this summit from the outside, right after the reported angry call with Trump. The holiday ceasefire idea is the one thing that could still come out of it.",
+    "last_time": {
+      "run_id": "2026-12-13-1000",
+      "text": "Trump had reportedly shouted at Zelenskyy and told him to go to Moscow. Now the G20 itself shows who is in the room and who is not."
+    },
+    "money_angle": null,
+    "my_take": null,
+    "image": {
+      "url": "https://i.guim.co.uk/img/media/4711ed9aee5fc8ac7bcd109b38928c9dd8926fc9/376_10_4391_3513/master/4391.jpg?width=140&quality=85&auto=format&fit=max&s=87974a636197b4c82a6ed77501fb6621",
+      "credit": "The Guardian"
+    },
+    "sources": [
+      {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/economy/2026/12/13/trump-sets-a-back-to-basics-approach-for-g20-summit?traffic_source=rss"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "middle-east",
+      "new_storyline_name": null,
+      "headline": "Saudi strike on a Yemen detention site reportedly kills 55",
+      "story": "The Daily Star reports a Saudi airstrike on a detention facility in Yemen killed 55 people. I only saw the headline, so who was held there and who ordered it are unknown to me. It follows the Houthi drone strike on the coastguard base in Aden covered earlier. Iran's foreign minister is meanwhile courting Libya and Niger.",
+      "so_what": "If confirmed, this ends a long quiet between Riyadh and the Houthis and risks reopening the Yemen war and Red Sea threats.",
+      "last_time": {
+        "run_id": "2026-12-13-1000",
+        "text": "Houthi suicide drones hit Aden and Iran closed offices over energy shortages. Now a far deadlier strike is reported."
+      },
+      "money_angle": "Brent $83.04, WTI $77.20. A widening Yemen war is a risk to shipping, but oil has not reacted yet.",
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV0VkV1djYnJ2b1J4NzkzZ2hvNmUyaGt4YTUxMVFUblppYUlQd0xDblJ6dmFzNlR6aVVCOHctNzFqUGVWZlpjYWt2Q3N2LVlRWTl6d1lJeHJSa2R0TUx4aE5yYWx5NHBETVBHc0VvU0dlYl9WVkt3MDVmUnBOMFlSZVFvUkU3aEI5TXItaHZzM1RzcWNuRnd4Tkd1dkJfZVpiZWpDVHZGNW82cktxYTZlVEV3?oc=5"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/13/araghchi-visits-libya-niger-why-is-iran-courting-tripoli-and-the-sahel?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/opinions/2026/12/13/what-the-houthis-really-want?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "us-china",
+      "new_storyline_name": null,
+      "headline": "US-China AI safety talks falter as new chip curbs land",
+      "story": "Nikkei reports talks between Washington and Beijing on AI safety are faltering after fresh US chip export curbs. Separately, a US battery probe threatens new tariffs on China and Asian suppliers. Xi is expected at a dinner with Trump in Miami.",
+      "so_what": "The Trump-Xi dinner now sits on top of two new irritants. Expect headlines of friendly talk with little change in the chip and tariff fights.",
+      "last_time": {
+        "run_id": "2026-12-06-0000",
+        "text": "The rivalry was at a low simmer. New export curbs and a battery tariff probe add pressure."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-ai-safety-talks-falter-under-fresh-chip-export-curbs"
+        },
+        {
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/economy/trade-war/trump-tariffs/us-battery-probe-poses-new-tariff-threat-for-china-and-asian-suppliers"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "bangladesh-politics",
+      "new_storyline_name": null,
+      "headline": "Hasina says she will return in December; KNF talks go on",
+      "story": "Reports say Sheikh Hasina has announced she will return to Bangladesh within December, which has stirred fresh political turmoil. A government team says dialogue with the KNF continues despite its call to halt talks, while the ICRC confirms it received the KNF's mediation request. Five bombs went off across Dhaka, and the EC set local polls to begin on January 21.",
+      "so_what": "A return announcement, bombs and a hostage standoff together raise the odds of a rough run to the January polls. Whether she can actually return is another matter.",
+      "last_time": {
+        "run_id": "2026-12-13-1000",
+        "text": "The KNF suspended the hostage release and bombs hit Dhaka. Now there is a Hasina return claim and a confirmed Red Cross role."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Google News: Bangladesh politics",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQ2I1M2ZXWkVCbjZrVDR6TElDbUdqeVVXMl8tOGhEQ1ZGMzBUVExWcUtLM0xWOXFybnVEVU85QXgwajZWYzU5VGpNdE16RTlRTmljZmRkQkVPV2VTQndydjNYOEJ3MFFSTGN0eXFEaHIzTThJbjg2X2tMVHNiVnpGcDdaNzFsSDB5Rzhuc3VtNWIweVZoZVdQUml4LUNJYVp5eEJUMy1FenpMRGxtQWttN05MMzFsdTRMcGY0R1RTNHNhVk1yQVpiUnhFQTVxOTVYYnhZSlNBRHNsUHJtamstdlJYeTk0M2tqdWQyRl9ub0h2Ni1zby0xMkdtQkVMbHJ4VkVmd0VHMDA?oc=5"
+        },
+        {
+          "name": "bdnews24",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FS2E3X0NIRWd2ZUxyMkZYRDRtYmlqWnBTYWZ1SEF1X3V0TG4tZ0Jod3hYQjJyVjFvTE1ROFBTeWo4aHpCSU5DSXplVjZJUFh0SWMxcw?oc=5"
+        },
+        {
+          "name": "bdnews24",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uS3JPYVMzeks2SzEzWFQyMHZwQXRsV01MY1lSZ2ptOTdtOFVyRktWMjh6ZEJhc0NoX25neW9xMHg0OFp5TjZkWFF2QmhFRFZTck1pNQ?oc=5"
+        },
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWlhMVDVBUzFzODIwUWhCeEl4UVhvMENxcUlRQ0lzVzZsallNVWxEdHVXc01lNktFZGlITVRUU0RzNndhdkpjazc0OXZ6UmFlaDNoNEc2N3BLYUJRN3h0YjJ1Y09IZjhFai1EOFYwZmFTdV90RHFiSi1ZdENIMjZuUkd2d1lQcXAza2pDVEtmMG5VeWNSb2hORWpVcUlKSnJmM0VYZmg1T2hybWNvcjl2d2xTYw?oc=5"
+        }
+      ]
+    },
+    {
+      "storyline": "global-cyberattacks",
+      "new_storyline_name": null,
+      "headline": "Airline and airport data breaches keep piling up",
+      "story": "Ryanair says about 500,000 passengers were hit by a data breach and Jet2 says 75,000. The Daily Star reports personal data of 1.7 million passengers was exposed in a Changi Airport cyberattack in Singapore. Premier Inn and Gumtree were also named in the latest attacks.",
+      "so_what": "This is data theft rather than shutdown, but the travel industry is clearly a target. Expect phishing aimed at holiday travellers.",
+      "last_time": {
+        "run_id": "2026-12-13-1000",
+        "text": "Woolworths was still recovering from cyberattacks. Now airlines and an airport join the list."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeHRJaUR6OUlxbUVtWXpxcXNpNmN3SnpReUZib0xmUWRfMW9MWTlPcEltRkZOZWpHUDdLcDN6UzBMdUgtd1pQZ1JITVNIR0dVbW12YVZyTTVCV2hxbGdoaHNFWVl5RFFXZTlJM1duaVJpMzFSV1lOWTUtMWQtT01WZUJaX243bnNCcUg3TzhPX1hFZ0dVaG5aaEZ4TDBlOW4tcGJJWkRwanNUU2xndzFuYi1GQzl4d3gxeXlSdkU1dElRT2tvbXJrakNqdzNmbTJZazlEeGtn?oc=5"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "G20 outcomes",
+    "text": "Whether Trump and Xi announce anything, whether a holiday ceasefire is firmed up, and whether the Yemen strike reports are confirmed."
+  },
+  "takes_review": [],
+  "heat": {
+    "russia-ukraine": 7,
+    "middle-east": 6,
+    "us-china": 4,
+    "bangladesh-politics": 7,
+    "global-cyberattacks": 6,
+    "oil-energy": 4,
+    "belgium-government-crisis": 3,
+    "serbia-factory-blast": 4
+  }
+}
