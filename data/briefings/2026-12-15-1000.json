@@ -1,0 +1,209 @@
+{
+  "run_id": "2026-12-15-1000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "middle-east",
+    "new_storyline_name": null,
+    "headline": "Israel's new government starts the reset by opening the October 7 inquiry",
+    "story": "Prime Minister Gadi Eisenkot's cabinet has approved a state commission of inquiry into the 7 October 2023 attack, the one thing Netanyahu fought for years. It will examine the failures of the state and, inevitably, his own leadership. The West is moving fast to reward the change: Morocco has named its first ambassador to Israel, EU foreign-policy chief Kallas is flying in to talk about a reset, and Trump will host Eisenkot in Florida next week. The Iran front has not gone quiet, though. Trump told the G20 he wants to 'get Iran done'.",
+    "so_what": "A new Israeli government that Europe and Arab states can work with could loosen the diplomatic squeeze. The real tests are Gaza and the West Bank, where nothing concrete has changed yet.",
+    "last_time": {
+      "run_id": "2026-12-15-0000",
+      "text": "Last briefing the story was Iran's strike on a US base in Kuwait and the mine claims near Hormuz. Today the diplomatic track around Israel moved, while the Gulf shipping dispute is unresolved."
+    },
+    "money_angle": "Brent is $84.52, down from $85.62 last run, so oil is not pricing in new Gulf supply loss. OPEC's chief says the group can handle instability from Iran and Yemen.",
+    "my_take": null,
+    "image": {
+      "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9f7/live/de9fe650-f7d2-11f1-8195-9b194497d3ab.jpg",
+      "credit": "BBC"
+    },
+    "sources": [
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "name": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks"
+      },
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/14/eus-kallas-headed-to-israel-for-talks-with-new-govt-on-potential-reset?traffic_source=rss"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-at-g20-touts-record-of-settling-wars-wants-to-get-iran?traffic_source=rss"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/14/opec-can-deal-with-instability-from-conflict-in-iran-and-yemen-al-ghais?traffic_source=rss"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "russia-ukraine",
+      "new_storyline_name": null,
+      "headline": "At the G20 Putin says it is not an invasion, and Trump says 'it takes two to tango'",
+      "story": "Putin addressed the summit by video, rejected the word invasion and attacked Western sanctions. UK PM Andy Burnham told him to 'end the killing now', and Albanese joined other leaders in demanding the same. Trump broke with allies, saying 'it takes two to tango'. Russia then confirmed Christmas and New Year ceasefires, which together give Ukraine about six days of respite.",
+      "so_what": "Short holiday pauses let everyone say they backed peace without changing the front line. Trump's wording shows the US is still not pressuring Moscow alone.",
+      "last_time": {
+        "run_id": "2026-12-15-0000",
+        "text": "Last run covered the Miami G20 and Britain's accusation that Russia's FSB hacked its energy grid. Today's news is the face-to-face clash at the summit and the ceasefire announcements."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3eef/live/6436ffd0-f7ea-11f1-8195-9b194497d3ab.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine?traffic_source=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war"
+        }
+      ]
+    },
+    {
+      "storyline": "global-cyberattacks",
+      "new_storyline_name": null,
+      "headline": "Woolworths is still offline a week on, and the bill is $180m",
+      "story": "The 8 December cyber-attack that stopped Woolworths' online orders has so far cost the supermarket $180m, and other Australian businesses keep reporting breaches. Shoppers are moving to independent grocers. Elsewhere, Microsoft outages grounded nearly 300 IndiGo flights and hit 365 services in Europe, AJ Bell confirmed customer data was accessed, and the EU sanctioned an IRGC cyber unit for hacking supermarkets in Europe.",
+      "so_what": "Everyday supply chains are now a target. Governments are starting to name and sanction the hackers, but that does not restore a supermarket's online orders.",
+      "last_time": {
+        "run_id": "2026-12-15-0000",
+        "text": "Last run the story was Britain blaming Russia's FSB for the energy hack. Now the focus has shifted to Australia's own supermarket hit and the EU's Iran sanctions."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/5c5e3f40a9237863f873724d062230c647ab393a/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=1eb28dc9c1421e0a4cd8b0d2bb7c8f80",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/community/live/2026/dec/15/cyber-attack-australia-woolworths-hack-aus-post-bank-data-breach-ai-your-questions-answered"
+        },
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/business/2026/dec/14/australians-turn-to-independent-grocers-as-cyber-attack-on-woolworths-continues-to-bite"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks?traffic_source=rss"
+        },
+        {
+          "name": "The Guardian Business",
+          "url": "https://www.theguardian.com/technology/2026/dec/14/microsoft-outages-cancel-india-flights-disrupt-europe-services"
+        },
+        {
+          "name": "The Guardian Business",
+          "url": "https://www.theguardian.com/business/2026/dec/14/aj-bell-investment-platform-cyber-attack-hack-hargreaves-lansdown"
+        }
+      ]
+    },
+    {
+      "storyline": "bangladesh-politics",
+      "new_storyline_name": null,
+      "headline": "Five bombs in Dhaka as the hostage talks stall",
+      "story": "Five bombs went off across Dhaka, a passenger bus was set on fire in Badda, and police arrested Awami League leaders over alleged sabotage, including MA Malek in Uttara. In the hills, the KNF has suspended talks over its hostages and wants the Red Cross involved. The PM's aide also claimed Hasina and Quader hold Indian citizenship and that Delhi may send them to Europe, which is an unverified claim. The Ganges treaty has expired with no reply from India yet.",
+      "so_what": "Violence in the capital during election season is the biggest risk. The Hasina claim and the water treaty keep Dhaka and Delhi at odds.",
+      "last_time": {
+        "run_id": "2026-12-15-0000",
+        "text": "Last run the story was the Martyred Intellectuals Day argument and the expired Ganges treaty. Since then the violence in Dhaka has escalated."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbkxzWjhCaDdpZVhLT0E2N0RiUXhUS01HN25kbkJpcUhmU2h3MEdmWDZfa2JmTkNaVmxweUVqWU91Z1JCbW05RUM5dTF4Q2RsT1E3Zk5jWFV1aVFUa0pYc1JKRTVLaEZVN3BRYmdTdFgwZXZJYUhwN2c5cWp4QmFwZTdXbUJkZVlRX19rOEFZR2NFVVE?oc=5"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/dhaka/427580/miscreants-set-passenger-bus-on-fire-in-dhaka-s"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/dhaka/427584/three-awami-league-leaders-arrested-in-mirpur-over"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/427571/hostage-crisis-hits-deadlock-as-knf-hardens-stance"
+        },
+        {
+          "name": "Google News: Bangladesh economy",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOX0RzOVBVbF9rdURqZ3F0QlByOFBCRWNJZHB0VzlUZkN1cWpLY0ZWY3V2SVhVczVpamg2SGFiTUlqY3NzSFVMaUVwTjRORHRrajgxakpWSUw4YjI3bFphNzNDZ2lpeTNoYndNaC0xT2RZQnlidGFxYno3MHlQQlU3N3F0TzF1MXMtUXcwd011ZVBmRnQwWmMwcUdsQlBBQVNPdDhmc041ZldDMmkzVldiTV96OWtFdElPRWd5bXhPVE8zZw?oc=5"
+        },
+        {
+          "name": "Google News: Bangladesh politics",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0zMTlQdTJkeDNZdWJ0RFV3Q3VLQTRrUVpVZV9CcFc1ZjVITjF5dTZ2Q3R3YzZqSy1sMW13?oc=5"
+        }
+      ]
+    },
+    {
+      "storyline": "india",
+      "new_storyline_name": null,
+      "headline": "US and India announce a trade deal worth $500bn of purchases",
+      "story": "At the G20 the US and India announced a trade deal that has been in the works for months. India would buy about $500bn of American goods over five years. Vietnam also signed a US deal with Boeing orders and tariff cuts. Vance told executives the 'era of globalism is over', so these are bilateral purchase-for-access deals, not open trade.",
+      "so_what": "India gets relief from US tariffs after the Canada deal, and Washington gets a big export order. Details on tariffs and farm access matter more than the headline number.",
+      "last_time": {
+        "run_id": "2026-12-14-1000",
+        "text": "Last time India concluded a trade deal with Canada. Now the larger one with the US has been announced."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit?traffic_source=rss"
+        },
+        {
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/economy/trade/vietnam-strikes-us-trade-deal-with-boeing-orders-tariff-cuts"
+        },
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObm1OdUdGSnY0VWItblllclhSdE5taVVDaGZObWxkb1dwOUE4azVSUm1iZTZ2bTlIN2xOQzU1Vm1XQnlWWjZDN25mWDMyVWJhZWlXNVpSYllwT2I3SEJRc1VNYUlJdWlzcTNpMjVXeEZ0MGpQQl9GMmk3R2RXUGVWdHZOZXdwak8ydVlNUHNxZHRJWURvUEowRld2Y1VOSllHSWh5bW93NkV0UTVCU0YzYlVsaWo2Mzg?oc=5"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Eisenkot at the White House next week",
+    "text": "Whether the Florida meeting brings Gaza or West Bank steps, whether the October 7 inquiry gets its powers, and whether Dhaka's bombings continue."
+  },
+  "takes_review": [],
+  "heat": {
+    "middle-east": 7,
+    "russia-ukraine": 6,
+    "global-cyberattacks": 7,
+    "bangladesh-politics": 7,
+    "india": 4,
+    "oil-energy": 4,
+    "us-china": 5
+  }
+}
