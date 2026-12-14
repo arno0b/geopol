@@ -1,0 +1,154 @@
+{
+  "run_id": "2026-12-15-0000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "middle-east",
+    "new_storyline_name": null,
+    "headline": "Iran hits a US base in Kuwait and says mines are burning tankers",
+    "story": "Iran's Revolutionary Guard fired missiles and drones at Ali Al Salem air base in Kuwait, saying it was payback for a failed US-Israeli strike on a telecoms tower on Hengam Island. Tehran also says three tankers hit mines near Hormuz; US Central Command disputes that any ship hit one in the shipping lanes. Iran's real target looks like the US effort to move oil past its restrictions with protected ship-to-ship transfers. Meanwhile a Saudi strike on a Houthi detention centre in Yemen has killed at least 57, and the UK-made guidance kit found in the wreckage is raising questions in London.",
+    "so_what": "Brent is back near $85.6 after dipping on peace hopes last week, so the market is treating this as noise, not a new supply loss. A confirmed ship loss or a hit that cuts Gulf exports is what would change that.",
+    "last_time": {
+      "run_id": "2026-12-14-1000",
+      "text": "Last run covered the unconfirmed Saudi strike in Yemen and the Israeli protests. It is now confirmed at 57 dead, and Iran has moved from tanker claims to hitting a US base again."
+    },
+    "money_angle": "Brent $85.62 (from $83.04 last run), WTI $77.95. Rebound on Houthi attack reports, but still well below the $100 level.",
+    "my_take": null,
+    "image": null,
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again"
+      },
+      {
+        "name": "OilPrice",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Oil-Tankers-Hit-Mines-Near-Hormuz.html"
+      },
+      {
+        "name": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "global-cyberattacks",
+      "new_storyline_name": null,
+      "headline": "Britain blames Russia's FSB for a cyber-attack on its energy sector",
+      "story": "The UK says a hacking unit tied to Russian intelligence, FSB Centre 16, launched a major attack on British energy systems this summer, the first of its kind against Britain. Andy Burnham promises a 'robust response' and London has sanctioned the unit. The government says the impact was limited and supplies were not threatened.",
+      "so_what": "Sanctions on a spy unit are cheap; the signal is that Europe is now naming and punishing infrastructure hacks, as it already does with Iran.",
+      "last_time": {
+        "run_id": "2026-12-14-0000",
+        "text": "Last time the story was airline and airport data breaches. This is a step up: a state attack on energy."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/9aec3a7ea223ddfacdf3009f408f7c1ed6829fec/1034_73_4390_3512/master/4390.jpg?width=140&quality=85&auto=format&fit=max&s=f50bb0bd13cbd16e5b44bd1c5654ac83",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector"
+        }
+      ]
+    },
+    {
+      "storyline": "bangladesh-politics",
+      "new_storyline_name": null,
+      "headline": "Martyred Intellectuals Day turns into a fight over who killed them, and the Ganges treaty runs out",
+      "story": "On Martyred Intellectuals Day, Jamaat MP Taher said India and its allies, not Jamaat, were behind the 1971 killings, while NCP's Nahid Islam said the mystery is unsolved. The old argument about history is live in this election season. Gunmen on motorbikes also fired at the village home of BNP MP Gias Quader. Separately, the 30-year Ganges water treaty with India has expired; Dhaka wants a new one with a guarantee clause and is deciding how to reply to India's 4 December letter.",
+      "so_what": "The Ganges deal decides dry-season water for the south-west, and it comes just as Dhaka and Delhi are already at odds over Hasina. Violence near BNP figures adds to election-season risk.",
+      "last_time": {
+        "run_id": "2026-12-14-1000",
+        "text": "Last time it was bombs inside the Secretariat and the Red Cross hostage talks. The street violence continues, and now there is a treaty deadline."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://media.prothomalo.com/prothomalo-english/2026-12-14/ba27nemm/prothomalo-bangla2026-12-14t9q7o18l1-image-Template-2-Recovered.avif",
+        "credit": "Prothom Alo"
+      },
+      "sources": [
+        {
+          "name": "Prothom Alo English",
+          "url": "https://en.prothomalo.com/bangladesh/local-news/re0ql9kd0h"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/foreign-affairs/427536/anee-bangladesh-hopes-for-new-ganges-treaty-with"
+        }
+      ]
+    },
+    {
+      "storyline": "serbia-factory-blast",
+      "new_storyline_name": null,
+      "headline": "Serbia's blast: 14 dead and sabotage not ruled out",
+      "story": "The Baric explosives-factory blast has killed 14 and injured more than 1,700, and residents still cannot go home. Prosecutors are investigating, and the caretaker defence minister says sabotage cannot be ruled out. Serbia held a security council meeting and added guards at military sites.",
+      "so_what": "If this turns out to be sabotage, it becomes a Europe-wide security story. Until then, it is a safety and accountability story.",
+      "last_time": {
+        "run_id": "2026-12-14-1000",
+        "text": "The toll was already 14 then. What is new is the sabotage possibility and the security tightening."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a046/live/463ab3f0-f72c-11f1-9e95-1bf3157f852a.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-world-4025-rdf"
+        }
+      ]
+    },
+    {
+      "storyline": "us-china",
+      "new_storyline_name": null,
+      "headline": "A Trump-Xi summit may buy time, but 2027 looks harder",
+      "story": "Nikkei's read of the Miami G20 is that a Trump-Xi meeting could calm things for now while deeper tensions build into 2027. BRICS diplomats doubt the summit can reach a shared statement. US firms say Chinese rare-earth access has improved, though licensing is still a bottleneck.",
+      "so_what": "Better rare-earth flow lowers the near-term supply risk, but a licensing system China controls is still a lever it can pull.",
+      "last_time": {
+        "run_id": "2026-12-14-1000",
+        "text": "Last time the G20 opened with the 'era of globalism is over' line and a Trump-Xi dinner was the thing to watch. No outcome is reported yet in what I have."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/spotlight/trump-xi-summit/trump-xi-summit-may-buy-time-but-deeper-tensions-threaten-2027"
+        },
+        {
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/business/markets/commodities/china-rare-earth-access-improves-licensing-still-a-bottleneck-us-firms"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Hormuz and the Trump-Xi dinner",
+    "text": "Whether the US or insurers confirm any ship hit a mine, and whether a Trump-Xi meeting produces anything concrete."
+  },
+  "takes_review": [],
+  "heat": {
+    "middle-east": 7,
+    "oil-energy": 4,
+    "global-cyberattacks": 6,
+    "bangladesh-politics": 7,
+    "serbia-factory-blast": 4,
+    "us-china": 5,
+    "russia-ukraine": 6,
+    "india": 3
+  }
+}
