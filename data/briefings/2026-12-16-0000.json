@@ -1,0 +1,133 @@
+{
+  "run_id": "2026-12-16-0000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "middle-east",
+    "new_storyline_name": null,
+    "headline": "A second Qatari gas tanker is hit in the Strait of Hormuz",
+    "story": "Qatar's Nakilat says its LNG carrier Al Kharsaah was damaged on Monday by an 'unidentified object' in the Strait of Hormuz. No crew were hurt. It is the second Qatari LNG vessel attacked in a week. Last week's strikes near Fujairah had made tankers idle in the Arabian Sea, but at least four are now heading back to the Oman and UAE transfer hubs anyway.",
+    "so_what": "Nobody has claimed the attack, so the risk is hard to price. If gas carriers keep getting hit, Asian and European gas buyers feel it first, and Qatar supplies a large share of the world's LNG.",
+    "last_time": {
+      "run_id": "2026-12-15-1000",
+      "text": "Last briefing the Middle East story was Israel's new government and the October 7 inquiry. Today the focus moves back to the Gulf, where shipping attacks are continuing."
+    },
+    "money_angle": "Brent is $82.65, down from $84.52 last run, so oil traders are not pricing a supply loss yet. The risk shows up in LNG and tanker insurance first.",
+    "my_take": null,
+    "image": null,
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz?traffic_source=rss"
+      },
+      {
+        "name": "OilPrice",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Second-Qatari-LNG-Tanker-Attacked-in-a-Week-as-Gulf-Shipping-Risks-Mount.html"
+      },
+      {
+        "name": "OilPrice",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Tankers-Return-to-Hormuz-Transfer-Hubs-Despite-Mounting-Risks.html"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "us-china",
+      "new_storyline_name": null,
+      "headline": "Trump and Xi meet a fourth time, and chips are the sore spot",
+      "story": "Trump and Xi are set to meet for the fourth time this year. Analysts say the regular meetings have kept the trade war at bay but have not solved the disputes behind it. One described the approach as 'containment dressed up as deal-making'. Separately, sources say Nvidia has halted China shipments of AI chips that comply with US export rules, while Super Micro is lobbying hard over chip-smuggling scrutiny.",
+      "so_what": "Talks keep the temperature down, but chips are where the two sides still collide. Nvidia pausing even the allowed chips shows how unsettled the rules are.",
+      "last_time": {
+        "run_id": "2026-12-15-1000",
+        "text": "Last time US-China was a quiet background story. It has heated up as the Trump-Xi meeting nears."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a04/live/175b13d0-f782-11f1-b6e8-b9b4b5e3123d.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer?traffic_source=rss"
+        },
+        {
+          "name": "NPR World",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny"
+        }
+      ]
+    },
+    {
+      "storyline": "bangladesh-politics",
+      "new_storyline_name": null,
+      "headline": "Hasina's planned return deepens Bangladesh's divide",
+      "story": "Reuters reports that ousted PM Sheikh Hasina's planned return is deepening the political split. BNP's Rizvi warned that Bangladesh could face a new crisis if Awami League leaders come back. Information adviser Zahed also said the Awami League has funds for years of sabotage. Fighting between border guards and the KNF in the hills continues. Tomorrow is Victory Day, and Dhaka is already planning traffic diversions.",
+      "so_what": "A Hasina return would test security and the interim order at once. Watch whether the Victory Day events pass calmly.",
+      "last_time": {
+        "run_id": "2026-12-15-1000",
+        "text": "Last time it was bombs in Dhaka and stalled KNF hostage talks. Now the argument is about Hasina's possible return."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://media.prothomalo.com/prothomalo-english/2026-12-15/gmdslwqv/rizvi.avif",
+        "credit": "Prothom Alo"
+      },
+      "sources": [
+        {
+          "name": "Reuters via Google News",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbV8xbW5aTWIxMjZGNE1vZlE1MU1BNHhheC01anpDRlZjQm9vNnBzN0F3QmozYXIyaEUwbHN1NEV5WWVHdFRNeWFwSEFhckhXY3I1b1lZdzhudVF4QWx2RFdoUzEyOGZ3V3lSeTh4Y3FOeTJVZ1VWVTQyNU1CdEdSVGtwQkdPeVFWbVlwRDhJZDdJVXd6cGVQOGlZNFBOWDdNdjlBYnZQVy12ZzFEYnhpdVQtQjdVOURaVTJOWWFBc08?oc=5"
+        },
+        {
+          "name": "Prothom Alo English",
+          "url": "https://en.prothomalo.com/bangladesh/politics/i5ecxb1gfe"
+        }
+      ]
+    },
+    {
+      "storyline": "global-cyberattacks",
+      "new_storyline_name": null,
+      "headline": "Australia's hacking crisis spreads past Woolworths",
+      "story": "More than ten days after Woolworths revealed that millions of Australians' data was exposed, new hacks keep surfacing. NIB travel, NSW Police's website, TAFE and Legal Aid are the latest hit. Woolworths has had to halt online shopping, and the attack has disrupted food distribution and left some shelves empty.",
+      "so_what": "This is now a supply-chain problem, not a single-company breach. Expect pressure on Canberra for tougher rules and faster disclosure.",
+      "last_time": {
+        "run_id": "2026-12-15-1000",
+        "text": "Last time the bill was $180m and Woolworths was still offline. Now the wave of new victims is the news."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/b2fb573a71cc443651cd49a99162884e6e7f9aae/456_0_4546_3639/master/4546.jpg?width=140&quality=85&auto=format&fit=max&s=24401bbeea92a3979acd19d093948618",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/business/2026/dec/15/inghams-chicken-australia-woolworths-cyber-attack-supply-chain-costs"
+        },
+        {
+          "name": "NPR World",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Victory Day in Dhaka and Hormuz",
+    "text": "Whether Hasina's return plan turns violent around 16 December, and whether a third Gulf tanker is hit."
+  },
+  "takes_review": [],
+  "heat": {
+    "middle-east": 7,
+    "oil-energy": 5,
+    "us-china": 6,
+    "bangladesh-politics": 7,
+    "global-cyberattacks": 7,
+    "russia-ukraine": 5,
+    "india": 3
+  }
+}
