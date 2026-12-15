@@ -1,0 +1,165 @@
+{
+  "run_id": "2026-12-16-1000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "russia-ukraine",
+    "new_storyline_name": null,
+    "headline": "Biggest prisoner swap of the war, and a G20 that stayed silent on Ukraine",
+    "story": "Russia and Ukraine swapped 1,000 prisoners in Belarus, 500 each, the largest exchange of the war. The US and the UAE mediated it after talks in Abu Dhabi last month. The same day, the G20 declaration in Miami made no mention of Ukraine, hours after Rubio and Vance were pictured joking with Russian foreign minister Lavrov. Putin addressed the summit by video and said Russia is open to peace. Merz said the EU will keep up pressure on Moscow.",
+    "so_what": "Washington is dealing with Moscow more openly while Europe pushes the other way. A swap shows talks can deliver something small. The missing Ukraine line shows how far apart the West is on the big question.",
+    "last_time": {
+      "run_id": "2026-12-16-0000",
+      "text": "Last briefing Russia-Ukraine was a quieter background story. It heats up today with the swap and the G20 split."
+    },
+    "money_angle": null,
+    "my_take": null,
+    "image": {
+      "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6882/live/9fe87420-f8b0-11f1-a177-cdd300155b36.jpg",
+      "credit": "BBC"
+    },
+    "sources": [
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss"
+      },
+      {
+        "name": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches"
+      },
+      {
+        "name": "NPR World",
+        "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "india",
+      "new_storyline_name": null,
+      "headline": "Trump signs trade deals with India and Vietnam at the G20",
+      "story": "At the G20 Trump signed trade deals with India and Vietnam. He says they will cut tariffs on US exports and help American farming, defence and aerospace. The India deal targets $500 billion in trade by 2030. India's minister says it will meet India's needs, not burden it.",
+      "so_what": "Tariff pressure on India eases, and Asian supply chains keep moving away from China. The detail on farm access is what to watch.",
+      "last_time": {
+        "run_id": "2026-12-16-0000",
+        "text": "India was a low-key story last time. The signed deal makes it more prominent today."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/917f/live/339ca9a0-f83b-11f1-aa6e-fb4b04ba0b85.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/economy/trade-war/trump-tariffs/500bn-us-trade-deal-to-meet-india-s-needs-not-burden-it-minister"
+        }
+      ]
+    },
+    {
+      "storyline": "bangladesh-politics",
+      "new_storyline_name": null,
+      "headline": "Victory Day arrives with Hasina's return plan still unsettled",
+      "story": "Bangladesh marks Victory Day today with tension over Sheikh Hasina's planned return, which Nikkei says is adding to instability and hurting ties with India. Fighting with the KNF continues in the hills, and the government has given the group a deadline to free hostages. Dhaka has also asked the UAE to extradite former police chief Benazir.",
+      "so_what": "The hostage deadline and the return talk could turn violent quickly. Watch how the government answers if the KNF misses the deadline.",
+      "last_time": {
+        "run_id": "2026-12-16-0000",
+        "text": "Last time the argument was about Hasina's possible return. Today the KNF hostage deadline is added."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/politics/hasina-s-proposed-return-to-bangladesh-adds-to-instability-hits-india-ties"
+        },
+        {
+          "name": "The Daily Star via Google News",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWTVSNXU0WVIzcHhyNGd1OV9MU1pwbVRrRDdGQmlCeVc1SUEtU1ZrQjBlc19ZdDFnWVdnTHlPVXBsUW0zam5ZOXZVeHBoUVBXZGJSdGhWV0lBX2hkQmJnYjJzSm45bFpMal9NcHp4MVNaalBQajlhZFFoOXkwQVhKa045VE9VdEtLeTlGV1JBT29OU3VyNUN6TzV3MTZDamc?oc=5"
+        }
+      ]
+    },
+    {
+      "storyline": "global-cyberattacks",
+      "new_storyline_name": null,
+      "headline": "Cyber-attacks spread to UK firms Sainsbury's and AJ Bell",
+      "story": "The wave of hacks now reaches the UK. Sainsbury's says criminals took names, phone numbers, emails and home addresses from its Food to Order website. Investment platform AJ Bell says customer data was accessed over the weekend, though it says client assets are safe. In Australia, Woolworths still has empty shelves and a halted online shop.",
+      "so_what": "This is a pattern across retail and finance, not a one-off. Expect phishing aimed at affected customers and more pressure on regulators.",
+      "last_time": {
+        "run_id": "2026-12-16-0000",
+        "text": "Last time the story was new Australian victims after Woolworths. Now it has spread to the UK."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d34d/live/0fdb5ba0-f88c-11f1-8c6e-a14b8e065084.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian Business",
+          "url": "https://www.theguardian.com/business/2026/dec/14/aj-bell-investment-platform-cyber-attack-hack-hargreaves-lansdown"
+        },
+        {
+          "name": "NPR World",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store"
+        }
+      ]
+    },
+    {
+      "storyline": "oil-energy",
+      "new_storyline_name": null,
+      "headline": "Oil slips on glut fears while Qatar ramps gas back up",
+      "story": "Brent has slid to about $81.90 as traders focus on a possible oversupply in 2027. Qatar has restarted all of its LNG units that were not damaged in the March attacks, according to satellite analysis. Saudi Arabia is speeding up plans for pipeline links that would reduce its reliance on the Strait of Hormuz after Houthi drone strikes.",
+      "so_what": "Supply is returning faster than Gulf tension is cutting it, which keeps a lid on prices for now. A new shipping attack is the main risk to that.",
+      "last_time": {
+        "run_id": "2026-12-16-0000",
+        "text": "Last time a Qatari gas tanker was hit near Hormuz. Today the market is looking past it to a glut."
+      },
+      "money_angle": "Brent is $81.90, down from $82.65 last run. The market is pricing oversupply, not a Gulf disruption.",
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Qatar-Restarts-All-Undamaged-LNG-Production-Units.html"
+        },
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Energy/Crude-Oil/Brent-Buckles-Under-the-Weight-of-2027-Oversupply-Fears.html"
+        },
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Energy/Crude-Oil/Inside-Saudi-Arabias-Plan-to-Make-the-Strait-of-Hormuz-Obsolete.html"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "KNF hostage deadline",
+    "text": "Whether the KNF frees its hostages before the government deadline, and how Dhaka responds if not."
+  },
+  "takes_review": [],
+  "heat": {
+    "russia-ukraine": 7,
+    "india": 5,
+    "bangladesh-politics": 7,
+    "global-cyberattacks": 7,
+    "oil-energy": 4,
+    "middle-east": 6,
+    "us-china": 5
+  }
+}
