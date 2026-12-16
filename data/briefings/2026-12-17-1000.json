@@ -1,0 +1,148 @@
+{
+  "run_id": "2026-12-17-1000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "middle-east",
+    "new_storyline_name": null,
+    "headline": "Israeli shelling kills four UN peacekeepers in Syria, on the new government's first big test",
+    "story": "An Israeli artillery shell hit a UN observer post in southern Syria and killed four Nepalese peacekeepers, wounding about ten other UN staff. Israel's military calls it 'inadvertent', and new Prime Minister Gadi Eisenkot has ordered an investigation. Syria's government calls it a 'blatant attack', and UN chief Guterres says he is deeply sorrowful. The UN is running its own investigation.",
+    "so_what": "Eisenkot is trying to reset Israel's image and is due at the White House next week. How fast he owns this and what the inquiry finds will show whether the reset is real. Israel is still operating inside southern Syria, so a repeat is a real risk.",
+    "last_time": {
+      "run_id": "2026-12-15-1000",
+      "text": "Last time on this thread, Eisenkot's cabinet had just opened the October 7 inquiry. Today brings the first deadly incident under his watch."
+    },
+    "money_angle": null,
+    "my_take": null,
+    "image": {
+      "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
+      "credit": "BBC"
+    },
+    "sources": [
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "name": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "oil-energy",
+      "new_storyline_name": null,
+      "headline": "Oil bounces off four-month lows as drones hit tankers off Iraq for a second day",
+      "story": "Brent jumped more than 4% in trading to about $86.65, a rebound from four-month lows, after drones struck tankers off Iraq for the second day running and US crude stocks fell unexpectedly. Traders are also nervous about more Houthi attacks. The price file shows Brent near $85 at last close.",
+      "so_what": "The glut story from last briefing has not gone away, but attacks on shipping keep putting a floor under oil. Expect sharp swings both ways.",
+      "last_time": {
+        "run_id": "2026-12-16-1000",
+        "text": "Last time Brent had slid to about $81.90 on oversupply fears. It has since bounced several dollars on the tanker attacks."
+      },
+      "money_angle": "Brent about $85 and WTI about $79. Europe's gas price has dropped below 70 euros for the first time since September, so energy relief and shipping risk are pulling in opposite directions.",
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Jumps-as-Drones-Hit-Tankers-Off-Iraq-for-a-Second-Day.html"
+        },
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSDdCVXo2NDBpNTBuSXhsaEFza0pjV1BRQjk4RnFJa1MzRXBLUDRlSmw5WDd6YkExQ0c5Q3kwVjh5NFVYcWZfVnNHdHVGU0xEdE9LZklrVkR6RXdtV2pFU0k5N015Q3FrSjVWMUZwNnM1VXViOVpTX3FtNHcyNmRKZXhGWHZHQUJKNkp6OWJ2MkZQUzdKeEUtdXUtVHlhSWFMY3pqTEVsdw?oc=5"
+        }
+      ]
+    },
+    {
+      "storyline": "us-cuba",
+      "new_storyline_name": "US and Cuba",
+      "headline": "The Pentagon won't deny a troop buildup at Guantanamo, and Cuba is freeing prisoners",
+      "story": "The Pentagon declined to deny reports that the Trump administration is weighing sending more troops to Guantanamo Bay for 'training exercises'. DW reports the US has allegedly pressed Cuban leaders to go into exile or face military action, raising comparisons with Venezuela. Separately, Cuba says it is releasing more than 700 prisoners before Christmas.",
+      "so_what": "A buildup next to Cuba is a signal, and the prisoner release may be Havana trying to lower the temperature. This is early, so treat it as a story to watch rather than a decision.",
+      "last_time": null,
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay?traffic_source=rss"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/could-us-president-trump-push-for-military-intervention-in-cuba/a-80242821?maca=en-rss-en-world-4025-rdf"
+        }
+      ]
+    },
+    {
+      "storyline": "ai-tech-power",
+      "new_storyline_name": null,
+      "headline": "US states sue OpenAI, Anthropic and Google, asking a judge to pause 'ultrahazardous' AI",
+      "story": "Four states have sued the three AI companies, asking a judge to halt AI development until safeguards are in place. They want firms made liable for harm their models cause and a set of safety measures mandated. Separately, the G20 closed with little progress on AI regulation.",
+      "so_what": "A court order to stop development is a long shot, but a liability finding would change the economics for every AI company. It also lands while Nvidia is under pressure in Washington.",
+      "last_time": {
+        "run_id": "2026-12-17-0000",
+        "text": "Last briefing the AI story was the Nvidia scandal reaching Washington. Today the pressure comes from the states and the courts."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "bangladesh-politics",
+      "new_storyline_name": null,
+      "headline": "Dhaka gives the KNF a deadline to free hostages and warns of 'dire consequences'",
+      "story": "The government has set the KNF a deadline to free its hostages, and the home minister warned of 'dire consequences' if the abducted citizens are not released. The army says a KNF member was killed in an operation in Ruma. In Dhaka politics, the NCP warns that the Awami League could turn the country into a 'graveyard' if the government does not act, while BNP's Rizvi warns that Hasina's allies returning could cause a new crisis.",
+      "so_what": "The hill hostage standoff and the Hasina return fight are now running side by side, and the government is being pushed to look firm on both.",
+      "last_time": {
+        "run_id": "2026-12-17-0000",
+        "text": "Last briefing the story was Dhaka tightening the border and the row over the 'United Bengal' map. Today the focus is the hostage deadline."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWTVSNXU0WVIzcHhyNGd1OV9MU1pwbVRrRDdGQmlCeVc1SUEtU1ZrQjBlc19ZdDFnWVdnTHlPVXBsUW0zam5ZOXZVeHBoUVBXZGJSdGhWV0lBX2hkQmJnYjJzSm45bFpMal9NcHp4MVNaalBQajlhZFFoOXkwQVhKa045VE9VdEtLeTlGV1JBT29OU3VyNUN6TzV3MTZDamc?oc=5"
+        },
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOG5pdWpqWGlLdkZQZUN2MTFvNE1sZkZyWVFDSl9ydU1iX0d0Y09FdEFHTzdiS0JFOFRnczBWeWZlaFRnMFFuSkp1UVNkSHF5OHJNeE8xNDlTYXpGeE1CNDMxejl2R2Rib0ZwWXUzYUd1T2dOTXVpUjdONFhacldGeTl3SFE2MU1vOEtDckxmamJZYkJTR1ZRb1prZ3g0YmpvMW5EaFln?oc=5"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Eisenkot's response on the peacekeepers",
+    "text": "Whether the Israeli and UN inquiries report quickly, and whether the incident shadows Eisenkot's White House visit next week."
+  },
+  "takes_review": [],
+  "heat": {
+    "middle-east": 6,
+    "oil-energy": 5,
+    "us-cuba": 4,
+    "ai-tech-power": 5,
+    "bangladesh-politics": 7,
+    "global-cyberattacks": 7,
+    "russia-ukraine": 6,
+    "us-china": 4
+  }
+}
