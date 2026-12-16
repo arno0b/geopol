@@ -1,0 +1,165 @@
+{
+  "run_id": "2026-12-17-0000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "global-cyberattacks",
+    "new_storyline_name": null,
+    "headline": "Cyber-attacks now hit Australia, and Britain blames Russia for one on its energy sector",
+    "story": "Australia is investigating a wave of data breaches that has hit Woolworths, Bunnings and several government agencies. Woolworths says online shopping won't return until 2027, after a court injunction over potentially affected data. Albanese has called a virtual meeting of state and federal leaders for next week. In Britain, Andy Burnham accuses Russia of a cyber-attack on energy and warns hackers could cut people off from their bank accounts within weeks.",
+    "so_what": "This has moved from a company problem to a national one, and for the first time it is hitting Australia hard. Watch for who gets blamed, because a named state actor would change how governments respond.",
+    "last_time": {
+      "run_id": "2026-12-16-1000",
+      "text": "Last briefing the story was cyber-attacks spreading to UK firms Sainsbury's and AJ Bell. Today it reaches Australia and gets a government-level Russia accusation."
+    },
+    "money_angle": null,
+    "my_take": null,
+    "image": {
+      "url": "https://i.guim.co.uk/img/media/6b961e4f8c3531e975953297286215ec3918a213/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=e19d07c550889f09a9c5abea2ef61a46",
+      "credit": "The Guardian"
+    },
+    "sources": [
+      {
+        "name": "The Guardian World",
+        "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss"
+      },
+      {
+        "name": "The Guardian Business",
+        "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "russia-ukraine",
+      "new_storyline_name": null,
+      "headline": "Prisoner swap finishes as Trump says Putin wants peace and Zelensky doesn't",
+      "story": "The swap grew to more than 3,000 prisoners over two days. US envoys Witkoff and Kushner went to Belarus to watch it, their first reported trip there. Kushner called it a 'great breakthrough'. Closing the G20, Trump said Putin wants a deal and accused Zelensky of shunning one. Zelensky is now in Paris to see Macron. Russia kept striking Ukraine during the swap.",
+      "so_what": "Washington is leaning on Kyiv while Europe backs it. The swap shows talks can deliver small things, but not a deal.",
+      "last_time": {
+        "run_id": "2026-12-16-1000",
+        "text": "Last briefing was the first 1,000-prisoner swap and a silent G20 on Ukraine. Today the swap is bigger and Trump has put the blame on Zelensky."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/7a9de34c008f70156ed50a0c873a3bee63679078/885_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=990ec1fa00b06a8f9c82d7bc82a27aa7",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "bangladesh-politics",
+      "new_storyline_name": null,
+      "headline": "Dhaka tightens the border and argues over a 'United Bengal' map",
+      "story": "Bangladesh has raised border patrols as Hasina's possible return stays in the news; on Victory Day she vowed to 'reclaim Bangladesh'. Two NCP leaders posted a 'United Bengal' map, and the party disowned it as reckless. The government also gave the KNF a deadline to free its hostages, and the home minister warned of 'dire consequences'. India's foreign minister says Delhi wants 'constructive' ties.",
+      "so_what": "The stakes are rising on three fronts: security, India relations and the election-season mood. A map row feeds nationalism and makes the India relationship harder.",
+      "last_time": {
+        "run_id": "2026-12-16-1000",
+        "text": "Last briefing was Victory Day and Hasina's return plan. Since then the border has been tightened and the KNF deadline has been set."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Dhaka Tribune (via Google News)",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLXpfeW8tSk9fTVM3M0VUdDB5Qml1VTlIYUNlNjA4RTZLejJRLUJmZWp3VHdxZ3BqS1FpTjdoOU9WQzI2d1lfWlozYWs3c2x1Qk02ejdhRWNJWXR4blNDV2RNMmVvMzB4QlNyRjJ1bEpocC1JVXkzVGFPUU85QkpDWDJRcHZtUXNud0tESndEMzFMcTNBcjVXbkRTOFhVTWdJQUJHSHR4TE_SAa4BQVVfeXFMTnlzZGdrLU55SlF2eEN0N3ZwR3V3RzE1b3JsUDFXaU1TYUVOSVF2WWFrU3BsQVlhTUJOZTFnWHpJNDBOQWJObWxobjc2bVNDcmN4ZURxcWJaSnhEOEgzQm1Vck9DSUptSzA3eUQzcEtVNUhsc3JpYUZFV1ctZnpDc19hWFNiNmU3Ym9Ra3ZXa29YMkhhbnphN2xRQllMYld4c0RwSnc1OXhQZHJqbHdB?oc=5"
+        },
+        {
+          "name": "The Daily Star (via Google News)",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM2otMTc2eEI0QVJIbmtIY1pGMUR0SVdNZmw4cXNQVTNZb3dQNGUzVW13Rm1zX3ZSUVdkUV9XaUpON3RWbXMzbEU3emJyYWtseUVzLS1FNTVpTmpJS0lUTmlNTmV1V3ptbnZBMnJnWlFFTnkybDNyd3M5UVc1cW9UaVEwOG1OLUtidDl2YmRIQlRFa2NjeVlhR1d6TzZUakpGaEplZF9mQjNoNzBwNUFmUG1aS0RVQXFYd3lGNEdNQ21tQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "storyline": "fed-rates-dollar",
+      "new_storyline_name": null,
+      "headline": "The yen slides past 162 to the dollar, close to the level that triggered intervention",
+      "story": "Japan's currency is below 162 per dollar, near the 40-year low that prompted a joint US-Japanese response. A weak yen is making oil costlier for Japan: its November crude import price hit a record in yen, about $125.73 a barrel in dollar terms, against Brent near $83.",
+      "so_what": "A weak yen pushes up Japan's costs and raises the chance of another intervention. Sharp yen moves can hit global markets, including the Nikkei and ASX.",
+      "last_time": null,
+      "money_angle": "Nikkei 225 is 58,033 and the US dollar index is 106.4. Brent is $83.16.",
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention?traffic_source=rss"
+        },
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Japans-Crude-Oil-Import-Prices-Soar-82-to-Record-High.html"
+        }
+      ]
+    },
+    {
+      "storyline": "ai-tech-power",
+      "new_storyline_name": null,
+      "headline": "The Nvidia scandal reaches Washington: Huang's testimony, Lutnick's hearing",
+      "story": "Jensen Huang reportedly told a closed House intelligence session he had more affairs with foreign nationals than he had admitted, including a woman in Taiwan. US Commerce Secretary Lutnick faces the Senate Banking Committee, where he is expected to be pressed on Nvidia's chips and China.",
+      "so_what": "This has become a national-security question about the firm that makes the world's AI chips, not just a leadership scandal. It could shape chip export rules.",
+      "last_time": null,
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "The Guardian Business",
+          "url": "https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports"
+        },
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/16/jensen-huang-admits-to-yet-more-affairs-are-nvidias-troubles-mounting?traffic_source=rss"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Albanese's cyber meeting",
+    "text": "Next week's virtual meeting of state and federal leaders, and whether anyone officially names who is behind the Australian attacks."
+  },
+  "takes_review": [],
+  "heat": {
+    "global-cyberattacks": 8,
+    "russia-ukraine": 7,
+    "bangladesh-politics": 7,
+    "fed-rates-dollar": 4,
+    "ai-tech-power": 5,
+    "middle-east": 5,
+    "oil-energy": 4,
+    "us-china": 5,
+    "india": 4
+  }
+}
