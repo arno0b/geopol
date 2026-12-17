@@ -1,0 +1,164 @@
+{
+  "run_id": "2026-12-18-0000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "russia-ukraine",
+    "new_storyline_name": null,
+    "headline": "Europe hits Russia with a 22nd sanctions package while Zelensky says Trump is 'taking Russia's side'",
+    "story": "The EU has formalised its 22nd sanctions package against Russia, adding 115 more entities and individuals, as Zelensky visited Brussels. He also welcomed a decision to open the remaining accession negotiation clusters. Back in Kyiv's corner, Zelensky called Trump's G20 claim that Ukraine doesn't want a deal 'nonsense' and said it shows Trump is 'taking Russia's side'. Russian strikes on Kharkiv and Zaporizhia killed eight people today.",
+    "so_what": "Europe is hardening while Washington leans toward Moscow's framing, so Kyiv is increasingly relying on Brussels. The gap between the US and Europe on how to end this war is the thing to watch.",
+    "last_time": {
+      "run_id": "2026-12-17-0000",
+      "text": "Last time the prisoner swap had just finished and Trump said Putin wants peace and Zelensky doesn't. Today Zelensky hit back and the EU answered with sanctions."
+    },
+    "money_angle": null,
+    "my_take": null,
+    "image": {
+      "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3fcd/live/900e16b0-fa0c-11f1-83aa-1be806eb3ef7.jpg",
+      "credit": "BBC"
+    },
+    "sources": [
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "name": "The Guardian World",
+        "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "india",
+      "new_storyline_name": null,
+      "headline": "India and the EU sign the 'mother of all deals'",
+      "story": "India and the EU have signed a landmark trade deal that opens markets on both sides. It lands the day after Trump signed his own trade deal with India at the G20. Some trade analysts are sceptical that it will really deepen EU-India ties.",
+      "so_what": "India is now hedging: deals with both Washington and Brussels in a week. That is good for its leverage, and a sign that the world is routing around Trump's tariffs.",
+      "last_time": {
+        "run_id": "2026-12-16-1000",
+        "text": "Last time Trump had signed trade deals with India and Vietnam at the G20. Now India has added Europe."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1dd/live/5387bf90-f9dd-11f1-84f5-b94b3c47d8c3.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/will-the-mother-of-all-deals-solve-all-tensions-between-the-eu-and-india?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "bangladesh-politics",
+      "new_storyline_name": null,
+      "headline": "Hill hostages, Hasina's return and the Ganges treaty all land on Dhaka at once",
+      "story": "The KNF abducted a BGB member and two civilians and reportedly took hostages into Myanmar. Three KNF members were released on bail, while the government promises tough action if the hostages are not freed. Separately, Hasina has declined to return under the extradition treaty, fearing the death penalty. And the government says talks are under way on the PM's visit to India and on sharing Ganges water.",
+      "so_what": "The government faces a security test in the hills, a political one over Hasina, and a diplomatic one with India, all in the same week. How it handles the hostages first will set the tone.",
+      "last_time": {
+        "run_id": "2026-12-17-1000",
+        "text": "Last time Dhaka had given the KNF a deadline to free the hostages. The hostages are reportedly now across the border and the pressure on the government has grown."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Prothom Alo English",
+          "url": "https://en.prothomalo.com/bangladesh/sikdu8afst"
+        },
+        {
+          "name": "Prothom Alo English",
+          "url": "https://en.prothomalo.com/bangladesh/2dv42b6hvm"
+        },
+        {
+          "name": "New Age BD",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYWQtTXZRenJOOFdIZXI3WGxOVlNBUEVZRktCMzAtUDNLUWx5QXNwdEFlSENhVkZPanFyZENFRm94U2g5S2g2VFZEOFdtTUpGWDVIUERpVE5NcXFqWkRkblFGRTNIbXhSQXcwZk5JRXlrRVdsblE1bXQ3QXhHTE81QVhNalM4QWU1OHZuU0hCckdNZUJlY1FWMGprTzhkaVpTUEkxQmxzNEdmV2ppMUNNQkRmVG9meTc1ejZZQXVBSkpPNnN0SEpBMXBtME1UTU1rZFRqR0NB?oc=5"
+        }
+      ]
+    },
+    {
+      "storyline": "ai-tech-power",
+      "new_storyline_name": null,
+      "headline": "Lutnick faces the Senate over Nvidia chips reaching China",
+      "story": "US Commerce Secretary Howard Lutnick faces a combative Senate hearing on how China got advanced AI chips and whether his decisions helped Cantor Fitzgerald, now run by his sons, whose clients have financial ties to Nvidia. Senators are expected to ask when his department first knew the chips were reaching China. In California, police recovered more than $200m of stolen Nvidia chips after a high-speed chase.",
+      "so_what": "Export controls on AI chips are now a political scandal as well as a security issue. A bad hearing could force tighter rules, which would hit Nvidia's China sales.",
+      "last_time": {
+        "run_id": "2026-12-17-1000",
+        "text": "Last time US states were suing AI companies. Today the pressure is on the Commerce Department."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/bccfb1c1783199b68f78b48c6dc2a7c5178c3d3f/251_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=8870cb66cb02fb0fbdda6be2dfd9fa2c",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia"
+        },
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "us-congress-war-powers",
+      "new_storyline_name": null,
+      "headline": "The House rejects the $1.15 trillion defence bill for a third time",
+      "story": "The House has voted down the $1.15 trillion defence bill for the third time. A row over funding for the US-Iran war could stop it passing for the first time in 65 years. Separately, Congress looks set to override Trump's veto of the Epstein files bill, which needs a two-thirds majority in both chambers.",
+      "so_what": "Trump is losing votes in his own House on both the war budget and the Epstein bill. It shows how thin his control of Congress is going into the new year.",
+      "last_time": {
+        "run_id": "2026-11-12-0000",
+        "text": "Last time on this thread, Hegseth survived an impeachment referral vote 211 to 204. Now the fight has moved to war funding."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time?traffic_source=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/17/first-thing-congress-looks-set-to-overturn-trumps-veto-on-more-epstein-disclosures"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Epstein veto override vote",
+    "text": "The House vote on Thursday, and whether the Senate follows with two-thirds."
+  },
+  "takes_review": [],
+  "heat": {
+    "russia-ukraine": 7,
+    "india": 6,
+    "bangladesh-politics": 7,
+    "ai-tech-power": 6,
+    "us-congress-war-powers": 5,
+    "middle-east": 5,
+    "oil-energy": 4,
+    "global-cyberattacks": 5,
+    "us-cuba": 3,
+    "us-china": 4
+  }
+}
