@@ -1,0 +1,151 @@
+{
+  "run_id": "2026-12-18-1000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "us-congress-war-powers",
+    "new_storyline_name": null,
+    "headline": "Congress overrides Trump's veto and the Epstein files bill becomes law",
+    "story": "Trump vetoed the Epstein files bill, arguing it put victims' privacy at risk. Within hours the House and Senate overrode him by margins well above the two-thirds needed. Survivors have already sued the Justice Department over the release, and Trump says he stands by his veto.",
+    "so_what": "A veto override is rare, and this one came from Trump's own party. It shows how little control he has over Congress, just as the war budget fight drags on.",
+    "last_time": {
+      "run_id": "2026-12-18-0000",
+      "text": "Last time we were watching whether Congress would override the veto. It did, easily."
+    },
+    "money_angle": null,
+    "my_take": null,
+    "image": {
+      "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
+      "credit": "BBC"
+    },
+    "sources": [
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "name": "The Guardian World",
+        "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "middle-east",
+      "new_storyline_name": null,
+      "headline": "Iran hits eight tankers in one day, the most since the war began",
+      "story": "Iran struck eight tankers across the Gulf, six of them carrying crude. It is the most in a single day since the war started. Meanwhile an Israeli strike killed four UN peacekeepers in Syria, and UN envoys are demanding Israel withdraw.",
+      "so_what": "Shipping through the Gulf is getting more dangerous again. If insurers and owners pull back, oil prices will feel it quickly.",
+      "last_time": {
+        "run_id": "2026-12-17-1000",
+        "text": "Last time the Middle East was still active but oil was calm. Today's tanker attacks are a clear step up."
+      },
+      "money_angle": "Brent closed at $87.46, still low for a day like this. The market is not yet pricing a real supply break.",
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "fed-rates-dollar",
+      "new_storyline_name": null,
+      "headline": "Europe's central banks split: ECB hikes, Bank of England holds",
+      "story": "The ECB raised rates for the third time this year, blaming the energy shock from the Iran war. The Bank of England held at 4% in a knife-edge vote but said a hike could come as soon as February.",
+      "so_what": "The Iran war is now feeding into interest rates. Higher rates in Europe and the UK mean pricier mortgages and a stronger case for the dollar.",
+      "last_time": {
+        "run_id": "2026-12-17-0000",
+        "text": "Last time we covered the Fed. Now Europe is the one tightening because of energy prices."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "bangladesh-politics",
+      "new_storyline_name": null,
+      "headline": "Hasina refuses to return, hostage crisis in the hills drags on",
+      "story": "Sheikh Hasina has declined to return under the extradition treaty, fearing the death penalty, and on Victory Day vowed to 'reclaim Bangladesh'. The home minister warned of 'dire consequences' if the KNF does not free the abducted citizens. The finance minister says the economy is recovering and the 6.5% growth target stays despite lower forecasts from international agencies.",
+      "so_what": "Dhaka is juggling security in the hills, Hasina's challenge from abroad and an economy that outside forecasters rate lower than the government does.",
+      "last_time": {
+        "run_id": "2026-12-18-0000",
+        "text": "Last time the hostages were reportedly across the border. The government has now sharpened its warning."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "New Age BD",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYWQtTXZRenJOOFdIZXI3WGxOVlNBUEVZRktCMzAtUDNLUWx5QXNwdEFlSENhVkZPanFyZENFRm94U2g5S2g2VFZEOFdtTUpGWDVIUERpVE5NcXFqWkRkblFGRTNIbXhSQXcwZk5JRXlrRVdsblE1bXQ3QXhHTE81QVhNalM4QWU1OHZuU0hCckdNZUJlY1FWMGprTzhkaVpTUEkxQmxzNEdmV2ppMUNNQkRmVG9meTc1ejZZQXVBSkpPNnN0SEpBMXBtME1UTU1rZFRqR0NB?oc=5"
+        },
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM2otMTc2eEI0QVJIbmtIY1pGMUR0SVdNZmw4cXNQVTNZb3dQNGUzVW13Rm1zX3ZSUVdkUV9XaUpON3RWbXMzbEU3emJyYWtseUVzLS1FNTVpTmpJS0lUTmlNTmV1V3ptbnZBMnJnWlFFTnkybDNyd3M5UVc1cW9UaVEwOG1OLUtidDl2YmRIQlRFa2NjeVlhR1d6TzZUakpGaEplZF9mQjNoNzBwNUFmUG1aS0RVQXFYd3lGNEdNQ21tQQ?oc=5"
+        },
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMXlLUTF3WVNXa2JGRGNZSDNDSk1GTV9KMmdKV0hUYTBkNmJsVUZaaEN3UU5kV1pwVV9aaGFzS2VGNmdiRUsxTmZoNWVCMG5wY0NYRXBjalNKUDRTdmszZHc2Q0g1UC1faFJsX3BqWFhfd0RreXlDbTV4Um5HM1o3eHM2QmtXY19pZDRRd0JzdDZCcmt5anQtZktLWDBBaE5KV0tIVkhHc2x4RFRyY3VINU9UcklCLVVRRzE1Tmt0RzhYN28?oc=5"
+        }
+      ]
+    },
+    {
+      "storyline": "us-cuba",
+      "new_storyline_name": null,
+      "headline": "Cuba frees 700 prisoners as US pressure builds",
+      "story": "Cuba has pardoned more than 700 prisoners, including political detainees, as Washington turns up pressure. Reports say US officials have urged Cuba's leaders to go into exile or face military action.",
+      "so_what": "Havana is trying to ease the pressure with a gesture. Whether it works will show if Trump repeats the Venezuela playbook.",
+      "last_time": null,
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "NPR World",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6081561/amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/could-trump-push-for-military-intervention-in-cuba/a-80242821?maca=en-rss-en-world-4025-rdf"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Gulf shipping after the tanker attacks",
+    "text": "Whether insurers and owners keep sailing, and whether Brent breaks above $90 over the next few days."
+  },
+  "takes_review": [],
+  "heat": {
+    "us-congress-war-powers": 7,
+    "middle-east": 7,
+    "fed-rates-dollar": 5,
+    "bangladesh-politics": 7,
+    "us-cuba": 5,
+    "russia-ukraine": 6,
+    "india": 5,
+    "ai-tech-power": 5,
+    "oil-energy": 5,
+    "us-china": 4
+  }
+}
