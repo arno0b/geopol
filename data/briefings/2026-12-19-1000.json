@@ -1,0 +1,199 @@
+{
+  "run_id": "2026-12-19-1000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "oil-energy",
+    "new_storyline_name": null,
+    "headline": "The Houthis open a second front against Saudi energy",
+    "story": "Yemen's Houthis say they hit two Saudi refineries, two power stations and a gas plant. Saudi Arabia confirms only an attack on a power distribution station in Jazan and reports no damage to the refineries. Meanwhile Iran's tanker strikes are creeping toward Iraqi waters off Basra, which would put Iraq's southern oil terminals at risk. Brent is back near $88-90.",
+    "so_what": "Gulf supply risk is no longer just the Strait of Hormuz. If Saudi and Iraqi export hubs are both in range, the price premium has room to grow, and so do fuel costs in Australia and Bangladesh.",
+    "last_time": {
+      "run_id": "2026-12-19-0000",
+      "text": "The last briefing covered the tanker strikes testing the US blockade of Hormuz. What is new is that attacks now reach Saudi territory and approach Iraq's oil lifeline."
+    },
+    "money_angle": "Brent is $88.23 and WTI $81.05, roughly where they were a week ago after a mid-week dip. Saudi's denial of refinery damage is why the market has not spiked.",
+    "my_take": {
+      "text": "Hold off adding oil exposure on Houthi claims alone. If you want protection, keep it small and wait for confirmed damage or a halt in Saudi or Basra loadings.",
+      "reasoning": "Claimed attacks that Riyadh says caused no refinery damage tend to fade in price terms. Confirmed lost barrels, not headlines, are what push Brent through $90 for long.",
+      "confidence": "medium",
+      "wrong_if": "Saudi or Basra loadings are suspended, or Brent closes above $95.",
+      "id": "2026-12-19-1000-1",
+      "prices_at": {
+        "brent": {
+          "label": "Brent oil ($/bbl)",
+          "value": 88.23,
+          "as_of": "2026-12-18T21:59:30+00:00"
+        },
+        "wti": {
+          "label": "WTI oil ($/bbl)",
+          "value": 81.05,
+          "as_of": "2026-12-18T21:59:53+00:00"
+        },
+        "gold": {
+          "label": "Gold ($/oz)",
+          "value": 3675.1,
+          "as_of": "2026-12-18T21:59:56+00:00"
+        },
+        "audusd": {
+          "label": "AUD/USD",
+          "value": 0.6462,
+          "as_of": "2026-12-18T22:29:45+00:00"
+        },
+        "dxy": {
+          "label": "US dollar index",
+          "value": 106.441,
+          "as_of": "2026-12-18T21:59:58+00:00"
+        },
+        "spx": {
+          "label": "S&P 500",
+          "value": 7301.33,
+          "as_of": "2026-12-18T21:40:32+00:00"
+        },
+        "asx200": {
+          "label": "ASX 200",
+          "value": 8788.3,
+          "as_of": "2026-12-18T06:00:45+00:00"
+        },
+        "nikkei": {
+          "label": "Nikkei 225",
+          "value": 60482.35,
+          "as_of": "2026-12-18T06:45:03+00:00"
+        },
+        "btc": {
+          "label": "Bitcoin ($)",
+          "value": 45672.92,
+          "as_of": "2026-12-18T22:37:55+00:00"
+        }
+      }
+    },
+    "image": null,
+    "sources": [
+      {
+        "name": "OilPrice",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html"
+      },
+      {
+        "name": "OilPrice",
+        "url": "https://oilprice.com/Energy/Energy-General/Tanker-Attacks-Put-Iraqs-Oil-Lifeline-in-the-Crosshairs.html"
+      },
+      {
+        "name": "OilPrice",
+        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Escalation-Threatens-to-Send-Oil-Prices-Even-Higher.html"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "middle-east",
+      "new_storyline_name": null,
+      "headline": "The UN sets a year-long wind-down for its Lebanon force",
+      "story": "The UN Security Council approved a resolution that phases out the UNIFIL peacekeeping mission in Lebanon after nearly 50 years. Some activities can continue after the mandate ends. Lebanon cautiously welcomed the plan.",
+      "so_what": "Once the peacekeepers leave, the Lebanon-Israel border depends on the Lebanese army and on diplomacy, at a time when Israel has already struck UN troops in Syria.",
+      "last_time": {
+        "run_id": "2026-12-18-1000",
+        "text": "We last noted an Israeli strike that killed four UN peacekeepers in Syria. Now the UN is formally winding down its Lebanon presence."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ddbe/live/feea8d00-fb17-11f1-ba4c-1bc97b323afe.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "ai-tech-power",
+      "new_storyline_name": null,
+      "headline": "A top Google DeepMind researcher quits and warns of an 'AI Chernobyl'",
+      "story": "Neel Nanda, who led interpretability work at Google DeepMind, resigned and called for AI development to slow. He argues the industry is moving so fast that it risks losing the ability to read how models reason. Interpretability is a core plank of most AI safety plans.",
+      "so_what": "A senior insider going public gives safety-regulation arguments more weight. It is a reputational problem for the labs more than a policy change, at least for now.",
+      "last_time": null,
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/fdf5bbe4cc6fe819c0f9b399a501a2411cc3c174/238_0_3781_3024/master/3781.jpg?width=140&quality=85&auto=format&fit=max&s=5f681b554b09ab626175245ffadae287",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "The Guardian Business",
+          "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
+        },
+        {
+          "name": "The Guardian Business",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development"
+        }
+      ]
+    },
+    {
+      "storyline": "taiwan",
+      "new_storyline_name": null,
+      "headline": "Japan raises defence spending as China warns it over Taiwan",
+      "story": "Japan approved a revised national security strategy with a sharp rise in defence spending, drones and looser arms exports. China told Japan to stop 'crossing the line' on Taiwan. A new Japan-Taiwan trade deal is set to add to the pressure.",
+      "so_what": "The China-Japan feud that began with PM Takaichi's Taiwan remarks last year is now hardening into policy on both sides, which raises the cost of any future Taiwan crisis.",
+      "last_time": {
+        "run_id": "2026-12-19-0000",
+        "text": "We covered Taiwan's anger over the Trump-Xi dinner. Japan is now a second front in the same story."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "global-cyberattacks",
+      "new_storyline_name": null,
+      "headline": "A cyber attack cripples part of Poland's Orlen across three countries",
+      "story": "Polish energy giant Orlen was hit by a major cyber attack that disrupted operations in Poland, Czechia and Lithuania for hours. It had to suspend gas trading on the Polish Power Exchange. Officials say power plants and refineries kept running.",
+      "so_what": "Attacks on energy firms in Europe fit a pattern tied to the Iran war and Russia. Trading and logistics systems are easier targets than plants, and they still move prices.",
+      "last_time": null,
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Cyber-Attack-Hits-Orlens-Operations-in-Three-European-Countries.html"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Saudi and Basra export loadings",
+    "text": "Whether Riyadh confirms any damage and whether Iraq's southern terminals keep loading after the tanker strikes."
+  },
+  "takes_review": [],
+  "heat": {
+    "oil-energy": 6,
+    "middle-east": 7,
+    "ai-tech-power": 5,
+    "taiwan": 4,
+    "global-cyberattacks": 5
+  }
+}
