@@ -1,0 +1,239 @@
+{
+  "run_id": "2026-12-19-0000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "russia-ukraine",
+    "new_storyline_name": null,
+    "headline": "Ukraine hits the Kerch bridge again, going after Crimea's last big link",
+    "story": "Ukrainian drones attacked the Kerch rail bridge, the line joining annexed Crimea to Russia. Train traffic was halted for a time, though first reports say the damage was not severe. Last month similar strikes brought down the parallel road span, so the rail line is now the main fixed link left.",
+    "so_what": "Crimea is Russia's base for its Black Sea fleet and a supply hub. Each hit on the bridge makes resupply slower and costlier, and forces Moscow to rely on ferries and the land route through occupied territory.",
+    "last_time": {
+      "run_id": "2026-12-18-0000",
+      "text": "Last time Europe passed a 22nd sanctions package and Zelensky said Trump was taking Russia's side. Kyiv is now pressing on the battlefield instead of waiting on Washington."
+    },
+    "money_angle": null,
+    "my_take": null,
+    "image": {
+      "url": "https://i.guim.co.uk/img/media/837ac8ca3a27a45dee26d320ecf97615c59c9b6d/296_0_2950_2361/master/2950.jpg?width=140&quality=85&auto=format&fit=max&s=c841e372e80c16f63e6b1202ac1e60b1",
+      "credit": "The Guardian"
+    },
+    "sources": [
+      {
+        "name": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia"
+      },
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "middle-east",
+      "new_storyline_name": null,
+      "headline": "The US blockade of Hormuz is being tested by the tanker strikes",
+      "story": "After Iran hit eight tankers in a day, questions are growing about how long the US can keep up its blockade, with an aircraft carrier held at sea. Qatar says it is still mediating between Washington and Tehran. Oil is on track for a weekly gain of about 5%.",
+      "so_what": "Both sides are digging in, but talks have not died. If the blockade frays or Gulf owners stop sailing, oil moves fast; a Qatar-brokered pause would drain the premium again.",
+      "last_time": {
+        "run_id": "2026-12-18-1000",
+        "text": "Last time Iran struck eight tankers. This time the story is whether the US can hold its position, and Brent is a touch lower at $87.14."
+      },
+      "money_angle": "Brent is $87.14, WTI $80.14. Oil is up about 5% on the week, but the market is still treating this as a risk, not a supply loss.",
+      "my_take": {
+        "text": "I would not chase oil higher on tanker headlines. If you want exposure, keep it small and wait for evidence that cargoes are actually stopping.",
+        "reasoning": "Brent has stayed under $90 through a run of attacks, which says physical flows are holding. Our last call to wait for flows to break was right, and nothing in this week's reporting shows cargoes halting. Qatar's mediation also gives a path to calm that would drain any premium you paid.",
+        "confidence": "medium",
+        "wrong_if": "Brent closes above $95, or major owners and insurers suspend Gulf sailings for several days.",
+        "id": "2026-12-19-0000-1",
+        "prices_at": {
+          "brent": {
+            "label": "Brent oil ($/bbl)",
+            "value": 87.14,
+            "as_of": "2026-12-18T12:27:57+00:00"
+          },
+          "wti": {
+            "label": "WTI oil ($/bbl)",
+            "value": 80.14,
+            "as_of": "2026-12-18T12:28:06+00:00"
+          },
+          "gold": {
+            "label": "Gold ($/oz)",
+            "value": 3673.9,
+            "as_of": "2026-12-18T12:28:05+00:00"
+          },
+          "audusd": {
+            "label": "AUD/USD",
+            "value": 0.6467,
+            "as_of": "2026-12-18T12:37:43+00:00"
+          },
+          "dxy": {
+            "label": "US dollar index",
+            "value": 106.164,
+            "as_of": "2026-12-18T12:28:07+00:00"
+          },
+          "spx": {
+            "label": "S&P 500",
+            "value": 7196.6,
+            "as_of": "2026-12-17T22:04:54+00:00"
+          },
+          "asx200": {
+            "label": "ASX 200",
+            "value": 8788.3,
+            "as_of": "2026-12-18T06:00:45+00:00"
+          },
+          "nikkei": {
+            "label": "Nikkei 225",
+            "value": 60482.35,
+            "as_of": "2026-12-18T06:45:03+00:00"
+          },
+          "btc": {
+            "label": "Bitcoin ($)",
+            "value": 44460.07,
+            "as_of": "2026-12-18T12:38:07+00:00"
+          }
+        }
+      },
+      "image": null,
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says?traffic_source=rss"
+        },
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Surge-Above-80-as-Iran-Strikes-Eight-Tankers.html"
+        },
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Set-for-5-Weekly-Gain-as-Iran-Escalates-Tanker-Attacks.html"
+        }
+      ]
+    },
+    {
+      "storyline": "us-china",
+      "new_storyline_name": null,
+      "headline": "A Trump–Xi dinner leaves Taiwan angry and Washington correcting Beijing",
+      "story": "China said Trump told Xi the US does not support the views and actions of Taiwan's leader. The US now calls that account inaccurate. Separately, US lawmakers voted to ban Chinese vehicle sales until 2042, though Chinese cars are already effectively shut out by tariffs.",
+      "so_what": "The mismatch shows how touchy Taiwan is in the Trump–Xi channel, and Taipei will read every word. Japan is also now naming China its 'greatest strategic challenge' while lifting defence spending to a record.",
+      "last_time": {
+        "run_id": "2026-12-18-0000",
+        "text": "Last time Lutnick was under fire over Nvidia chips reaching China. Now the fight is over what Trump said to Xi on Taiwan."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/b66fe537ddf2dc842bded63d8b2bb4d56bd89c04/392_97_3608_2887/master/3608.jpg?width=140&quality=85&auto=format&fit=max&s=502cd84c636589397070a33e1c84849b",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate"
+        },
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict"
+        }
+      ]
+    },
+    {
+      "storyline": "uk-burnham-plan",
+      "new_storyline_name": "UK: Burnham's 10-year plan",
+      "headline": "Burnham wants to scrap the House of Lords, and the Palace has questions",
+      "story": "PM Andy Burnham's 10-year plan would replace the 700-year-old House of Lords with an indirectly elected 'Senate of the Nations and Regions'. Buckingham Palace has sought assurances on the details, and Burnham denies any rift with the king. The plan also reworks welfare so people who have paid in get higher temporary benefits, with limited room to pay for it.",
+      "so_what": "It is a big constitutional bet that needs a bill, and a fight with the Lords themselves. The cost question matters too: the budget headroom is thin.",
+      "last_time": null,
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cc2/live/d69890a0-fa26-11f1-857b-116d6e26972c.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates"
+        },
+        {
+          "name": "NPR World",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords"
+        },
+        {
+          "name": "The Guardian Business",
+          "url": "https://www.theguardian.com/politics/2026/dec/17/how-will-andy-burnham-pay-for-his-10-year-plan-for-britain"
+        }
+      ]
+    },
+    {
+      "storyline": "bangladesh-politics",
+      "new_storyline_name": null,
+      "headline": "Dhaka and Delhi try to mend ties, as a border drone shows the strain",
+      "story": "Talks have resumed on Prime Minister Tarique Rahman visiting India, now likely in early 2027. In the same days, Bangladesh's border guards fired at a drone that flew in from India near Meherpur, and India sent a Bangladeshi tourist home over alleged remarks. Separately, new IMF loan talks are due to begin on 18 January.",
+      "so_what": "Both capitals want a reset, but small border and visa incidents keep testing it. A visit would also help trade, and the IMF talks will shape how much room Dhaka has on the budget.",
+      "last_time": {
+        "run_id": "2026-12-18-1000",
+        "text": "Last time the focus was Hasina's refusal to return and the hill hostages. Today the story is the India relationship and the IMF."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://media.prothomalo.com/prothomalo-english/2026-12-18/6wqlzdo2/prothomalo-bangla2026-12-18iy4i7oxhpm-tareq.avif",
+        "credit": "Prothom Alo"
+      },
+      "sources": [
+        {
+          "name": "Prothom Alo English",
+          "url": "https://en.prothomalo.com/bangladesh/government/uyhpxid83i"
+        },
+        {
+          "name": "The India (via Google News)",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc3A5YS1aVHNOTXZjaGJaTjBUX2VGWGM4TkFUZjdZekdkVHY0MmFXNXdvSE1vSVJuUWxDQmY5NUFULW80cHo0WDVDRmVPcEdnblJBak5LczZRSHNSTzV4dHh2bkswVXI4aWlvX3ZQUTJiQUQxeUFJSDdMZ3U0QlpUNlNCMXdHdVFFLUgyenNQNEhqZmdhbV9OaDJ6VXNiZExzdEtIWDE3QnTSAa8BQVVfeXFMUHpya2FKU3RjV1htZHcySHpQVGs5aE9EcExSMkltRlJzRFpDS1hTRFpNWXI4czJsQzZvbG1GdWx2RXBmR2QxVW9DRC13RXJ6S2xNNnJGLWtJaTdQOVNZMl8xNzdCaDF1ejVFUU1kN28zLWQ3R1YxUFlndEVqOGloaHVvek45RUNGQXhndGJOQWtIUnNOWE9wVDVPYVg2ZDk5b3BCX25waUlidVZDNGh6WQ?oc=5"
+        },
+        {
+          "name": "Prothom Alo English",
+          "url": "https://en.prothomalo.com/bangladesh/local-news/ypc5z0dl8y"
+        },
+        {
+          "name": "The Daily Star (via Google News)",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQXN2OUZxN1VxYkIwS00tUDZnUGR4UWRmOXVUOTQwaGZ3UVNlZTlqNEZrLWdmUkRVcy1GRlItS2NlMDVQSXlsY3BvM0o1RXgtdjF0ZHpQT2xHV3cxUGZJU1g2M0huOGNmR1BsRjRGUHB0WDYtR0NfeHhrWnBmUFJ6RGdIVURSdngyN2gtLVhlb3NEOVF3?oc=5"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Kerch bridge repairs and Russian response",
+    "text": "Whether rail traffic resumes quickly, and whether Russia hits back hard on Ukrainian energy or ports."
+  },
+  "takes_review": [],
+  "heat": {
+    "russia-ukraine": 7,
+    "middle-east": 7,
+    "oil-energy": 5,
+    "us-china": 5,
+    "taiwan": 3,
+    "uk-burnham-plan": 5,
+    "bangladesh-politics": 6,
+    "india": 4,
+    "us-congress-war-powers": 5,
+    "fed-rates-dollar": 5,
+    "ai-tech-power": 4,
+    "us-cuba": 4
+  }
+}

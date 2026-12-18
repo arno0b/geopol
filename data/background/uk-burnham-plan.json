@@ -1,0 +1,59 @@
+{
+  "slug": "uk-burnham-plan",
+  "versions": [
+    {
+      "date": "2026-12-18",
+      "how_we_got_here": "Andy Burnham became Prime Minister on a promise to give people more **control** over the things that shape their lives: housing, transport, energy and water. On 17 December 2026 his government published *Hope for Britain*, a 10-year plan to end what he calls years of drift and decline.\n\nThe headline item came a day later: replacing the House of Lords with an indirectly elected 'Senate of the Nations and Regions'. Labour leaders have wanted to end the unelected upper house since the early 1900s, so this is an old promise with a new date on it.",
+      "players": [
+        {
+          "name": "PM Andy Burnham",
+          "wants": "A 10-year programme on cost of living, housing and welfare, plus a reformed upper house, with the Palace and Parliament on side."
+        },
+        {
+          "name": "Buckingham Palace",
+          "wants": "Assurances on the details of how the monarchy fits into a new senate. Burnham says there is no rift."
+        },
+        {
+          "name": "The House of Lords",
+          "wants": "To protect its role. A minister has already warned its Speaker over its reaction."
+        },
+        {
+          "name": "Greens and other parties",
+          "wants": "Support for scrapping the Lords, but also electoral reform for the Commons."
+        }
+      ],
+      "stakes": "A new senate would be one of the biggest constitutional changes in generations, and it needs legislation that the Lords can slow down. **Money angle:** the plan costs real money (for example more council housing and a new top-up benefit for people who have paid in), yet the government has very little budget headroom. Markets will watch how it is paid for, since UK borrowing costs react to unfunded promises.",
+      "current_state": "As of 19 December 2026 the plan has just been published. The Lords reform is a proposal, not a bill. Buckingham Palace is seeking assurances, Burnham says he can address them, and commentators are asking how the spending will be funded.",
+      "watch_next": "- Whether a bill on the new senate is introduced, and how the Lords respond.\n- Any detail from the Palace on its concerns.\n- How the plan is costed, and the reaction in UK gilt markets.\n- Interest rates: the Bank of England held at 4% and said a rise could come in February.",
+      "timeline": [
+        {
+          "date": "2026-12-17",
+          "event": "Burnham publishes his 10-year plan, including a new benefit for people who have paid into the system."
+        },
+        {
+          "date": "2026-12-18",
+          "event": "Plan to replace the House of Lords with an indirectly elected Senate of the Nations and Regions is set out; the Palace seeks assurances."
+        },
+        {
+          "date": "2026-12-18",
+          "event": "Burnham denies a rift with the king; the Bank of England holds rates at 4%."
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NPR World",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/politics/2026/dec/17/how-will-andy-burnham-pay-for-his-10-year-plan-for-"
+        }
+      ],
+      "change_note": null
+    }
+  ]
+}
