@@ -1,0 +1,103 @@
+{
+  "run_id": "2026-12-20-1000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "russia-ukraine",
+    "new_storyline_name": null,
+    "headline": "Romania says Russia's drones hit three ships in its own waters",
+    "story": "Three cargo ships were struck in three waves off Romania's coast on Friday, and one Turkish captain is missing after jumping from a burning vessel. President Nicușor Dan says the flight paths leave 'no doubt' the drones were launched from Crimea. A Romanian F-16 shot down another drone on Saturday. Russia denies targeting merchant ships, but 18 vessels have been hit in the region recently.",
+    "so_what": "This is the first time the Black Sea shipping war has clearly landed inside a NATO country's territorial waters. The EU has already demanded safe passage, and the pressure is now on NATO to say what it will do about it. The grain and sunflower oil route from Ukraine and Romania's Danube ports is also at risk.",
+    "last_time": {
+      "run_id": "2026-12-19-0000",
+      "text": "We covered Ukraine hitting the Kerch bridge. Since then Russia's pressure has moved from Crimea's supply lines to the sea lanes beside NATO."
+    },
+    "money_angle": null,
+    "my_take": null,
+    "image": {
+      "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
+      "credit": "BBC"
+    },
+    "sources": [
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "us-cuba",
+      "new_storyline_name": null,
+      "headline": "Havana warns of 'hell on earth' if the US attacks",
+      "story": "Cuba's president Miguel Díaz-Canel says Havana does not want war with the US but will defend itself. Separately, the US has been striking boats in the Pacific it says are linked to drug trafficking, and three survivors were rescued from the latest one.",
+      "so_what": "Washington's pressure on Cuba is rising, not easing. The prisoner release two days ago did not change the tone.",
+      "last_time": {
+        "run_id": "2026-12-18-1000",
+        "text": "Cuba freed 700 prisoners as US pressure built. Since then the rhetoric has hardened on both sides."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise"
+        }
+      ]
+    },
+    {
+      "storyline": "critical-minerals",
+      "new_storyline_name": null,
+      "headline": "Chile halts a major Anglo American copper mine after an acid spill",
+      "story": "Chile's environmental watchdog ordered the Los Bronces mine, east of Santiago, to stop work for 10 days after copper-rich acidic solution spilled into a tributary of the Mapocho River. Anglo American blames sudden snowmelt overloading its reservoirs. A similar spill happened last month, and prosecutors have opened a criminal investigation.",
+      "so_what": "Los Bronces holds more than 2% of known global copper resources. The 10-day halt is small, but a permit revocation would not be. Copper supply is already tight, so a longer stop would matter for prices.",
+      "last_time": null,
+      "money_angle": "No price move is recorded yet. A 10-day pause is minor for the market, so the thing to watch is the regulator's final decision, not this week's output.",
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e886/live/7fcbac60-fbdb-11f1-b462-6bbda1ac84cb.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo"
+        }
+      ]
+    },
+    {
+      "storyline": "global-cyberattacks",
+      "new_storyline_name": null,
+      "headline": "Spain's national rail operator is hit by a cyberattack",
+      "story": "Renfe says a cyberattack compromised customers' personal data. It has not said how many people are affected and has asked users of its website to take precautions.",
+      "so_what": "This follows the attack on Poland's Orlen reported yesterday. Two big European infrastructure operators in two days is a pattern worth tracking, though nothing yet links them.",
+      "last_time": {
+        "run_id": "2026-12-19-1000",
+        "text": "A cyber attack crippled part of Poland's Orlen. No attribution has been made for either incident."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Romania's NATO response",
+    "text": "Whether Bucharest asks NATO to consult over the ship attacks, and whether the Black Sea attacks continue."
+  },
+  "takes_review": [],
+  "heat": {
+    "russia-ukraine": 7,
+    "us-cuba": 4,
+    "critical-minerals": 3,
+    "global-cyberattacks": 5,
+    "middle-east": 6,
+    "bangladesh-politics": 6,
+    "west-bank-settlements": 5
+  }
+}
