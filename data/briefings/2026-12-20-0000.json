@@ -1,0 +1,149 @@
+{
+  "run_id": "2026-12-20-0000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "bangladesh-politics",
+    "new_storyline_name": null,
+    "headline": "Banned Awami League supporters take to the streets in southern Bangladesh",
+    "story": "Clashes between police, border guards (BGB) and supporters of the activities-banned Awami League killed three people in Gopalganj, and five were shot in Madaripur, where a highway was blocked. Reports say Hasina supporters blocked roads in 11 southern districts. Separately, four people were detained over an alleged anti-state plot with links to a foreign intelligence agency.",
+    "so_what": "The ban has pushed the Awami League off the ballot and onto the street. Deadly clashes in Hasina's home region test whether the Tarique Rahman government can keep order without a repeat of the violence it came to power criticising.",
+    "last_time": {
+      "run_id": "2026-12-19-0000",
+      "text": "We last covered Dhaka and Delhi trying to mend ties. Now the domestic pressure is back, with deaths in the south and a spy-plot arrest that points the finger abroad."
+    },
+    "money_angle": null,
+    "my_take": null,
+    "image": {
+      "url": "https://media.prothomalo.com/prothomalo-english/2026-12-19/ajvoewhx/3-killed.avif",
+      "credit": "Prothom Alo"
+    },
+    "sources": [
+      {
+        "name": "Prothom Alo English",
+        "url": "https://en.prothomalo.com/bangladesh/local-news/0j8bfdzhqd"
+      },
+      {
+        "name": "Prothom Alo English",
+        "url": "https://en.prothomalo.com/bangladesh/local-news/gn0yi0ey1k"
+      },
+      {
+        "name": "Google News: Bangladesh politics",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdXV0NGhnYnhRREhwSWVaMkw5b2V2S0oxd0tTa3Nlem9Fa01oU19kcVQxVkxJZGVtLXZFVTA3aF9CWEhaVzdSTGp2MHViVUZ2TU5OVS1NcXBMY29UaVFqeWx6MlZ0cGt0Z3ZsYlkxaVN1VTVFcGpPakdndS05amF5Tk91QV82UXgyMklNWTVaZDh4ZEZ6X2UyVllnUzhvTUlHeWJNakxLcEdXcENtMjc4YndDMTJVQ2s0Q2NBckpkNm9ET1VSb3RxQkJVdFV4STZXNVZVVzRQdVhsNHMwb0FB?oc=5"
+      },
+      {
+        "name": "Prothom Alo English",
+        "url": "https://en.prothomalo.com/bangladesh/city/il7wuk0wmi"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "west-bank-settlements",
+      "new_storyline_name": null,
+      "headline": "Israel launches a large West Bank operation as a $7bn arms sale advances",
+      "story": "Israeli forces began raids across the occupied West Bank, closing roads and restricting movement for more than two million people, citing security threats. In Washington, the administration is pushing ahead with nearly $7bn in weapons for Israel during the holidays. Senior Democrats say this bypasses Congress.",
+      "so_what": "A broad operation plus a big arms package, days before Trump hosts Israel's new prime minister, signals little US pressure to hold back. It also sets up another fight in Congress over war powers and oversight.",
+      "last_time": {
+        "run_id": "2026-12-03-0000",
+        "text": "We last tracked West Bank settlement pressure in early December. This is a step up to a territory-wide military operation."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/what-is-the-scale-of-israels-operation-in-the-occupied-west-bank?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "us-china",
+      "new_storyline_name": null,
+      "headline": "Trump threatens to pull US troops from South Korea as Japan boosts defence spending",
+      "story": "At Mar-a-Lago, Trump told South Korea's president Lee Jae Myung that US troops will leave unless Seoul narrows the trade deficit and pays more. He also said he plans to meet Kim Jong-un next year. Japan separately approved a major defence spending increase, calling China its greatest strategic challenge, which Beijing says threatens regional peace.",
+      "so_what": "US allies in Asia are being asked to pay and arm themselves at the same moment. That raises the odds of an Asian arms build-up and hands Beijing a talking point about American reliability.",
+      "last_time": {
+        "run_id": "2026-12-19-0000",
+        "text": "We last covered the Trump–Xi dinner and Taiwan's anger. Now the pressure moves to Washington's treaty allies in Korea and Japan."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afc7/live/e5009a90-fb55-11f1-8179-a9cbd7e1acc8.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "middle-east",
+      "new_storyline_name": null,
+      "headline": "Iraq moves against Kataib Hezbollah as the group pulls out of a stronghold",
+      "story": "Iran-backed Kataib Hezbollah fighters withdrew from Jurf al-Sakhar in central Iraq, and displaced residents are returning. Prime Minister Ali al-Zaidi has dissolved three PMF brigades tied to the group, and Iraq says it has seized its weapons.",
+      "so_what": "Baghdad is trying to show it controls its own armed groups while Iran's tanker attacks edge toward Iraqi waters. If it sticks, it lowers the risk to Iraq's oil exports. Past disarmament pushes have often stalled.",
+      "last_time": {
+        "run_id": "2026-12-19-1000",
+        "text": "We last warned that Iran's tanker strikes were nearing Iraq's southern oil terminals. Iraq is now acting against the militias on land."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Trump hosts Israel's new prime minister",
+    "text": "Whether the $7bn arms sale proceeds and how Washington reacts to the West Bank operation."
+  },
+  "takes_review": [],
+  "heat": {
+    "bangladesh-politics": 7,
+    "west-bank-settlements": 6,
+    "us-china": 5,
+    "middle-east": 7,
+    "russia-ukraine": 6,
+    "oil-energy": 6,
+    "taiwan": 3,
+    "fed-rates-dollar": 4,
+    "india": 3,
+    "ai-tech-power": 4,
+    "global-cyberattacks": 4,
+    "us-congress-war-powers": 5,
+    "uk-burnham-plan": 4,
+    "us-cuba": 3
+  }
+}
