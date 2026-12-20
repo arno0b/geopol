@@ -1,0 +1,112 @@
+{
+  "run_id": "2026-12-21-1000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "russia-ukraine",
+    "new_storyline_name": null,
+    "headline": "Ukraine says its second strike in three days has cut the Crimean Bridge",
+    "story": "Ukraine struck the Kerch (Crimean) Bridge again on Sunday, the second attack in three days. Rail traffic has been halted while officials inspect the structure, and Kyiv says transport between Russia and occupied Crimea is now fully cut. The Guardian reports it comes amid a series of incidents across Europe that point to a steep escalation of Moscow's war beyond the front line.",
+    "so_what": "The bridge is a main supply line for Crimea, so even a temporary closure strains Russian logistics there. Russia's answer is the thing to watch: after the drone hits off Romania, a response against shipping or NATO-adjacent targets is the risk.",
+    "last_time": {
+      "run_id": "2026-12-20-1000",
+      "text": "We covered Russian drones hitting three ships in Romanian waters. Ukraine has now hit back at Crimea's land link, so the Black Sea fight is running in both directions."
+    },
+    "money_angle": null,
+    "my_take": null,
+    "image": {
+      "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
+      "credit": "BBC"
+    },
+    "sources": [
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "name": "DW",
+        "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf"
+      },
+      {
+        "name": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "middle-east",
+      "new_storyline_name": null,
+      "headline": "Tens of thousands of Hezbollah supporters flood central Beirut",
+      "story": "Hezbollah supporters held a mass protest in Beirut, in what the BBC calls the worst confrontation between the group and the Lebanese state in almost two decades. A shooting after the rally left one person dead. Separately, UN peacekeepers in Lebanon are to leave in a phased withdrawal, while the UN mission in Syria has been extended.",
+      "so_what": "Hezbollah is showing it can fill the streets just as the UN force that buffers the border starts to leave. That leaves a weaker Lebanese state facing an armed group and fewer outside witnesses.",
+      "last_time": {
+        "run_id": "2026-12-21-0000",
+        "text": "Last run covered Israel's domestic turmoil. The pressure is now on Israel's northern neighbour too."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "bangladesh-politics",
+      "new_storyline_name": null,
+      "headline": "Army officers in the border guard get magistrate powers for six months",
+      "story": "Army captains and senior officers serving in the Border Guard Bangladesh (BGB) have been given magistracy powers for six months, The Daily Star reports. The move comes as the government faces deadly Awami League clashes and road blockades in the south.",
+      "so_what": "Giving soldiers power to try and punish people on the spot is a sign the government wants faster, tougher control of the unrest. It also invites criticism over due process, which Hasina is already using against it.",
+      "last_time": {
+        "run_id": "2026-12-21-0000",
+        "text": "Last run: eight dead, a five-day lockdown, and Hasina threatening retaliation. Dhaka's reply now includes the army."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdkdFOHE0OEJpZUMtOVBHWFJYMFpPSmVOLWJmSFprZ19sclV2T2JzNXNyeExXWlJYTi1GRGFib2tHOHRqdHNod0JqRWhhUnNqR0RkbmMzMXpPa1hLeXhNSGN2YjBUV2FxT0dwX3VGWjNyYkJIVGhiMURFTkV4NGwzMks4NGtRYWl5VTdJS1JwYlBGMjg2cV9vcEJDZ0JjWmJrUV9HZS1nbnZHZUhvTnBjX3pzR3BQY1lST1p1QmdnalVaNFVSa1MxUS0yZW4?oc=5"
+        }
+      ]
+    },
+    {
+      "storyline": "us-congress-war-powers",
+      "new_storyline_name": null,
+      "headline": "The US Senate fails to pass the $1.15tn defence bill",
+      "story": "Lawmakers rejected the $1.15 trillion defence policy bill, the fourth congressional defeat this month. It may break a 65-year streak of passing the annual bill.",
+      "so_what": "Allies and the Pentagon plan around this bill. A lapse adds to doubts about Washington's follow-through at a moment when Ukraine, the Middle East and Korea all depend on it.",
+      "last_time": null,
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Russia's reply on the Crimean Bridge",
+    "text": "Whether Moscow retaliates against Black Sea shipping or Ukraine's ports, and whether Hezbollah's street power turns into more violence in Beirut."
+  },
+  "takes_review": [],
+  "heat": {
+    "russia-ukraine": 7,
+    "middle-east": 7,
+    "bangladesh-politics": 7,
+    "us-congress-war-powers": 4
+  }
+}
