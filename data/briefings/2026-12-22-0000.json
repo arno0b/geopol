@@ -1,0 +1,157 @@
+{
+  "run_id": "2026-12-22-0000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "us-china",
+    "new_storyline_name": null,
+    "headline": "Washington moves to tighten chip curbs, and Beijing threatens 'measures'",
+    "story": "The US House is due to vote on a bill to tighten export controls on advanced AI chips, after Nvidia chief Jensen Huang was grilled in Congress over whether he knew chips were being smuggled into China. Beijing has threatened 'measures' in response and warns against a 'Silicon Curtain'. Markets barely reacted. Separately, Trump has called Taiwan's chips 'made in China', which Chinese state media is welcoming and Taipei rejects.",
+    "so_what": "Chips are becoming the main battleground in US–China rivalry, and this time Congress, not the White House, is pushing. Watch what 'measures' means: Chinese curbs on rare earths or critical minerals would hit supply chains fast. Trump's Taiwan remark adds a second worry, that Washington's line on Taiwan is softening.",
+    "last_time": {
+      "run_id": "2026-12-20-0000",
+      "text": "We covered Trump threatening to pull US troops from South Korea. Since then the fight has moved from alliances to chips, with a congressional vote and a Chinese warning."
+    },
+    "money_angle": "Markets shrugged at the bill, so little is priced in yet. A Chinese retaliation on minerals would be the trigger to watch for chipmakers and the Nasdaq.",
+    "my_take": null,
+    "image": {
+      "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
+      "credit": "BBC"
+    },
+    "sources": [
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "name": "The Guardian World",
+        "url": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates"
+      },
+      {
+        "name": "NPR World",
+        "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "oil-energy",
+      "new_storyline_name": null,
+      "headline": "Houthi strike on Saudi's Jazan port kills one as Gulf tanker attacks continue",
+      "story": "Saudi Arabia says a projectile hit part of the marine pier at Jazan port on Sunday, killing one person and wounding two, in a limited fire that was brought under control. Drones also hit two tankers off Iraq, and another ship was attacked in Hormuz. A ship burned at a Yemeni port after a reported Saudi-led strike in reply. Goldman says oil risks are skewed up after Brent's $30 slide since October.",
+      "so_what": "This is the first Saudi-confirmed damage from the Houthi campaign, but loadings have not stopped and Brent is still near $88. The test is whether exports actually halt.",
+      "last_time": {
+        "run_id": "2026-12-21-0000",
+        "text": "We covered Iran's claim that four tankers blew up in Hormuz while Brent barely moved. Brent is still flat, but now Saudi Arabia is confirming damage."
+      },
+      "money_angle": "Brent is $88.13, close to where it was a week ago.",
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Hit-Saudi-Red-Sea-Port-as-Attacks-Intensify.html"
+        },
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss"
+        },
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Sees-Upside-Risk-for-Oil-After-30-Price-Crash.html"
+        }
+      ]
+    },
+    {
+      "storyline": "bangladesh-politics",
+      "new_storyline_name": null,
+      "headline": "Dhaka tightens security as arrests mount and Hasina's return is rumoured",
+      "story": "Bangladesh is on higher alert ahead of a possible return by Sheikh Hasina, according to Hindustan Times. A retired brigadier general has been arrested over an alleged anti-state conspiracy, and the actress Mahiya Mahi is on five-day remand in a case tied to the 2024 uprising. Road blockades by Awami League supporters are continuing in Gopalganj, where the toll from the recent violence is eight dead and 100 injured.",
+      "so_what": "The government is hardening its line as the Awami League keeps the south disrupted. A Hasina return attempt, even a rumoured one, raises the odds of more clashes before the election.",
+      "last_time": {
+        "run_id": "2026-12-21-1000",
+        "text": "We covered army officers in the border guard getting magistrate powers for six months. Since then arrests have widened and the blockades have not lifted."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://media.prothomalo.com/prothomalo-english/2026-12-21/io5eezu5/moazzem.avif",
+        "credit": "Prothom Alo English"
+      },
+      "sources": [
+        {
+          "name": "Prothom Alo English",
+          "url": "https://en.prothomalo.com/bangladesh/crime-and-law/kf3vtu03sg"
+        },
+        {
+          "name": "Prothom Alo English",
+          "url": "https://en.prothomalo.com/bangladesh/55igbwh2xn"
+        },
+        {
+          "name": "Hindustan Times",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdWdVZF9jMFJUQ0JoVF9FbEk2d3BTZTE5MFNsV1lvakliY00tN1VZOUsySFFnU0FBNWlDUUtSc2dsbWRiXzNGbVgyOHBTOGxQMWlGT29NaGRRRU1FdGoyQ0lxdU5JTHY4dlFheUJNUjZEOGlwQ3hHRDR0MU5iSDFYTkloNmg5UUZqNE1QNjkwdk1mZHNaUVBRbmYtYXdsM29kX01PY3gyclRzZ0lBS1dtcWgwbTJBSGp6ZmdGSXFvVWNJYThiQWc2Wm96c0taZ9IB0wFBVV95cUxQdVpOWERFZWtTd1prdEtodnpIVnNkYWVpWm5BNk9oQS1zR1ZyZVNQRGY1NzVuRlN3Q2F5N09NTjc3TFAzVGFBOHY2dU92SXNuQVVTOGE4YTh0R1JSWkgwbXJTSXRySlRGRkowVDVvV1otZlFxT0thbFJwb1pTOEFnM0NYSi1DYXUzcC13ZzBmMEotQWdWaVJkU1lQUjE5WkhMQkg4XzQ2UG4wYndQMEpQbzM2dDF0M3dHbXNBZ3dNWjRpdmJDSFdYT2JqQ0JSWnlES0Jj?oc=5"
+        },
+        {
+          "name": "ANI News",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUjFzTWp5TEFKbzhob2JjcmZHZF9OcFl2Ym9iLUFiLUZxVkJmcnpYUUc3a3Y0MTh5cU1jRFJmUUZVYmt2STh0TlhxWHhwSVc3MlNEUVdHZG1qREp3cVpfOGJNbFFiakV0QVlFZVBiaXpDSmE1czlEbzdwRzVyLW4tR2tzXzFLX0xsWExKZDU4bEtfR3Mtams1MmRMLXRxUTZvNnlZaUVieXl2QTRQZU5EbUZyM0p3Rmdmb2dJRXl4LXc4UkdFSTQ1Zng4RzExQkFndEJPZnpwWUNpTWx6UFFUUlpHNlJtTDlaajJEeXNB?oc=5"
+        }
+      ]
+    },
+    {
+      "storyline": "us-cuba",
+      "new_storyline_name": null,
+      "headline": "US sends marines to Guantánamo as fears of a holiday strike on Cuba grow",
+      "story": "The Guardian reports the US is sending hundreds of troops, including marines, to Guantánamo Bay for training, alongside new sanctions. Critics say it echoes the build-up to January's raid that toppled Venezuela's Maduro. The US also struck another boat in the eastern Pacific, with three survivors.",
+      "so_what": "Rhetoric is now backed by troop movements. Training exercises are not an attack order, but this shortens the warning time if Trump chooses to act.",
+      "last_time": {
+        "run_id": "2026-12-20-1000",
+        "text": "We covered Havana warning of 'hell on earth' if attacked. Since then Washington has added troops and sanctions."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/94495649abcc9983e09e7f6fddfa52f1e4dc391e/834_0_4640_3712/master/4640.jpg?width=140&quality=85&auto=format&fit=max&s=1166a76047656f9c95374d7304e867c8",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump"
+        },
+        {
+          "name": "NPR World",
+          "url": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "The House chip vote and Beijing's response",
+    "text": "Whether the bill passes and what 'measures' China names, plus whether Saudi or Basra loadings stop."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-12-19-0000-1",
+      "verdict": "open",
+      "text": "I said not to chase oil on tanker headlines. Brent is $88.13 against $87.14 at the take, well under my $95 line, despite more tanker hits. Still holding."
+    },
+    {
+      "take_id": "2026-12-19-1000-1",
+      "verdict": "open",
+      "text": "I said to wait for halted Saudi or Basra loadings. Jazan port has now confirmed damage, but no loadings are reported halted and Brent is $88.13 against $88.23. The test is still unmet."
+    }
+  ],
+  "heat": {
+    "us-china": 6,
+    "taiwan": 4,
+    "oil-energy": 6,
+    "bangladesh-politics": 6,
+    "us-cuba": 6,
+    "russia-ukraine": 6,
+    "middle-east": 6,
+    "global-cyberattacks": 4
+  }
+}

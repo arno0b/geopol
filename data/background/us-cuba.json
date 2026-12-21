@@ -62,6 +62,76 @@
         }
       ],
       "change_note": null
+    },
+    {
+      "date": "2026-12-21",
+      "how_we_got_here": "Cuba has been a US problem since Fidel Castro took power in **1959** and aligned with the Soviet Union. The US cut ties, tried to overthrow him (the **1961 Bay of Pigs** invasion), and nearly went to nuclear war with Moscow over missiles on the island in **1962**. A US trade embargo has been in place since the early 1960s and is still law.\n\nThe US also keeps a naval base at **Guantanamo Bay** on Cuba's southeast coast, leased since 1903. It is best known as a military prison, but it is also a ready staging point just off Cuban soil. Relations thawed briefly under Obama (2014-2016) and chilled again under Trump's first term.\n\nCuba's economy has been in deep trouble for years: blackouts, shortages, and a wave of emigration. It long relied on cheap oil from Venezuela, so what happens to Venezuela matters to Havana. In this cycle the Trump administration has pressed Havana hard, and reports now say it has leaned on Cuban leaders to leave or face military action.",
+      "players": [
+        {
+          "name": "Trump administration",
+          "wants": "A change of leadership in Havana, or a deal on its terms. It is using pressure, and possibly a military signal, to get it."
+        },
+        {
+          "name": "Cuban government",
+          "wants": "To survive, get relief from sanctions and shortages, and avoid a US attack. Releasing 700+ prisoners before Christmas looks like an attempt to ease pressure."
+        },
+        {
+          "name": "Pentagon / Guantanamo",
+          "wants": "Flexibility. It has declined to deny reports of more troops being sent there for 'training exercises'."
+        },
+        {
+          "name": "Cuban Americans and Congress hawks",
+          "wants": "A harder line on Havana."
+        }
+      ],
+      "stakes": "A US military move on Cuba would be the biggest escalation in the region in decades and would be compared immediately with Venezuela. For markets the direct link is small, but it adds to the risk premium around US foreign policy and could affect Caribbean shipping, migration flows and US politics in Florida. For the owner this is a watch item, not a trade.",
+      "current_state": "As of 22 December 2026: the Guardian reports the US is sending hundreds of troops, including marines, to Guantanamo Bay for training exercises, alongside new sanctions on Cuba. Critics compare it with the build-up before January's raid that toppled Venezuela's Maduro. Havana's president says Cuba does not want war but will defend itself. Cuba's release of 700+ prisoners has not softened Washington's tone. No attack has been ordered, and training exercises are not an attack order.",
+      "watch_next": "Whether troops or ships actually move to Guantanamo, whether Washington says openly what it wants from Havana, whether Cuba makes more concessions, and any sign of a new wave of migration.",
+      "timeline": [
+        {
+          "date": "1959-01-01",
+          "event": "Fidel Castro takes power in Cuba."
+        },
+        {
+          "date": "1961-04-17",
+          "event": "The Bay of Pigs invasion fails."
+        },
+        {
+          "date": "1962-10-16",
+          "event": "The Cuban Missile Crisis begins."
+        },
+        {
+          "date": "2014-12-17",
+          "event": "Obama and Raul Castro announce a thaw in relations."
+        },
+        {
+          "date": "2026-12-16",
+          "event": "The Pentagon declines to deny reports of a Guantanamo troop buildup; Cuba announces a prisoner release."
+        },
+        {
+          "date": "2026-12-21",
+          "event": "The Guardian reports marines and other troops heading to Guantanamo amid new sanctions."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay?traffic_source=rss"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/could-us-president-trump-push-for-military-intervention-in-cuba/a-80242821?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/world"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump"
+        }
+      ],
+      "change_note": "Troops and new sanctions now reported; heat jumped from 3 to 6."
     }
   ]
 }
