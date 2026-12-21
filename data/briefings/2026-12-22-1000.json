@@ -1,0 +1,148 @@
+{
+  "run_id": "2026-12-22-1000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "us-china",
+    "new_storyline_name": null,
+    "headline": "House passes chip export curbs 331-0, a rebuke to Trump",
+    "story": "The US House voted 331-0 to tighten export controls on advanced AI chips, a direct response to the Nvidia smuggling scandal. The Guardian calls it Congress's second emphatic rebuke of Trump in days, and it is unclear whether he will sign it. Beijing had already threatened 'measures' if the bill advanced.",
+    "so_what": "A unanimous vote means Congress can override the White House on China tech if it wants to. The next move is Beijing's: a response on rare earths or critical minerals would hit supply chains fastest.",
+    "last_time": {
+      "run_id": "2026-12-22-0000",
+      "text": "We covered the House vote as upcoming and China's warning of 'measures'. Now it has passed with no opposition, and the question is the Senate, Trump's signature and China's reply."
+    },
+    "money_angle": "Chipmakers are the exposed names, but nothing is priced for retaliation yet. A Chinese minerals curb would be the trigger.",
+    "my_take": null,
+    "image": {
+      "url": "https://i.guim.co.uk/img/media/ace011b19c9fd6fad8465216fbd7977934b2405e/503_0_4899_3918/master/4899.jpg?width=140&quality=85&auto=format&fit=max&s=5ad08de680775bab77ba59423e90465a",
+      "credit": "The Guardian"
+    },
+    "sources": [
+      {
+        "name": "The Guardian World",
+        "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips"
+      },
+      {
+        "name": "The Guardian World",
+        "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates"
+      },
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "bangladesh-politics",
+      "new_storyline_name": null,
+      "headline": "Hasina says she may return between Dec 25 and 27",
+      "story": "ANI reports Sheikh Hasina has announced a possible return to Bangladesh on any day between Dec 25 and 27. Meanwhile six people were reported killed in clashes between Awami League supporters and law enforcers in Gopalganj and Madaripur. Dhaka has also told ministers to clear foreign-policy remarks with the foreign office first.",
+      "so_what": "Whether or not she can actually return, the announcement gives the Awami League a rallying date and raises the odds of more violence over Christmas week. The interim government is likely to harden security further.",
+      "last_time": {
+        "run_id": "2026-12-22-0000",
+        "text": "We covered higher alert over a rumoured Hasina return. Now she has named a window, and the south has seen more deaths."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "ANI News",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbmFxWTdUNXN1V0NvRF8yb3JheG1hV1lpSW44T0lSY0tKWW9Ja2pRM1lvVUwxV0pFbGlYQUdYSmNYV3RqQl9ZVHJMSTJtdXd4TUpac3ptaFMtcnVBcXNfblJHcDY5R3ZPcjdOY3hJMG9iUC1KdDQyTUN0cF9nbHpMa3IyQVpVS0RJTjdJalVmV092VXBKaE5iMnphMW5XVGI4eGNNQzQ0dDFCd1BKaFF0NnJUUkxrbUx1ZmJrREluc3lNUVduaWpUWGtfUEdJQTliNkE?oc=5"
+        },
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVjk5NjZuSzR0LVoyUWVDaFhtbUwwYkt4T0xKMTVWeTlEYjR2ZDVHOWZDN0ExbUZWWWx5RUxhM1Z0YVIwUWVGMHNvTTdYcmhQcXpOX3RZeEFRa2pmOTF5dG4xWm9HZjROa25CMF9COVhvZVdQXzdscXBfcnlVek5nTnZOMG83NXZRU202ZnQwMVZubG9xTXFmemtteW1Rc3pucHc?oc=5"
+        },
+        {
+          "name": "bdnews24",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBfaFJZZ1dRRnZTNzFmUHhxNXg3M3dEY1JFQjVnaS1MM1NZUUJFbmpia054NmVsVXdVa0hycnh6NkY2UGR6bmt5cVVOWTVySFRuUUh4Rw?oc=5"
+        }
+      ]
+    },
+    {
+      "storyline": "serbia-factory-blast",
+      "new_storyline_name": null,
+      "headline": "US believes Russian military intelligence was behind Serbia blasts",
+      "story": "The New York Times reports US intelligence links Russia's military intelligence agency to the deadly explosions at a Serbian explosives factory. Separately, Serbian police arrested a former prime minister and eight others on suspicion of abuse of office, money laundering and tax evasion.",
+      "so_what": "If confirmed, this would be sabotage in a country that sells arms indirectly to Ukraine, and another sign of Russia's shadow war reaching the Balkans. It also puts pressure on Belgrade's balancing act between Moscow and the EU.",
+      "last_time": {
+        "run_id": "2026-12-21-0000",
+        "text": "We covered the factory blast itself. Since then US intelligence has pointed at Russia."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVTVqVVIxbFlwTGJtNDlCZkhia2NLa0dmeHVyRDZRNWVlejdiZUZwQUVHRHdVc0M3aEFBZG5wc2VPdEJyWllRanBhcTJHVG9ZVlJHU2tpZ0lYeDhKYnZVc25zR2hXYVpyRHlZdHV2aWxURl9sOXVEaFhnWVliS3hMTHVUX0I3ZGdNLUF0bXJBY0U1enZ6VUlGWUpDNWM3NDBzbkMyb3RmU3RoMjVrVHdZS3FFSVp0OUlUWVAxeUI3dmE?oc=5"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "middle-east",
+      "new_storyline_name": null,
+      "headline": "Netanyahu urges a strike on Iran 'with or without the US'",
+      "story": "Al Jazeera reports Benjamin Netanyahu saying Israel must strike Iran with or without American support. Trump, after a $1.1tn Pentagon funding bill failed over Democratic efforts to limit war with Iran, said Iran had been given a 'hope certificate'. In Gaza, Israeli strikes killed at least seven, one of them a child sheltering in a UN building.",
+      "so_what": "Pressure for a wider Iran fight is building from Israel while Congress is fighting over limits at home. Gulf shipping attacks continue, so any escalation would reach oil quickly.",
+      "last_time": {
+        "run_id": "2026-12-21-1000",
+        "text": "We covered the Gaza and Gulf tensions. Since then the Israeli call for unilateral action on Iran has sharpened."
+      },
+      "money_angle": "Brent is $88.73, little changed. Oil has not priced in a major Iran escalation.",
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Christmas week in Dhaka and the Senate on chips",
+    "text": "Whether Hasina tries to return on Dec 25-27, and whether the Senate and Trump act on the chip bill."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-12-19-0000-1",
+      "verdict": "open",
+      "text": "I said not to chase oil on tanker headlines. Brent is $88.73 against $87.14 at the take, still under my $95 line. Holding."
+    },
+    {
+      "take_id": "2026-12-19-1000-1",
+      "verdict": "open",
+      "text": "I said to wait for halted Saudi or Basra loadings. None reported, and Brent is $88.73 against $88.23. The test is still unmet."
+    }
+  ],
+  "heat": {
+    "us-china": 7,
+    "taiwan": 3,
+    "serbia-factory-blast": 6,
+    "bangladesh-politics": 7,
+    "middle-east": 6,
+    "oil-energy": 5,
+    "us-cuba": 5,
+    "russia-ukraine": 5,
+    "global-cyberattacks": 3
+  }
+}
