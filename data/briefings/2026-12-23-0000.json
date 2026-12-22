@@ -1,0 +1,171 @@
+{
+  "run_id": "2026-12-23-0000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "middle-east",
+    "new_storyline_name": null,
+    "headline": "Israel's new PM meets Trump as Iran fires on Gulf targets",
+    "story": "Gadi Eisenkot flies to Florida to meet Trump for the first time, with Iran at the top of the agenda and the aim of repairing an alliance strained by the Iran and Gaza wars. The timing is rough: Iran's Guards say they hit a US Patriot site in Kuwait, Tehran blames the US for a drone strike in Iraq that killed three Iranians, and Iran claims two more tankers hit mines in Hormuz.",
+    "so_what": "Eisenkot is expected to sound more measured than Netanyahu, who said last week Israel must strike Iran with or without the US. What Trump and he say about Iran after the meeting will show whether a wider fight is closer or further away.",
+    "last_time": {
+      "run_id": "2026-12-22-1000",
+      "text": "We covered Netanyahu urging a unilateral strike on Iran. Since then Israel has a new prime minister, and the Gulf attacks have continued."
+    },
+    "money_angle": "Brent is $89.95, up from $88.73 yesterday and still under $95. Oil is not pricing a major escalation, and Saudi exports are recovering.",
+    "my_take": null,
+    "image": {
+      "url": "https://i.guim.co.uk/img/media/d04c7a65943db7d45abc90d1a435b8cb0ba41340/626_0_6662_5330/master/6662.jpg?width=140&quality=85&auto=format&fit=max&s=f92d9e9ea8cf5e7f25a76a0ac90f99d4",
+      "credit": "The Guardian"
+    },
+    "sources": [
+      {
+        "name": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/dec/22/gadi-eisenkot-donald-trump-first-meeting"
+      },
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss"
+      },
+      {
+        "name": "OilPrice",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "us-china",
+      "new_storyline_name": null,
+      "headline": "China threatens countermeasures over the chip bill",
+      "story": "Beijing's Commerce Ministry says it will take countermeasures if the US presses ahead with the new AI chip export controls, and the European Commission has criticised the bill too. Asian tech stocks fell on the news. Nikkei Asia says the move tests the US-China trade truce, which has a Jan. 10 deadline.",
+      "so_what": "The truce deadline now has a live trigger. A Chinese move on minerals such as gallium would hit supply chains first.",
+      "last_time": {
+        "run_id": "2026-12-22-1000",
+        "text": "We covered the 331-0 House vote. Since then China has put countermeasures on the table and the Jan. 10 truce deadline has come into focus."
+      },
+      "money_angle": "Asian tech stocks slumped on the bill. The Nikkei is at 61,013.",
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-chip-crackdown-tests-china-trade-truce-ahead-of-jan.-10-deadline"
+        },
+        {
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/business/markets/asian-tech-stocks-slump-as-us-passes-ai-chip-export-control-bill"
+        }
+      ]
+    },
+    {
+      "storyline": "bangladesh-politics",
+      "new_storyline_name": null,
+      "headline": "Hasina's return window opens as the south burns",
+      "story": "Sheikh Hasina has named Dec 25-27 for a possible return, and around 100 Awami League leaders reportedly booked flights to Dhaka. Six people died in clashes with law enforcers in Gopalganj and Madaripur, a petrol bomb was thrown at ex-adviser Syeda Rizwana Hasan's home, and the government is tightening security along the Dhaka corridor.",
+      "so_what": "The date gives the Awami League a rallying point and the government a reason to crack down harder. Christmas week is the likeliest time for more violence.",
+      "last_time": {
+        "run_id": "2026-12-22-1000",
+        "text": "We covered Hasina naming the Dec 25-27 window. Since then the unrest has continued and security has been tightened."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVjk5NjZuSzR0LVoyUWVDaFhtbUwwYkt4T0xKMTVWeTlEYjR2ZDVHOWZDN0ExbUZWWWx5RUxhM1Z0YVIwUWVGMHNvTTdYcmhQcXpOX3RZeEFRa2pmOTF5dG4xWm9HZjROa25CMF9COVhvZVdQXzdscXBfcnlVek5nTnZOMG83NXZRU202ZnQwMVZubG9xTXFmemtteW1Rc3pucHc?oc=5"
+        },
+        {
+          "name": "ANI News",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbmFxWTdUNXN1V0NvRF8yb3JheG1hV1lpSW44T0lSY0tKWW9Ja2pRM1lvVUwxV0pFbGlYQUdYSmNYV3RqQl9ZVHJMSTJtdXd4TUpac3ptaFMtcnVBcXNfblJHcDY5R3ZPcjdOY3hJMG9iUC1KdDQyTUN0cF9nbHpMa3IyQVpVS0RJTjdJalVmV092VXBKaE5iMnphMW5XVGI4eGNNQzQ0dDFCd1BKaFF0NnJUUkxrbUx1ZmJrREluc3lNUVduaWpUWGtfUEdJQTliNkE?oc=5"
+        },
+        {
+          "name": "bdnews24",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QTU9uM2hoWEFkZEJxTW5Ga2lJczlYOWVic2hkUklySGlMbzRiZXZDbnFxNkVWTXFnVjlIeXF4Z2ZLNG16eHh6LTU3ZmM1amFZRFlTVw?oc=5"
+        },
+        {
+          "name": "NDTV",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObFFuVkRSajBrZW5zU0Q4SGJOM08zR1daeUd2X29QYklveXAyRjB4Ulp1NnZhNjV3eFlsOUZVTUU5c1p4V3Z5cUUyek5kcjRJUVpEYUIyX082QzlLX21BTmVBamE4UzBsX25uay1HYnVVR2VsODczejVvVHQtVlYycEEtSzFYdVV0TmdVODRJU1puUV9SWTJ6WW1OOVc2VzhBUGF0aWZXNzUxTDdyU3RtQUhqMm1DRGtXQlBCQWln0gHGAUFVX3lxTFByRnZuUzJzcGxwVzY4RGZrZnhqaEZGMGNIWGl0N094bDhzT0hBY0EwYTk5eFRsY1V3M3g3UWRvY00wUlZ6ejRLTzVfV2pCTW1aUWdIMTFCc2VITmplMDhlUGxuTFY4ZDc0WXNGdFVQWEFidVBxUGdwR1FWQnVWNlQ2cmJEWW9LWWR0a3RNREQyT3FSRVNScTRDVVpzcjh1SGRyT1BtOHdiQjdqd0ZtT1hiNHkyanlDSWQ5RjY2cGtXNW85ZHRpQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "storyline": "global-cyberattacks",
+      "new_storyline_name": null,
+      "headline": "Bangladesh banks hit by cyberattacks as Australia reports its own",
+      "story": "Twenty-five Bangladeshi banks curbed digital services as a precaution, and Bangladesh Bank is probing 12 banks over whether customer money was stolen. The ICT minister says Tk 4.8m was taken from three banks and is still in the country. Separately, Australia's Home Affairs department was hit, and Queensland Health says a hack affected 30,000 people.",
+      "so_what": "Attacks on banks are the kind that cost trust fast. Sonali Bank has already restored key payment links, so watch how quickly the rest follow.",
+      "last_time": null,
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://media.prothomalo.com/prothomalo-english/2026-12-22/am9h4e7z/Cyber-attack.avif",
+        "credit": "Prothom Alo"
+      },
+      "sources": [
+        {
+          "name": "Prothom Alo English",
+          "url": "https://en.prothomalo.com/bangladesh/ydk42qrl9v"
+        },
+        {
+          "name": "Prothom Alo English",
+          "url": "https://en.prothomalo.com/business/local/7yef4hlol9"
+        },
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcEpVTWc1NUVEajZYTGVCQ2Z6dlJNZ2FCM01IWFMtUVZiT2ZWdGxUaXQ5MktmR2tsYkdjYUVVSUY0dzNHWnA5WU85bTBTeURJQ09WVmd4LTltNzBJWHpTMTJDaGRtSk5oYkJXUGsxdnFLMmtGRVVYam9uaFo4Q2VCeXNudlQtMG94QVg5cmdMa0JyOVVicmJic1ZBMXJGYm9YdUdTc25EdDJmaWJhTHd0YWwyMHBSdw?oc=5"
+        },
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRlpBMzlYTlp0czNQS1QwVEhNMzlDVUh5eXJBT0hJa0MzYW85aWVmeUloWk9LVjFJdlRXRTk1Nk5GTERSYTJ5Rl9Td0YwdkVHWTJ1d1BHT0tZWVZqUTg1V0VpZzBMRnBsNEwwemlaaFBkbmQyRE1yLXJ1WFpuWVU0RmRjRWM5c2VNa3ZlaWk4STU4YXc2VmdFRTMyQXVKZkYwcHJhU0FiRQ?oc=5"
+        },
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Trump-Eisenkot readout and Hasina's Dec 25-27 window",
+    "text": "What Trump says on Iran after the meeting, and whether Hasina tries to land in Dhaka."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-12-19-0000-1",
+      "verdict": "open",
+      "text": "I said not to chase oil on tanker headlines. Brent is $89.95 against $87.14 at the take, still under my $95 line. Iran's claimed mine strikes are the one thing to watch. Holding."
+    },
+    {
+      "take_id": "2026-12-19-1000-1",
+      "verdict": "open",
+      "text": "I said to wait for halted Saudi or Basra loadings. None reported, and Saudi exports are reportedly recovering. Brent is $89.95 against $88.23. The test is still unmet."
+    }
+  ],
+  "heat": {
+    "middle-east": 7,
+    "us-china": 7,
+    "bangladesh-politics": 8,
+    "global-cyberattacks": 5,
+    "oil-energy": 5,
+    "serbia-factory-blast": 4,
+    "taiwan": 3,
+    "us-cuba": 4,
+    "russia-ukraine": 4
+  }
+}
