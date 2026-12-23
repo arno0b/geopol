@@ -1,0 +1,213 @@
+{
+  "run_id": "2026-12-24-0000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "middle-east",
+    "new_storyline_name": null,
+    "headline": "Trump tells Israel's new PM: no immediate plan to hit Iran",
+    "story": "After his first meeting with Gadi Eisenkot at Mar-a-Lago, Trump said there is no immediate plan for new military action against Iran, arguing Tehran is on its heels militarily and economically. Eisenkot called him Israel's best friend, and the pair also backed Israel's line on Hamas. It is a softer tone than Netanyahu's push for a unilateral strike last week.",
+    "so_what": "Washington is signalling it wants to pause, not escalate, even as Iran vows revenge for the Iraq strike. Whether Tehran takes the pause or tests it is now the question.",
+    "last_time": {
+      "run_id": "2026-12-23-1000",
+      "text": "We covered Iran's revenge vow after the US strike in Iraq. Since then Trump has signalled no immediate new strikes, and Brent has eased."
+    },
+    "money_angle": "Brent is $88.95, down from $91.52 at the last briefing, after Trump's remarks. OilPrice still has it up on the week on tanker incidents near Hormuz.",
+    "my_take": null,
+    "image": {
+      "url": "https://i.guim.co.uk/img/media/1ee4456e8cf0fb025643686a7f77cd1ca89f43b9/451_4_3780_3023/master/3780.jpg?width=140&quality=85&auto=format&fit=max&s=fd51a2d67113c341ee99b19ab4cc58fc",
+      "credit": "The Guardian"
+    },
+    "sources": [
+      {
+        "name": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago"
+      },
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "name": "NPR World",
+        "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot"
+      },
+      {
+        "name": "OilPrice",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Fall-as-Trump-Signals-No-Immediate-Strikes-on-Iran.html"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "bangladesh-politics",
+      "new_storyline_name": null,
+      "headline": "Hasina's return window opens tomorrow, and Dhaka says it will arrest her",
+      "story": "Sheikh Hasina has named Dec 25-27 for a return. Several Awami League figures reportedly booked Kolkata-Dhaka seats for Dec 27, while the government says convicted leaders will be arrested on arrival and cannot get travel documents. India says its position on extradition is unchanged and urged Dhaka to shun violence, after more clashes in Gopalganj hurt three security personnel.",
+      "so_what": "Nobody seems able to actually return, but the date is a rallying point for supporters and an excuse for a crackdown. Expect the worst of it from Dec 25.",
+      "last_time": {
+        "run_id": "2026-12-23-1000",
+        "text": "We covered India saying its position on Hasina was unchanged. Since then more flights have reportedly been booked for Dec 27 and Gopalganj clashes have injured security staff."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e950/live/5292eb70-fe13-11f1-946f-6352b676968a.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Google News: Bangladesh politics",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNW1kYWd4Q1RLVFM4NXotSmQ4NEhwaUkzajFfSm55anNXc18wQ3RLYjhBdU54MFh4VWtZaHB0ZHMzcVpuR3IzcU9KRkFKWkw1V0RSVXA5Z1g2YUEzUFNhT0RuREthazhRR2FObzNxemQtTkh6Vk45bVJSUjVwZ25zN1lodEFILTkzcWFB?oc=5"
+        },
+        {
+          "name": "bdnews24",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aWGJtRE9MVzFRMnd2d0thYkN4RFp0emhiU1hKTWdsQTJfWFpONGhYcjY4Szg3RW5ycWRXdE5xZmlXNkJWblQyTGFyUEpPaUFGZGpPVw?oc=5"
+        },
+        {
+          "name": "Google News: Bangladesh politics",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNVpDdUliWXlxZFFpb3pTT3Rxa3dYZzNYbjk5M3I1T2RvdWZlV21pYU5tcVNMelNxZmlZZ3Jta0Y5ZEs4MllUaUxydzgtSUQtblZrMWhLOFNJbnhWdVE3UGMzVVdYX2xQMmlSbW9yY2ZlN3p6OGgwaHFmSEFHelVQdG5vSkRZY010R2pBcWY2UkExS0JnVlduSG40SHIzQVNhTTg4OGIwN0x0RlYxZmtfZkRZWl9UMldrWXpVcW4xQ1RDLVVBd0NNQmZub0NNdFc5U0wxS01ucWpBNnRDbHVkOXEtOE1qX0N5ai12ZG8wZHp6Z0U?oc=5"
+        },
+        {
+          "name": "Google News: Bangladesh politics",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWHVjTjNreFYzenJCSWlUbkpBVHduTWdLRzhGeVItWXJpU29sUVR3TDgyaUFEUzcwOUZHTUloeWRxbnU0cUEyRTNMRkYyMks0bVowUjI5ZXZEWElQaDdTVzFaU3VRQkZJdkhBVHlXbjVkV2lycUZ1RU5qa3JnRGJmOFIzdFVDSnN0ck5XSW93RklZTmFtOGpNYUNHdVd6b3BKRnJnZHpnYzZ4QTFUckROWFA1d215cy1DY2dxMXVaUnNaMi1FNmFIRy1TcWpzUTY1OFRXTEdzcVRvbkhRMzJOT1BvejBKZVJXQWxJ?oc=5"
+        }
+      ]
+    },
+    {
+      "storyline": "us-china",
+      "new_storyline_name": null,
+      "headline": "China weighs a rare earth ban in reply to the chip curbs",
+      "story": "China is reportedly considering new rare earth export limits, up to an outright ban, in retaliation for US curbs on advanced AI chips. Beijing's Commerce Ministry has already promised countermeasures, and Nikkei says China has also fined Japanese rare earth firms over export violations. The US-China trade truce expires Jan. 10.",
+      "so_what": "Rare earths are Beijing's strongest card and it looks ready to play it. A ban before Jan. 10 would likely end the truce.",
+      "last_time": {
+        "run_id": "2026-12-23-0000",
+        "text": "We covered China threatening countermeasures over the chip bill. Since then reports say a rare earth ban is on the table."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/0e7915edfb633884bc7797b6b67eca895fe755c3/0_9_4821_3856/master/4821.jpg?width=140&quality=85&auto=format&fit=max&s=ab7cfd6030a667519f6b7d4907ab7f3b",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
+        },
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NPR World",
+          "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls"
+        },
+        {
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/politics/international-relations/japan-china-tensions/china-fines-japanese-rare-earth-companies-over-export-violations"
+        }
+      ]
+    },
+    {
+      "storyline": "russia-ukraine",
+      "new_storyline_name": null,
+      "headline": "Russia hits Kyiv hours before the Christmas truce",
+      "story": "Russian missiles and drones killed at least 10 people across Ukraine and left Kyiv without power, hours before the first of three holiday ceasefires was due to start. Zelensky says Ukraine's new domestic ballistic missile hit a Russian target for the first time.",
+      "so_what": "The strikes show neither side trusts the pause. If the Christmas truce holds, the New Year and Orthodox Christmas pauses become a test for something longer.",
+      "last_time": {
+        "run_id": "2026-12-23-1000",
+        "text": "We covered the bridge strikes before the ceasefire. Since then a heavy Russian attack on Kyiv and Zaporizhzhia has killed at least 10."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b594/live/ced442c0-febc-11f1-b629-6b90790b66f4.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf"
+        }
+      ]
+    },
+    {
+      "storyline": "global-cyberattacks",
+      "new_storyline_name": null,
+      "headline": "Cyberattacks reach Australia's Home Affairs and 12 Bangladeshi banks",
+      "story": "Australia's Home Affairs department has been hit, and Asic and other agencies are shutting online services over Christmas. Officials say criminal groups, not states, are behind the wave. In Bangladesh, Bangladesh Bank says 12 banks, a non-bank and a mobile finance service were hit; the finance minister says extra precautions are in place.",
+      "so_what": "This looks like money-driven crime hitting thin defences at the holiday. Expect more service shutdowns and bank limits in both countries.",
+      "last_time": null,
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/badd43f51554d6b02ded5aaba2db2817b75dd1d2/766_0_7660_6129/master/7660.jpg?width=140&quality=85&auto=format&fit=max&s=d62338462b070fb538816b4eeafe2bf8",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis"
+        },
+        {
+          "name": "NPR World",
+          "url": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks"
+        },
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRlpBMzlYTlp0czNQS1QwVEhNMzlDVUh5eXJBT0hJa0MzYW85aWVmeUloWk9LVjFJdlRXRTk1Nk5GTERSYTJ5Rl9Td0YwdkVHWTJ1d1BHT0tZWVZqUTg1V0VpZzBMRnBsNEwwemlaaFBkbmQyRE1yLXJ1WFpuWVU0RmRjRWM5c2VNa3ZlaWk4STU4YXc2VmdFRTMyQXVKZkYwcHJhU0FiRQ?oc=5"
+        },
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNlRsWnlsSXBfOXF1ZHZ5WnpmaGtybW1ISDlpRlNtX3A4Uzg1TXJmNHIzdHl3RS1VRlBCLUxyVDhLQUQ0aUZWQkJjR0VzZy02UWpiYU5tdWFJQWJjU0lnSXN3MmtIdWFyd25wU2VNa2hyeGRzUWRtenpLM1JSS0RXeWphRGhNb1U2NGJQZGxwZEVjYnptSTdvSWJ3OGN0dGplVkl0N1VoTVVKb05GN0x4Q19yTQ?oc=5"
+        },
+        {
+          "name": "Google News: Bangladesh politics",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUEoxSHFVczFidXlPbTBXaGk3Nzh6SWJoUmt1QjdPaEZ3ODdEYV9Tb0hwaWduYjMwZ1JBc2hXdHZrM0VXR21IZUpCNlRjSHZHSkNsRHhUNWtKRjhMOWZkUEJ5TG9QUDE5ODFybE93eHI1bFV3S0dmMzh5RTRYVXBMTW1heDdQMlpJN05nR2ZSRi11Sk81WUxTbjNEUWExemNxUy12Z1VqMURJcjdyQkltUWlJNGFoWmFNRFVGRnRydHVmdw?oc=5"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Dec 25-27 in Dhaka, and Jan. 10 on rare earths",
+    "text": "Whether Hasina's allies actually try to enter Bangladesh, and whether China announces a rare earth ban before the truce expires."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-12-19-0000-1",
+      "verdict": "open",
+      "text": "I said not to chase oil on tanker headlines and named $95 as the line I was wrong above. Brent is $88.95 against $87.14 at the take, and Trump's no-strike signal pulled it back from $91.52. Still holding."
+    },
+    {
+      "take_id": "2026-12-19-1000-1",
+      "verdict": "open",
+      "text": "I said to wait for halted Saudi or Basra loadings. None reported, and Brent is $88.95 against $88.23 at the take, basically flat. Test still unmet."
+    }
+  ],
+  "heat": {
+    "middle-east": 7,
+    "oil-energy": 5,
+    "bangladesh-politics": 8,
+    "us-china": 7,
+    "russia-ukraine": 6,
+    "global-cyberattacks": 5,
+    "serbia-factory-blast": 4,
+    "us-cuba": 2,
+    "taiwan": 3
+  }
+}
