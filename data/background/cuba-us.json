@@ -1,0 +1,59 @@
+{
+  "slug": "cuba-us",
+  "versions": [
+    {
+      "date": "2026-12-24",
+      "how_we_got_here": "The US and Cuba have been adversaries since Fidel Castro's 1959 revolution. Washington imposed a trade embargo in the early 1960s and backed the failed **Bay of Pigs** invasion in 1961. In 1962 the **Cuban Missile Crisis** brought the world close to nuclear war. The US has leased **Guantanamo Bay** since 1903 and still holds a naval base there.\n\nRelations thawed under Obama in 2014-16, with embassies reopened. Trump's first term reversed much of that. Cuba was put back on the US list of state sponsors of terrorism in January 2021, and sanctions have stayed tight since.",
+      "players": [
+        {
+          "name": "US government (Trump)",
+          "wants": "Pressure on Havana through sanctions, a blockade and military signalling, and political change in Cuba."
+        },
+        {
+          "name": "Cuban government",
+          "wants": "Survival of the system, relief from the blockade, and talks. Its envoy says Cuba is 'not a threat'."
+        },
+        {
+          "name": "Cuban people",
+          "wants": "Power, food and fuel. The economy has been in deep crisis for years."
+        }
+      ],
+      "stakes": "The risk is a military move in the Caribbean, ninety miles from Florida, and a wave of migration if Cuba's economy collapses. The money angle is small. Tourism and nickel are Cuba's few outside links, and markets are barely exposed.",
+      "current_state": "As of 24 Dec 2026, US military drills near Guantanamo Bay have raised fears of an action against Cuba. Al Jazeera reports Cuba's top diplomat in Washington, Lianys Torres Rivera, saying Havana wants dialogue despite the blockade and threats. No US plan for an invasion has been reported.",
+      "watch_next": "More US deployments or naval movements around Cuba. Any talks or a prisoner or migration deal. Signs of unrest or blackouts inside Cuba.",
+      "timeline": [
+        {
+          "date": "1961-04-17",
+          "event": "Bay of Pigs invasion fails."
+        },
+        {
+          "date": "1962-10-16",
+          "event": "Cuban Missile Crisis begins."
+        },
+        {
+          "date": "2014-12-17",
+          "event": "Obama and Raul Castro announce a thaw."
+        },
+        {
+          "date": "2021-01-11",
+          "event": "Cuba returned to the US state sponsors of terrorism list."
+        },
+        {
+          "date": "2026-12-23",
+          "event": "US drills near Guantanamo raise invasion fears; Cuba says it is not a threat."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/qa-cubas-top-diplomat-in-washington-discusses-us-threats"
+        }
+      ],
+      "change_note": null
+    }
+  ]
+}

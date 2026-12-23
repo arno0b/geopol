@@ -1,0 +1,134 @@
+{
+  "run_id": "2026-12-24-1000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "oil-energy",
+    "new_storyline_name": null,
+    "headline": "Drone attacks near Basra reportedly halt Iraq's oil exports",
+    "story": "A security official told Al Jazeera that Iraq cannot export oil after drones hit three tankers near the port of Basra. Iraq is one of the world's biggest exporters, and its oil leaves almost entirely through that Gulf port. Separately, two LNG carriers were hit near Hormuz this week and an Iranian-reported tanker fire came from a mine. Only one outlet has the Basra halt so far, and it rests on an unnamed official.",
+    "so_what": "If the halt lasts more than a few days, it takes real barrels off the market on top of the Hormuz slowdown. It also undercuts the calm that followed Trump's 'no immediate strikes' line.",
+    "last_time": {
+      "run_id": "2026-12-24-0000",
+      "text": "We covered Brent easing after Trump said no immediate plans to hit Iran. Since then the Gulf shipping attacks have reached Iraq's export port."
+    },
+    "money_angle": "Brent was $88.30 at Wednesday's close, down from $91.52 two briefings ago. That close came before the Basra report spread, so Thursday's open is the test.",
+    "my_take": null,
+    "image": null,
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss"
+      },
+      {
+        "name": "OilPrice",
+        "url": "https://oilprice.com/Energy/Energy-General/European-Gas-Prices-Jump-as-Two-LNG-Tankers-Are-Hit-Near-Hormuz.html"
+      },
+      {
+        "name": "OilPrice",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "middle-east",
+      "new_storyline_name": null,
+      "headline": "Hezbollah supporters block Beirut airport roads over disarmament",
+      "story": "Protesters against the push to disarm Hezbollah blocked roads to Beirut's airport. DW reports the group is now calling on Lebanon's prime minister and president to step down. Lebanon and Israel are both pressing for disarmament.",
+      "so_what": "This is the first real street test of the disarmament plan. If the government backs down, the Lebanon track stalls. If it holds, expect a sharper clash.",
+      "last_time": null,
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3344/live/25e24000-febb-11f1-b629-6b90790b66f4.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-world-4025-rdf"
+        }
+      ]
+    },
+    {
+      "storyline": "russia-ukraine",
+      "new_storyline_name": null,
+      "headline": "Russia strikes Ukraine hard on the eve of a 48-hour Christmas truce",
+      "story": "Russian missiles and drones killed at least 20 people across Ukraine before the truce began, including a mother and her two daughters in Zaporizhzhia. A drone also hit a Canadian diplomatic residence in Kyiv, and Canada summoned Moscow's ambassador. DW notes the truce is one of three planned pauses, over Christmas, New Year and Orthodox Christmas.",
+      "so_what": "Both sides want a pause, but the strikes show Russia is bargaining from pressure, not goodwill. Watch whether the truce holds past 48 hours.",
+      "last_time": {
+        "run_id": "2026-12-24-0000",
+        "text": "We covered Russia hitting Kyiv hours before the truce. Since then the toll has risen to at least 20 and Canada has protested."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NPR World",
+          "url": "https://www.npr.org/2026/12/23/nx-s1-6089957/russia-unleashed-strikes-on-ukraine-ahead-of-a-christmas-ceasefire"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "cuba-us",
+      "new_storyline_name": "US–Cuba tensions",
+      "headline": "US drills near Guantanamo fuel talk of a Cuba move",
+      "story": "US military drills near Guantanamo Bay have raised fears of an action against Cuba. Cuba's top diplomat in Washington says Havana is 'not a threat' and wants dialogue, despite the blockade and threats. Al Jazeera frames it as a question, and no official US plan has been reported.",
+      "so_what": "This is worth watching, not worrying about yet. Drills and rhetoric are common, and an invasion would be a huge step.",
+      "last_time": null,
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/qa-cubas-top-diplomat-in-washington-discusses-us-threats?traffic_source=rss"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Brent at Thursday's open",
+    "text": "Whether Iraq's Basra exports are confirmed halted and whether the Russia-Ukraine truce survives its 48 hours."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-12-19-0000-1",
+      "verdict": "open",
+      "text": "Brent is $88.30 against $87.14 when we said not to chase tanker headlines. Gulf attacks keep coming, so the wait-for-a-dip call is still live."
+    },
+    {
+      "take_id": "2026-12-19-1000-1",
+      "verdict": "open",
+      "text": "Brent is $88.30 against $88.23 then, so it is flat. The Basra report is the first real supply test of that call."
+    }
+  ],
+  "heat": {
+    "oil-energy": 7,
+    "middle-east": 7,
+    "russia-ukraine": 6,
+    "cuba-us": 3,
+    "us-china": 7,
+    "taiwan": 3
+  }
+}
