@@ -1,0 +1,207 @@
+{
+  "run_id": "2026-12-25-1000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "middle-east",
+    "new_storyline_name": null,
+    "headline": "Iran says tankers hit mines in Hormuz, just as oil was cooling",
+    "story": "Iranian military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday, and two Indian crew are reported missing off the Oman coast. Earlier this week oil had given back its war premium after Trump said the US had no immediate plan for new action against Iran. Separately, explosions hit a former Kataib Hezbollah stronghold in Iraq, and a taxi blast in Damascus killed three.",
+    "so_what": "Mines are a different problem from missile claims: they can slow shipping for days even if no one fires again. The details are thin so far, and Iran is the source of the mine claim, so treat it carefully.",
+    "last_time": {
+      "run_id": "2026-12-25-0000",
+      "text": "We were watching tanker attacks and whether cargoes really stopped. Now there is a claim of mines in the strait itself, though flows have not been shown to halt."
+    },
+    "money_angle": "Brent was $88.22 at Thursday's close, about flat on the $87.84 we had last briefing. Markets had not yet priced this in.",
+    "my_take": {
+      "text": "Keep the same stance: do not chase oil on this headline. If you want protection, keep it small and only add if transit through Hormuz is confirmed slowed or insurers pull cover.",
+      "reasoning": "Our past calls turned on confirmed lost barrels, not claims. This is the first report that physically touches the strait, so it is closer to the trigger than earlier ones, but the source is Iran's military and no damage to flows is confirmed. Oil gave back its premium within a day last time.",
+      "confidence": "medium",
+      "wrong_if": "Brent closes above $92, or tanker transits through Hormuz are visibly halted for more than a day.",
+      "id": "2026-12-25-1000-1",
+      "prices_at": {
+        "brent": {
+          "label": "Brent oil ($/bbl)",
+          "value": 88.22,
+          "as_of": "2026-12-24T18:43:37+00:00"
+        },
+        "wti": {
+          "label": "WTI oil ($/bbl)",
+          "value": 80.93,
+          "as_of": "2026-12-24T18:44:59+00:00"
+        },
+        "gold": {
+          "label": "Gold ($/oz)",
+          "value": 3646.7,
+          "as_of": "2026-12-24T18:44:57+00:00"
+        },
+        "audusd": {
+          "label": "AUD/USD",
+          "value": 0.6518,
+          "as_of": "2026-12-24T22:28:10+00:00"
+        },
+        "dxy": {
+          "label": "US dollar index",
+          "value": 106.064,
+          "as_of": "2026-12-24T22:27:41+00:00"
+        },
+        "spx": {
+          "label": "S&P 500",
+          "value": 7430.93,
+          "as_of": "2026-12-24T18:41:06+00:00"
+        },
+        "asx200": {
+          "label": "ASX 200",
+          "value": 9026.9,
+          "as_of": "2026-12-24T04:46:44+00:00"
+        },
+        "nikkei": {
+          "label": "Nikkei 225",
+          "value": 60615.39,
+          "as_of": "2026-12-24T06:45:03+00:00"
+        },
+        "btc": {
+          "label": "Bitcoin ($)",
+          "value": 49179.43,
+          "as_of": "2026-12-24T22:37:38+00:00"
+        }
+      }
+    },
+    "image": null,
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss"
+      },
+      {
+        "name": "OilPrice",
+        "url": "https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "us-china",
+      "new_storyline_name": null,
+      "headline": "Trump will sign the AI chip crackdown, and says Cuba decision is weeks away",
+      "story": "Trump said he will not veto the bill Congress passed unanimously to restrict Chinese access to advanced AI chips and chipmaking equipment. The bill was driven by the scandal involving Nvidia's Jensen Huang. He also said a decision on military action against Cuba will come in a few weeks.",
+      "so_what": "This is the chip bill we flagged as the likeliest thing to break the US-China trade truce. Beijing's response is now the thing to watch.",
+      "last_time": {
+        "run_id": "2026-12-25-0000",
+        "text": "We said the chip bill was the main threat to the six-month truce. Trump has now confirmed he will sign it."
+      },
+      "money_angle": "S&P 500 closed near 7,431 (7,378 last briefing). Chip stocks with China sales are the exposed ones, but there is no clear trade.",
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/d3a7866cee00d701a5d12b00ded213298af4ce35/1492_1554_4937_3950/master/4937.jpg?width=140&quality=85&auto=format&fit=max&s=d7c2747d00c45c31ded8bbf476b5eb53",
+        "credit": "The Guardian World"
+      },
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "russia-ukraine",
+      "new_storyline_name": null,
+      "headline": "Christmas truce holds mostly, with accusations on both sides",
+      "story": "Zelensky says it is calm in most sectors, and Putin calls the violations minor. Even so, Russia and Ukraine accuse each other of breaking the pause. It is the first of three 48-hour holiday ceasefires, with the next ones set for New Year's and Orthodox Christmas.",
+      "so_what": "Ukraine and its allies want an extension, and Moscow has not agreed. Troops near Sumy say they remain on constant combat alert.",
+      "last_time": {
+        "run_id": "2026-12-25-0000",
+        "text": "We said the truce appeared to be holding. It still is, with each side now reporting small violations."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg",
+        "credit": "BBC World"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NPR World",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "bangladesh-politics",
+      "new_storyline_name": null,
+      "headline": "Hasina's announced return nears as a five-day lockdown ends",
+      "story": "Bangladesh's five-day lockdown has ended, and tension is rising over Sheikh Hasina's planned return. Rizvi says foreign agents were involved in an attempt to carry out bomb blasts using drones. Planning for PM Tarique Rahman's India visit is also under way.",
+      "so_what": "The Delhi trip and Hasina's return pull against each other. India's handling of her in the next few days decides how the visit goes.",
+      "last_time": {
+        "run_id": "2026-12-25-0000",
+        "text": "We covered Hasina's Dec 25-28 window. The government has since talked up security threats, and the window is now open."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Google News: Bangladesh politics",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdUZSSG5ZV2REVzZJemtjV01fQTdYUmktZk5kUV9BbVBmT29FekZWQ2FvUWIwUFVEcDlPbGRmWHhuOWVmbElEOUdCaXB3Q3c4NkhHbzN6TTF2WUxESmg5ZW9UQk5LaldiNWJvbE91S3l5eTNlWGtQc2JyS1ppU3A3X0Nud1pwN3JpNFZrQmstZUpwWGVBcG9DYW9YY2l0bUtPaTBDSnhaalREbUpnT1RKSU9LZ1p4UTcxS29BM3d0ajZRRW5LT2R3YTdFLTVsUQ?oc=5"
+        },
+        {
+          "name": "Google News: Bangladesh politics",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZG9uQWtjRzN2dVBuWkpqWVVXWkhLb0YzUTZkTmpKUWoyak9oa3RkX0lrY2pKMFJzbGE2OE9nSVRSd21DNEZDdllGRk5TOTJOU1RRUFdmZUN0ZGF0N0NLX3Z3NFZqVENpTWpFTWN5Yk9uNmRMVWUzZDVqOHg4WkdnMlNRZlNLZExqZUdFU0lCY2lKNEpOdGp3TzEtdlFFbE5fSTBTU0k3djhJVmtydlk0SHdXOGw5dS1UVktuaWVOaFYxZw?oc=5"
+        },
+        {
+          "name": "Google News: Bangladesh politics",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSXk0SlF0RHUtQWtpZjl3aWt2V0NHNS1lQlczR1plUnNNcEg3dUVuZEVrMzE1ZElfSTJiZi00SXB1OGwtR2VILWxPeWNPZ2ZnUmdoRWoxclk2em5rY1hxX2plR044UVpMYlJYQ1ZGU1g4UGZmTGg2QWFVSEtIOVhiSUlpVDZScktaSS0yUjNrZ2R2YWtWWEs0?oc=5"
+        },
+        {
+          "name": "Google News: Bangladesh politics",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWGhXVEw5SXo0M010Q1ZMRXhqeWtULXZPSVo0MVhCTlhncTJKWnR4TzV2OVFFN0JHeF9aeVJFc3RNcW1aRHp1Z2VtLWRIWTJkejRUSWRCajFueHptUHM3ZTg4M3N3WEVLLTR5Mnl0TUo4UDY2ZGM2VEw3aW9nUU1NNGlvSFJtYTVNckZEX2FnYVpaM19DSVF6UFE2Uk1YZVFBUXhZZVhkN2FUb19OWG14bNIBtwFBVV95cUxPSl8ySGdmT2pya24tbDAtTXVKVmN3eHk1U0R5c0FrNmRndWg4S0RRT2JEaUxoUWtob2hqT3BMdG1Ma3dzc3FtajhaUXV0MEdQdFc3a0w0M1FPeWJSYmlEU2dYT3V1aTlCSHZRU2FVd29xd21RdzM5YWRFOHZBR1hVM2VfekZWMnZaVUxnS3JocTZzbkNydHdHbnZXMUg5TG1ma1pDODlFUjFzR1AyX1E5SktfWm8yQ1k?oc=5"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Hormuz transit data",
+    "text": "Whether ships actually slow or insurers pull cover after the mine claim, and whether Hasina moves this weekend."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-12-19-0000-1",
+      "verdict": "open",
+      "text": "Brent is $88.22 against $87.14 when we said not to chase tanker headlines. Still within a dollar, and the new mine claim is the first real test."
+    },
+    {
+      "take_id": "2026-12-19-1000-1",
+      "verdict": "open",
+      "text": "Brent is $88.22 against $88.23 then. Neither the Saudi nor Basra loading halt has been confirmed, so the trigger has not fired."
+    }
+  ],
+  "heat": {
+    "middle-east": 8,
+    "oil-energy": 6,
+    "us-china": 7,
+    "russia-ukraine": 6,
+    "bangladesh-politics": 8,
+    "global-cyberattacks": 5,
+    "cuba-us": 3,
+    "taiwan": 2
+  }
+}
