@@ -1,0 +1,147 @@
+{
+  "run_id": "2026-12-26-1000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "bangladesh-politics",
+    "new_storyline_name": null,
+    "headline": "Hasina's return date moves to Dec 28, by land",
+    "story": "The Awami League now says Sheikh Hasina will come home on Monday Dec 28 through a land border, not the Dec 26 Kolkata route earlier reports pointed to. Jamaat plans a protest rally, there are protests and unrest in her stronghold Gopalganj, and rights groups want a safe return. Bangladesh officials dismiss the announcement, and she still faces a death sentence.",
+    "so_what": "Two more days of build-up means more time for crowds and clashes at the border. Dhaka and Delhi have to decide, in public, who handles her at the crossing.",
+    "last_time": {
+      "run_id": "2026-12-26-0000",
+      "text": "Then the date was Dec 26 via Kolkata. Now it is Dec 28 by land, and officials call the plan hollow."
+    },
+    "money_angle": null,
+    "my_take": null,
+    "image": null,
+    "sources": [
+      {
+        "name": "Google News: Bangladesh politics",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaFd1cU8tZDV1Tjh0MTVobU1pT1ZIVmpGckdHZ3NYeUJjNXFEUFhPajNNQWdNcWtFcGZ3X3ZwTzc1MkdCc3c5NVhlV0lwTmZPZnoyTldxZFZyODh6V1daRm9JMXUxbWpzNzZZN0sxNlhScVZfY0VzYjN4dkNweVJoZ2lPSjhmYUM2S2ZMQkk2RGI4VnRXYUo2Wm1DYTVlb1V4WnFIcDdLREtXdHh1NnpZQ0xoTFlycjJTRWtxOEVDWkg3eHBYSEs4R2dqbG04U3JE?oc=5"
+      },
+      {
+        "name": "DW",
+        "url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-world-4025-rdf"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "russia-ukraine",
+      "new_storyline_name": null,
+      "headline": "First truce ends without big strikes; Moscow says no to extending it",
+      "story": "The Christmas ceasefire ended Friday evening with no major strikes, though each side claims thousands of violations. Russia rejected calls to extend it. It was the first of three US-brokered pauses, with New Year and Orthodox Christmas still to come. Separately, Finland says it likely shot down an armed Russian cruise missile and summoned Russia's ambassador.",
+      "so_what": "The pauses are holding at a basic level, but no one is turning them into a lasting deal.",
+      "last_time": {
+        "run_id": "2026-12-26-0000",
+        "text": "Then the truce was on day two. It has now ended, quietly."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "middle-east",
+      "new_storyline_name": null,
+      "headline": "Iran threatens US-linked AI sites in the Gulf if war resumes",
+      "story": "Iran's spokesman warned that US-linked AI infrastructure in the Gulf is a target if fighting restarts, as Trump again threatens Iran. Analysts expect possible diplomacy in 2027 but heavier hits to energy trade. The US says its naval blockade halts Iranian crude exports, while Tehran looks for unofficial routes.",
+      "so_what": "Threats now reach data centres as well as oil, widening what a restart would put at risk.",
+      "last_time": {
+        "run_id": "2026-12-25-1000",
+        "text": "Then Iran's military made claims touching Hormuz. The new part is the AI-infrastructure threat."
+      },
+      "money_angle": "Brent is $88.22, flat on the holiday-thin last print.",
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "us-china",
+      "new_storyline_name": null,
+      "headline": "China warns of 'chaos' as Trump admits chip bill may spark a trade war",
+      "story": "Beijing warned the US against signing the export-control bill, saying it would disrupt global industrial and supply chains. Trump has acknowledged the law would likely cause a large-scale trade war, and worse.",
+      "so_what": "Both sides now openly expect retaliation, so watch for Chinese limits on rare earths or other inputs.",
+      "last_time": {
+        "run_id": "2026-12-26-0000",
+        "text": "Then Trump said he would sign. Now China has formally warned and Trump concedes the trade-war risk."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Dec 28: Hasina's announced return",
+    "text": "Whether she moves, how the border is handled, and whether Moscow agrees to the New Year truce."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-12-19-0000-1",
+      "verdict": "open",
+      "text": "Brent is $88.22 against $87.14 at the take. No halt in Gulf sailings, so the wait call stands."
+    },
+    {
+      "take_id": "2026-12-19-1000-1",
+      "verdict": "open",
+      "text": "Brent is $88.22 against $88.23 at the take. No confirmed Saudi or Basra loading halt."
+    },
+    {
+      "take_id": "2026-12-25-1000-1",
+      "verdict": "open",
+      "text": "Brent is $88.22, below the $92 line. No sign of a Hormuz halt in this feed."
+    }
+  ],
+  "heat": {
+    "bangladesh-politics": 9,
+    "russia-ukraine": 6,
+    "middle-east": 7,
+    "us-china": 7,
+    "oil-energy": 5,
+    "pakistan-balochistan": 4,
+    "bangladesh-economy": 4,
+    "global-cyberattacks": 4
+  }
+}
