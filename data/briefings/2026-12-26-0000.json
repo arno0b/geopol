@@ -1,0 +1,184 @@
+{
+  "run_id": "2026-12-26-0000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "bangladesh-politics",
+    "new_storyline_name": null,
+    "headline": "Hasina's return day arrives, and the road runs through Kolkata",
+    "story": "Awami League sources say Sheikh Hasina may land in Kolkata on Dec 26, then try to enter Bangladesh by air or land. Dhaka has tightened airports, with special watch on flights from India, and the border guards are fortifying the frontier. An Indian press minister was quoted saying Bangladesh is ready to arrest her if India pushes her back.",
+    "so_what": "The risk is not only her arrival. A crossing attempt at the border, with crowds on both sides, is where violence or a diplomatic row with Delhi could start.",
+    "last_time": {
+      "run_id": "2026-12-25-1000",
+      "text": "Then the five-day lockdown had just ended and tension was rising. Now the Kolkata date and border security are the new details."
+    },
+    "money_angle": null,
+    "my_take": null,
+    "image": {
+      "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b35/live/49e77fc0-feb5-11f1-9254-ef00a0bb8b1e.jpg",
+      "credit": "BBC"
+    },
+    "sources": [
+      {
+        "name": "Google News: Bangladesh politics",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWmlZWnRQeUFBZGM0THJOOGxCOWxhVl9FZE5YUkN4VDFCSDhXZHN5WmhQUzI0ZnZoaTFDTXRNTExjS3RJTnF5cDRLSmlrSUctRzFwOFJyM1hhTC1nT0tFM1A0WTkzWGF3Tk9Scy1QTURyR0dZUjV0bmcxM2JqMk5MMnMzc3ZyVFdVakM1a1JzNEt4WTBZTlVkR3JESk1mM0xDeng0X3FnekdBZXVLTFVIV2FYeFVGb2htdUFwVkpTWi04SlRCbXVYTXFvcjI1U1hGbUpTRkZIZmtsWWgzTEZHdkV1SEZPa3fSAewBQVVfeXFMUGhVaGlXa3BXMjJ4aU5kN09CbUd3aUlIcDlnMUNxQVFMT0g5dG9LSGlJUlE0V3F2TnQ2SklxOXUtczV1ZDVKbm9FNko0dlBsOXBZcldEQ1NVMU0wODRYSmk3cnJKRmJnbjIwdlBSWFBxYWJpaWlRbFgzRnZsb2hMUmh3b1VwdWhIZnhYX1lST0t6VHdMRlZvRW9PX3pBc2dJRnNvV3RGTTZULVNpZTk0NW0wR3BXODVuWkEzQ3k3dnYzVlpZdzJGNFVVYXFSYm1Nbmt6S2E2aUc5bUFPaE5DWG8zT3dNcHB6SUtTODg?oc=5"
+      },
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "name": "Prothom Alo English",
+        "url": "https://en.prothomalo.com/bangladesh/fbxia0ng60"
+      },
+      {
+        "name": "bdnews24",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0Z3Q4dWlOajBFLV9BNXhqeFNPc1RiMHZteUFkTHRSQzd1cFRYWWVlNFVhdXBKUEl1N3Q3cl9sLTR6QjRRaEVHb0lPV29kMEdTaWZIYQ?oc=5"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "russia-ukraine",
+      "new_storyline_name": null,
+      "headline": "Truce holds on day two, but the Kremlin won't extend it",
+      "story": "Neither side reported major strikes on the second of three short ceasefires, though both accuse the other of violations. Zelenskyy and European leaders want the pause stretched to two weeks. The Kremlin is resisting, and Russia hit Kyiv and other cities hard just before the truce began.",
+      "so_what": "Calm is real but short. If it lapses on schedule, the pre-truce strikes look like a preview.",
+      "last_time": {
+        "run_id": "2026-12-25-1000",
+        "text": "Still mostly calm; what changed is Moscow's pushback on any extension."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/972d/live/811d0a00-0059-11f2-a018-bd4753dcd909.png",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "pakistan-balochistan",
+      "new_storyline_name": null,
+      "headline": "A funeral suicide bombing kills dozens in north-west Pakistan",
+      "story": "A suicide bomber set off his vest among mourners at a funeral in Khyber Pakhtunkhwa. NPR reports 27 dead and about 20 wounded, one of the deadliest attacks in Pakistan in recent years. Early BBC reports put the toll at 19 and said it could rise.",
+      "so_what": "Another sign that militant violence in Pakistan's north-west is escalating, which keeps the Afghan border and Pakistan-India tensions on edge.",
+      "last_time": null,
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "NPR World",
+          "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "bangladesh-economy",
+      "new_storyline_name": null,
+      "headline": "Bangladesh Bank cuts rates 50 points while a cyberattack still limits digital banking",
+      "story": "The central bank cut its policy rate by 50 basis points. Separately it says 13 of 14 institutions hit by cyberattacks had servers down, and full-scale digital banking stays restricted until security is cleared. One report says the Hasina lockdown cut the south-west off from Dhaka, hurting trade and banking.",
+      "so_what": "Cheaper money helps growth, but a half-working banking system and political disruption blunt the effect for exporters and households.",
+      "last_time": {
+        "run_id": "2026-12-25-0000",
+        "text": "Then Bangladesh Bank said 14 institutions were hit. Now it adds a rate cut and says digital banking stays limited."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdFh2QUtrazI1ckFvWVFSc3ZWSER0WlQ5VzU3NkN6SEdEU2ZOT2tiX1Qzb0xoUy1RdG52SGE1TzFuMWJ3Uy1RR2FPb2pLQnVMek9yTEgyTlNVS2Q3TnNoOWg4LWEwcUs4cU1zVmNuSm5EdmswSnJ3WTVpaUNwNlpqcTZrYUpUcFI0dHVIMGM4a3RLNnBXUWc3b2Jn?oc=5"
+        },
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTVpUWTFSakdzV1IyUWJKS3lKYWlzYnZzSEpjYTltSm4wY2JUUlNFd1JiUUY5SnhvNndtbDZrT3ZIY05ETEFMMjZDbVJKNG1FRnIyVDdXNTBfdUlEVFFEWW1FVk1TampOWktpS1dYM3RDWldKbFJ4UlcyaXBhY1pyM0EyNk9qNXliVGZhUFpMeGRfLV9lQU80SHR6a25adk9FMDVlMGx3d3pIMXlTVXFoR0N6TkFLUTJrRGc?oc=5"
+        },
+        {
+          "name": "Google News: Bangladesh economy",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOekd4UFY3UzJxa2J2VjFTRnIyMUlMci04T1JsSjFsYnN1ZU9WLTFQMmxWU2hUZE1KbGZvTTQtYnNGbzNlOGxrTlBWaHdEMUxpVnhBS0o0QXZQMl8wdElmdkNIZkRHbHZLTTBwbE1pdWg0cS1tem91YklGVW0xekM5alNTdGk4U2pNc3JPcjdJUVlRR1A1RzZJX1pwYlF3ZDBFTjBVWkc3ckFXYjVGT0tHRV9Bd09ibklwRXVmSw?oc=5"
+        },
+        {
+          "name": "Google News: Bangladesh economy",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPR0NJdjdfOVUtdEhudWREZVdwMkpfOEZfcHVZU0NfaEN5cUt1MWxnSzhSOFZILVZoeXpYTDloZklNQS1hWkt5MGYzRG5CVkVxcjNoT0ZGQVhXRTRkc0FSbTBpQ0ViTWhVQkdhdTdJQVZIRlN5OE95ZGtLVW5WYXVuUEQyMTFJRzJaRXJobDA5di1RdzJlalpPcVljT1pySWVBMEhNcTlZenhBai1mSXZPNEZGbjh2N0tndU9WdmdGcnZSUkV1LU1mNlJ2QlpKUkdGNW00NUxkNFdFRjlQdW5PQlY2ZFJBcGJNQWJGVk5IS2xUckk4a0ZBeWY4VGbSAYICQVVfeXFMTVFUT21LLU5lN3ZCN25EdWJtd2NTZ0tfSjlzVVBnM243cnBPTnRmcFBpLUhCZWs1UjlRX0tJTklhTFU1MnNjdHhxUmU5MnM5ZDFpLWdZQURXeXF6WFQ1enl3SnIyVXhja3UtZE5mSHRCa210RkRxWVFHb0dIWUZrcEpuSzBSckwteFlCT0xwakZDaHNhWEdaMEd0b0tJcW5taWlZeTR3R2lvTnpodXFNc3ZmWDNLa3B1dDVESGVxWWV2eXFLT2o5MnVVQWh0UVk4MVBHTnExbFhaR0xxUk9LNmJUc1o2MkdKSzdXQkFMa1p6bXRoQkEtZDhjSTBCdXdfWjhn?oc=5"
+        }
+      ]
+    },
+    {
+      "storyline": "us-china",
+      "new_storyline_name": null,
+      "headline": "Report: smuggled Nvidia chips ended up in Iranian drones, just as Trump backs the chip curbs",
+      "story": "The New York Times reports Nvidia chips reached Iran despite a US ban, and Al Jazeera asks if they were used on drones aimed at US bases. Trump says he will sign the bill limiting Chinese access to advanced AI chips, and the bill has drawn concerns in the industry.",
+      "so_what": "Smuggling stories give hawks in Congress more reason to tighten, which raises the odds Beijing answers with rare earth limits.",
+      "last_time": {
+        "run_id": "2026-12-25-1000",
+        "text": "Trump said he would not veto the chip bill. The new detail is the Iran smuggling report."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss"
+        },
+        {
+          "name": "NPR World",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6088926/legislation-aimed-at-curbing-chip-sales-to-adversaries-draws-concerns"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Dec 26: Hasina and the Kolkata-Dhaka border",
+    "text": "Whether she actually leaves India, how Delhi and Dhaka handle the crossing, and whether Moscow agrees to extend the Ukraine truce."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-12-19-0000-1",
+      "verdict": "open",
+      "text": "Brent is $88.22 against $87.14 at the take, unchanged on the last print because markets are closed for Christmas. No suspension of Gulf sailings yet, so the wait call stands."
+    },
+    {
+      "take_id": "2026-12-19-1000-1",
+      "verdict": "open",
+      "text": "Brent is $88.22 against $88.23 at the take, flat. No confirmed Saudi or Basra loading halt, so the trigger has not fired."
+    },
+    {
+      "take_id": "2026-12-25-1000-1",
+      "verdict": "open",
+      "text": "Brent is $88.22, same as when we wrote it, below the $92 line. Nothing new on Hormuz transits in this feed, so still open."
+    }
+  ],
+  "heat": {
+    "bangladesh-politics": 9,
+    "russia-ukraine": 6,
+    "pakistan-balochistan": 5,
+    "bangladesh-economy": 5,
+    "us-china": 7,
+    "middle-east": 7,
+    "oil-energy": 5,
+    "global-cyberattacks": 4
+  }
+}
