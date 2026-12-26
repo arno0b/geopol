@@ -1,0 +1,183 @@
+{
+  "run_id": "2026-12-27-0000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "bangladesh-politics",
+    "new_storyline_name": null,
+    "headline": "Hasina's return is a day away, and the clashes have started",
+    "story": "Police say about 15,000 of Sheikh Hasina's supporters rallied, with some blocking highways and throwing petrol bombs. One person is reported killed in clashes, BNP activists are holding a vigil at the Benapole border, and three banned Awami League leaders were arrested at the airport after arriving from Kolkata. India says she will need a travel document from Dhaka, and she still faces a death sentence.",
+    "so_what": "If she tries to cross on Monday, the border becomes a flashpoint for two angry camps and for Dhaka-Delhi relations. Expect more street violence before then.",
+    "last_time": {
+      "run_id": "2026-12-26-1000",
+      "text": "Then the return was just announced for Dec 28 by land. Now there is street violence, a reported death and arrests."
+    },
+    "money_angle": null,
+    "my_take": null,
+    "image": null,
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss"
+      },
+      {
+        "name": "Google News: Bangladesh politics",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdng1TXJpdEpLVW9oZFo0d0NoRTJzdHMxeGhGTGxqOGdHU0szUVQ2LVJjdnQtVHVrdy1xWVFxbHd1Z2J6YW5JNHhZZFJRelVBU19ORVUxLUVUMEVXN3ZHVTBvcXlUZ0w3cnR3Wk8xT1N5d0huLUU4d2p5b2g3RVRiUmRERnFtWWxLeEY2UWdvZFpnR3F4dGpfUDc4VHFrbHVzX1VScmpiWGtPZE42ZUZkYmxiNUY0Rmxjcl9OTm1OVmtyTl84dmlfN2NIVEtBNDliRjdHTkVB?oc=5"
+      },
+      {
+        "name": "Prothom Alo English",
+        "url": "https://en.prothomalo.com/bangladesh/9h1mkiavgx"
+      },
+      {
+        "name": "The Daily Star",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONGhJSXpDb21VLWYxYkFIV0hHY1ZWTmc5Skh4UnBySUw5WWVvODBsZTJYUXJ5VmlyYk5NT0xsT2FvZllCeTNYcGxSTENYUDZrN0dQN1pNamFZNjNqcXhuNXBhWW9UemRLVHY5VmdIRGNhdDFjSC12YUV6MkJjWWpjWFlrWTZ4RWtDRmJta3puaFcyVkJnSHFHNlAzN2VRa3JNNnQ3S1VDMTdSSWNkd2g0S2F5cm55T2NwbWVoVQ?oc=5"
+      },
+      {
+        "name": "The Daily Star",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaGRoUEtuS2M3TXAwN2l3WS1KYXNLS01hUXY2UVY3dm5hQk5SN1k0S2Y2NmYzWHpQdlA3SEFVSWJINmNWZ2g2bzJwRVhDeGFGSmZRVWhteUFCc05ZZ1BNOW51TExlcjU3X0k3UExvOVdrQy1ReXZkOUhZakNJNHlZc3A4U1czeUUyc3ZQcjVJLUhpYVpnbjBXeFhMMA?oc=5"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "russia-ukraine",
+      "new_storyline_name": null,
+      "headline": "Russia hits Kyiv hours after the Christmas truce ends",
+      "story": "One person was killed and at least a dozen hurt in Kyiv after the 48-hour ceasefire ended. Moscow ignored calls to extend it, and strikes also hit Zaporizhzhia and Odesa. It was the first of three planned holiday pauses.",
+      "so_what": "The truce bought two quiet days but no path to a lasting deal. The New Year pause is now the next test.",
+      "last_time": {
+        "run_id": "2026-12-26-1000",
+        "text": "Then the truce had ended quietly. Now strikes on Kyiv have resumed."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+        },
+        {
+          "name": "NPR World",
+          "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
+        }
+      ]
+    },
+    {
+      "storyline": "middle-east",
+      "new_storyline_name": null,
+      "headline": "Iran labels Australia's navy a terrorist organisation",
+      "story": "Tehran retaliated after Australia classified the Revolutionary Guards as a state sponsor of terrorism. It is mostly symbolic, but it puts Australian ships and crews in Iran's formal enemy list. Separately, Hezbollah supporters clashed with Lebanese security forces in Beirut.",
+      "so_what": "Australia is now a named target in the Gulf standoff, which matters for any naval deployment there.",
+      "last_time": null,
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/049ead7a0d7e01c956d29a0cdff9aee6282467d6/301_0_7212_5773/master/7212.jpg?width=140&quality=85&auto=format&fit=max&s=b81bb85f153c2d4ce585000d5c432a02",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "cuba-us",
+      "new_storyline_name": null,
+      "headline": "A US warship is seen near Cuba after Trump's latest threat",
+      "story": "The USS Hershel 'Woody' Williams was spotted near Cuban waters, days after reports of US drills close to Guantanamo Bay. China says Washington must stop threatening Cuba.",
+      "so_what": "Pressure on Havana is now backed by visible ships, and Beijing has picked a side in public.",
+      "last_time": null,
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "global-cyberattacks",
+      "new_storyline_name": null,
+      "headline": "Bangladesh Bank says cyberattacks hit 14 financial institutions",
+      "story": "Twelve banks, one non-bank lender and a mobile money service were hit, and 13 of the 14 had servers down. The central bank says no full digital banking will go ahead without security clearance. A power utility also suspended app-based meter recharge for 'security testing' and denied a cyberattack.",
+      "so_what": "Bangladesh's payments system is under real strain while politics heats up.",
+      "last_time": null,
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTVpUWTFSakdzV1IyUWJKS3lKYWlzYnZzSEpjYTltSm4wY2JUUlNFd1JiUUY5SnhvNndtbDZrT3ZIY05ETEFMMjZDbVJKNG1FRnIyVDdXNTBfdUlEVFFEWW1FVk1TampOWktpS1dYM3RDWldKbFJ4UlcyaXBhY1pyM0EyNk9qNXliVGZhUFpMeGRfLV9lQU80SHR6a25adk9FMDVlMGx3d3pIMXlTVXFoR0N6TkFLUTJrRGc?oc=5"
+        },
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNlRsWnlsSXBfOXF1ZHZ5WnpmaGtybW1ISDlpRlNtX3A4Uzg1TXJmNHIzdHl3RS1VRlBCLUxyVDhLQUQ0aUZWQkJjR0VzZy02UWpiYU5tdWFJQWJjU0lnSXN3MmtIdWFyd25wU2VNa2hyeGRzUWRtenpLM1JSS0RXeWphRGhNb1U2NGJQZGxwZEVjYnptSTdvSWJ3OGN0dGplVkl0N1VoTVVKb05GN0x4Q19yTQ?oc=5"
+        },
+        {
+          "name": "Google News: Bangladesh economy",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOekd4UFY3UzJxa2J2VjFTRnIyMUlMci04T1JsSjFsYnN1ZU9WLTFQMmxWU2hUZE1KbGZvTTQtYnNGbzNlOGxrTlBWaHdEMUxpVnhBS0o0QXZQMl8wdElmdkNIZkRHbHZLTTBwbE1pdWg0cS1tem91YklGVW0xekM5alNTdGk4U2pNc3JPcjdJUVlRR1A1RzZJX1pwYlF3ZDBFTjBVWkc3ckFXYjVGT0tHRV9Bd09ibklwRXVmSw?oc=5"
+        },
+        {
+          "name": "bdnews24",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QZ2JfVHRwaGVLR0p6WEtsQmZMcWwxbFBDbXlOUWgxTDZ2QlkwUFZsYkJ6MGlrS2xPZy12Vm5FOHk0VXZhLXV3bUR5WUd0UnRxVTdEcg?oc=5"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Dec 28: Hasina's announced return",
+    "text": "Whether she moves, how Benapole is handled, and whether Moscow honours the New Year truce."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-12-19-0000-1",
+      "verdict": "open",
+      "text": "Brent is $88.22 against $87.14 at the take, a holiday-thin print. No halt in Gulf sailings, so the wait call stands."
+    },
+    {
+      "take_id": "2026-12-19-1000-1",
+      "verdict": "open",
+      "text": "Brent is $88.22 against $88.23 at the take. No confirmed Saudi or Basra loading halt."
+    },
+    {
+      "take_id": "2026-12-25-1000-1",
+      "verdict": "open",
+      "text": "Brent is $88.22, below the $92 line. Nothing in this feed shows a Hormuz halt."
+    }
+  ],
+  "heat": {
+    "bangladesh-politics": 9,
+    "russia-ukraine": 6,
+    "middle-east": 7,
+    "cuba-us": 5,
+    "global-cyberattacks": 5,
+    "us-china": 6,
+    "oil-energy": 5,
+    "ebola-outbreak": 3,
+    "bangladesh-economy": 4
+  }
+}
