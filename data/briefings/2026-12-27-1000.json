@@ -1,0 +1,185 @@
+{
+  "run_id": "2026-12-27-1000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "bangladesh-politics",
+    "new_storyline_name": null,
+    "headline": "Hasina's return is a day away, and Benapole is on edge",
+    "story": "Sheikh Hasina says she will fly home on Monday Dec 28 despite her death sentence, and the government dismisses it as political theatre. Her supporters have rallied in thousands, cars have been torched, and Awami League activists are putting up barricades. Dhaka airport has restricted visitor entry, armed BNP activists are patrolling the Benapole border, and the chief prosecutor is going there.",
+    "so_what": "Whatever happens at the border, the next 48 hours test whether the interim government can keep order without a deadly clash. If she does cross, Dhaka and Delhi must say publicly who takes custody.",
+    "last_time": {
+      "run_id": "2026-12-27-0000",
+      "text": "Then the fear was clashes and one reported death. Now both sides are mobilising at the border and the airport, with the date unchanged."
+    },
+    "money_angle": null,
+    "my_take": null,
+    "image": {
+      "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7863/live/ff0de870-0136-11f2-a84a-8b8cbb0ee789.jpg",
+      "credit": "BBC"
+    },
+    "sources": [
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss"
+      },
+      {
+        "name": "The Daily Star (via Google News)",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZ3hTaE8zZjhFUTVoN3pGWXRaaGdoZ1hBNGZJMGNtcU5zVXlIOHJHbWdkY2ozY3ZGbWwwZjVCNjh0Y3hmenh2VnBBeURwbTU2VW51SkV5a1dFNklsUDFpNDk1R1YzVUQyRHNWMUJ3VDdrbEdoMkxQalZsMkdkTWhaVGxlX2NNUUExcXBFRXMxYlJtYVZRckEyMmRpc1lOcnFzV1NXZXkyR3dQcnNFT2s4OXRxNWl1ajVkUlFRenp1QTlneE95Y28ybFlB?oc=5"
+      },
+      {
+        "name": "Google News: Bangladesh politics",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPS2N4UlR3eFlTX0pTMlFHaHJxZTltdF9kdWFsekoxMmRWZTQ1SDd6WXgycmZqUC1oXzVzaXRuNVBQWGN3UlQwVEdyX0twaFpPZ3VwekVsVGRlZ2swelBwa19nN0duZGZacU43VE1YSW5ucWgwRXRrM2pWYVhBZFpuQkU0NzdpM3Rpem11eG84YjZQNVlmMGQtZXgwLXByUjdhTnBmLTkxTU9LYkZiT1FrSEtOYTJGTXhsc212MFkxQlNPeEZQb29USW5NUm9JU0k?oc=5"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "middle-east",
+      "new_storyline_name": null,
+      "headline": "Israel strikes near Beirut, targeting Hezbollah's military chief",
+      "story": "Israel hit a target just south of Beirut, saying it was Hezbollah's top military commander. It is the first strike near the capital since the June ceasefire and the biggest since Gadi Eisenkot became prime minister. Hezbollah supporters have again blocked the airport road. Iraq is on alert after Kataib Hezbollah threatened the US embassy.",
+      "so_what": "The ceasefire is fraying at the capital, and Iran's allies in Iraq are starting to answer.",
+      "last_time": {
+        "run_id": "2026-12-27-0000",
+        "text": "Then Hezbollah supporters clashed with Lebanese forces in Beirut. Now Israel has struck near the city."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5a1/live/602de760-0171-11f2-83aa-1be806eb3ef7.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "oil-energy",
+      "new_storyline_name": null,
+      "headline": "Iran says a tanker caught fire after hitting a sea mine in Hormuz",
+      "story": "Iran's navy says an oil tanker caught fire after hitting a naval mine in the Strait of Hormuz. Details and the damage to cargo are unconfirmed. Separately, missile debris killed two women in Riyadh as fighting in Yemen intensifies.",
+      "so_what": "A mined strait is a more physical risk than earlier claims, but nothing here shows shipping halting yet.",
+      "last_time": {
+        "run_id": "2026-12-26-1000",
+        "text": "Then Iran threatened Gulf AI sites. Now there is a reported ship casualty in the strait itself."
+      },
+      "money_angle": "Brent last printed $87.94 on Dec 24 before the holiday break, so this report is not yet priced.",
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "russia-ukraine",
+      "new_storyline_name": null,
+      "headline": "Zelensky warns of a 'massive' Russian strike before year's end",
+      "story": "Ukraine says Russia fired North Korean missiles at a Kyiv power plant and is stockpiling missiles for a big strike before the New Year truce. Poland and Finland both report fresh Russian airspace violations.",
+      "so_what": "The next pause is likely to be preceded by a heavy strike, and airspace incidents keep raising NATO risk.",
+      "last_time": {
+        "run_id": "2026-12-27-0000",
+        "text": "Then Russia hit Kyiv as the truce ended. Now Kyiv expects something bigger."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "cuba-us",
+      "new_storyline_name": null,
+      "headline": "US lawmakers warn Trump against military action in Cuba",
+      "story": "Sanctions and Trump's threats have pushed tensions with Havana to a new high. US lawmakers are increasingly warning against force, adding to Congress's war-powers worries.",
+      "so_what": "Congressional pushback may be the main brake on action against Cuba.",
+      "last_time": {
+        "run_id": "2026-12-27-0000",
+        "text": "Then a US warship was seen near Cuba. Now lawmakers are pushing back."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Dec 28: Hasina's announced return",
+    "text": "Whether she crosses at Benapole, how Dhaka and Delhi handle it, and whether Hormuz shipping is affected by the mine report."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-12-19-0000-1",
+      "verdict": "open",
+      "text": "Brent is $87.94 against $87.14 at the take. No halt in sailings confirmed, though a mine report is new."
+    },
+    {
+      "take_id": "2026-12-19-1000-1",
+      "verdict": "open",
+      "text": "Brent is $87.94 against $88.23 at the take. No confirmed Saudi or Basra loading halt."
+    },
+    {
+      "take_id": "2026-12-25-1000-1",
+      "verdict": "open",
+      "text": "Brent is $87.94, below the $92 line. The tanker mine report touches the strait but flows are unconfirmed as halted."
+    }
+  ],
+  "heat": {
+    "bangladesh-politics": 9,
+    "middle-east": 8,
+    "oil-energy": 5,
+    "russia-ukraine": 6,
+    "cuba-us": 5,
+    "us-china": 6,
+    "global-cyberattacks": 4,
+    "bangladesh-economy": 4
+  }
+}
