@@ -1,0 +1,153 @@
+{
+  "run_id": "2026-12-28-0000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "bangladesh-politics",
+    "new_storyline_name": null,
+    "headline": "Hasina's return day: arrest warning, armed checkpoints, army on the bridges",
+    "story": "Sheikh Hasina's party says she will try to enter Bangladesh on Monday through a land border. Chief prosecutor warns she faces immediate arrest, and she still has a death sentence. Police and BNP activists have set up checkpoints and barricades along the Benapole route, the army has stepped up security at the Padma and Jamuna bridges, and trains over Padma are suspended until Dec 31. Banned Awami League groups have blocked a highway and burned a bus in Chattogram.",
+    "so_what": "The state is treating this as a security operation, not a homecoming. Any attempt at the border could turn deadly fast, and Delhi has to say whether it lets her go.",
+    "last_time": {
+      "run_id": "2026-12-27-1000",
+      "text": "Then both camps were mobilising at the border and the airport. Now the government has locked down the routes, with arrest threats made in public."
+    },
+    "money_angle": null,
+    "my_take": null,
+    "image": {
+      "url": "https://i.guim.co.uk/img/media/99f1653edf3b97b1bed4d2f8ae16617707ada48f/708_986_2005_1605/master/2005.jpg?width=140&quality=85&auto=format&fit=max&s=3bc29c99e4ad22f28675e8fd6de71e6d",
+      "credit": "The Guardian"
+    },
+    "sources": [
+      {
+        "name": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor"
+      },
+      {
+        "name": "Prothom Alo English",
+        "url": "https://en.prothomalo.com/bangladesh/pqwuo6ob3q"
+      },
+      {
+        "name": "Prothom Alo English",
+        "url": "https://en.prothomalo.com/bangladesh/a0vudvhbel"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "middle-east",
+      "new_storyline_name": null,
+      "headline": "Israel kills Hezbollah's top military commander, then hits the Bekaa",
+      "story": "Israel confirmed killing Hezbollah's top military commander, named as Hajj Abu Issa, and followed with a wave of strikes on the eastern Bekaa Valley. Hezbollah supporters suspended their airport blockade, and Beirut flights are set to resume. President Aoun called it a dangerous escalation. Separately, pro-Netanyahu crowds clashed with police in Tel Aviv, and the new government is holding an emergency meeting.",
+      "so_what": "Hezbollah now has to choose between answering and keeping its street fight with Lebanon's government. Israel's new government is also under pressure at home.",
+      "last_time": {
+        "run_id": "2026-12-27-1000",
+        "text": "Then Israel had struck near Beirut. Now the commander's death is confirmed and strikes have widened to the Bekaa."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a24/live/58f0f0b0-01cf-11f2-857b-116d6e26972c.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
+        }
+      ]
+    },
+    {
+      "storyline": "cuba-us",
+      "new_storyline_name": null,
+      "headline": "US aircraft gather near Cuba as Washington calls the regime 'shaky'",
+      "story": "Reports describe a wave of US military aircraft positioning near Cuba. The US ambassador to the UN, Mike Waltz, called Cuba's regime shaky, and speculation is growing that Washington is weighing military action. China has warned the US over Cuba.",
+      "so_what": "Words are getting ahead of any decision, but the pile-up of signals is the kind that usually comes before a move. Congress is already uneasy.",
+      "last_time": {
+        "run_id": "2026-12-27-1000",
+        "text": "Then US lawmakers were warning Trump against force. Now there are aircraft movements and tougher words from the UN ambassador."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Prothom Alo English",
+          "url": "https://en.prothomalo.com/international/americas/d3fi2xpfjx"
+        }
+      ]
+    },
+    {
+      "storyline": "us-china",
+      "new_storyline_name": null,
+      "headline": "US and China to extend their trade truce six months",
+      "story": "Washington and Beijing are reported to be extending their trade truce for six months, even with chip tensions unresolved.",
+      "so_what": "It lowers the odds of a tariff shock early in 2027, but the chip fight stays open.",
+      "last_time": {
+        "run_id": "2026-12-27-1000",
+        "text": "Then the focus was on rivalry and China's warning over Cuba. Now there is a concrete calming step."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "The Daily Star (via Google News)",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc1BJQUZ6bzk4Vk1EMkVkdjBOWnhnemRZM2dBcFk5QnltLXZySWt1aXJNMXY2dEhpR2RWT0ppVGR6T1g2aC0wcm91bFluSEtadldFcnh1eV81YnlzdWZvX3JpNXhtVGNSVHotMU1qMlR3cmNtTHE1ODlBVGQzM3gtSHhUQnVoMjhJV1Q4NnJSSGliMzB3amtha0pJUjhydnF3bERmQ1ROZkg4UWVqRWpMbXJkVQ?oc=5"
+        }
+      ]
+    },
+    {
+      "storyline": "serbia-factory-blast",
+      "new_storyline_name": null,
+      "headline": "Serbia votes for president, with the student movement's candidate ahead",
+      "story": "Serbians voted for a president in the shadow of deadly factory blasts. Radomir Saicic, a prominent figure in the student protest movement, is seen as the frontrunner. The movement now controls the administration after toppling Aleksandar Vucic's government after 14 years.",
+      "so_what": "A win would complete a rare political turnover in the Balkans and test whether protest can govern.",
+      "last_time": {
+        "run_id": "2026-12-24-0000",
+        "text": "Then the factory blasts were still driving anger. Now the vote is happening."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "name": "NPR World",
+          "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Hasina at the border, Monday",
+    "text": "Whether she actually crosses, who detains her, and whether Benapole stays peaceful."
+  },
+  "takes_review": [],
+  "heat": {
+    "bangladesh-politics": 9,
+    "middle-east": 8,
+    "cuba-us": 6,
+    "us-china": 5,
+    "serbia-factory-blast": 5,
+    "russia-ukraine": 5,
+    "oil-energy": 5
+  }
+}
