@@ -1,0 +1,153 @@
+{
+  "run_id": "2026-12-28-1000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "bangladesh-politics",
+    "new_storyline_name": null,
+    "headline": "Hasina's return day: rival rallies, troops on the roads, a US bomb warning",
+    "story": "Sheikh Hasina plans to return from exile in India, and Bangladesh has treated it as a security operation. The home ministry has asked for army deployment across Jashore, troops are on the Padma and Jamuna bridges, and BNP, Jamaat and NCP are mobilising across Dhaka. The US Embassy has warned Americans of crude bomb risks nationwide, and rival protests have broken out.",
+    "so_what": "Whether she crosses, and what Delhi allows, decides if this stays tense or turns violent. Expect road and rail disruption through the week.",
+    "last_time": {
+      "run_id": "2026-12-28-0000",
+      "text": "Then it was arrest warnings and checkpoints. Now the army is being deployed and the US is warning of bombs."
+    },
+    "money_angle": null,
+    "my_take": null,
+    "image": null,
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss"
+      },
+      {
+        "name": "The Daily Star (via Google News)",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMm1fZ0daQkZCSTVpZXhPd3VMY0ttOTVOMC1FSEpQM1R0d2oxaTNERXVUTm16SllONDluNGs0UWpnMWx0RnNJdTJCbGs4UzJnUTFPWWo1dnV3Ny1ydWMtODVrV1hlV1RnXzJ3UGN3UnlWYjFjUnhTZUk5UGJZZDhIV2lvNzhlN3Q2d0FiNzZMTEdrR01LbndzcnFxdk9fRjVnMkNsSG5oaEV1OV9kUjF2OUprN3YzVWJGUi1RS1BYYUdIanh1YlRwbmlaNjlWeThwS1hhbm1CNW8?oc=5"
+      },
+      {
+        "name": "bdnews24 (via Google News)",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KUVhLV3VVOExTNFhUUXBjTC1kc2VrbmVsYndHeWk0Vy1qTUtaWmtnSXdyQTByUVQ2T1Fra0JYOHA4bkRjVEFFSG8yUi1WcHY4dzR5LQ?oc=5"
+      },
+      {
+        "name": "The Daily Star (via Google News)",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaWhuV0wzZG9obVVzU3B2NTNKb2twZ0tBQlE5VFJMYWpQSkxsMTBQaHlqYTIyb25LS0RUdGFONGxJYlhWN0QwUjdTallrNmRuUWdoM0NIbmRNWEotNEplWmNjV2VrVld3UGdCa3RVamMzTU50Nm0xaFZqNmVJUHZnV0xnYTFRMjBaYjF2Ui1wendfb1l4b2tmSE5DWnVNZWZYN0lYT0pNMGVuVlFpMTJPZEJ3aVp2TDFBaEEtamNxMDZXN1Ytby0wRw?oc=5"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "cuba-us",
+      "new_storyline_name": null,
+      "headline": "Trump: 'We have a chance to free Cuba'",
+      "story": "Trump told Fox that Cuba is building more drones and missiles and said the US has a chance to free the island. Lawmakers are warning him against an attack, and CARICOM has offered to mediate.",
+      "so_what": "Rhetoric is escalating while a diplomatic exit is on the table. Watch Congress and any US force moves.",
+      "last_time": {
+        "run_id": "2026-12-28-0000",
+        "text": "Then US aircraft were gathering near Cuba. Now Trump is openly talking about regime change and CARICOM is offering mediation."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/f6cd11c813188df8c86aac5f98d3276ec400e2b1/0_0_3573_2858/master/3573.jpg?width=140&quality=85&auto=format&fit=max&s=a37baf0ba073fc35abdb18e775c4c7a1",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us"
+        },
+        {
+          "name": "NPR World",
+          "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "serbia-factory-blast",
+      "new_storyline_name": null,
+      "headline": "Serbia's student movement wins the presidency in a landslide",
+      "story": "Student List candidate Radomir Saicic took about 84% of the vote in preliminary data from pollster CRTA, and the movement has declared victory. It follows the fall of Vucic's government after 14 years.",
+      "so_what": "Protest now has to govern. The first test is how it handles the factory-blast investigations and its relations with Brussels and Moscow.",
+      "last_time": {
+        "run_id": "2026-12-28-0000",
+        "text": "Then Serbians were voting. Now the result is a landslide."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "us-china",
+      "new_storyline_name": null,
+      "headline": "Trump won't sign the AI chip export limits bill, but lets it proceed",
+      "story": "Trump said the bill's tight limits on AI chip exports would damage the US relationship with China. He will not sign it, but will let it move forward without his signature.",
+      "so_what": "A split between the White House and Congress on chips keeps the rules unsettled, though it fits the trade truce.",
+      "last_time": {
+        "run_id": "2026-12-28-0000",
+        "text": "Then the US and China were extending their trade truce. Now Trump is signalling he wants to protect that."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Hasina and the border",
+    "text": "Whether she crosses, who detains her, and whether violence spreads beyond Jashore."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-12-19-0000-1",
+      "verdict": "open",
+      "text": "I said not to chase oil on tanker headlines. Brent is $87.94 against $87.14 then, still flat, and the feed has no new Gulf halt."
+    },
+    {
+      "take_id": "2026-12-19-1000-1",
+      "verdict": "open",
+      "text": "I said to wait for halted Saudi or Basra loadings. Brent is $87.94 against $88.23 then, and none are confirmed."
+    },
+    {
+      "take_id": "2026-12-25-1000-1",
+      "verdict": "open",
+      "text": "Brent is $87.94, below the $92 line, and no Hormuz halt is reported. Still open."
+    }
+  ],
+  "heat": {
+    "bangladesh-politics": 9,
+    "cuba-us": 6,
+    "serbia-factory-blast": 4,
+    "us-china": 5,
+    "middle-east": 7,
+    "russia-ukraine": 5,
+    "oil-energy": 4
+  }
+}
