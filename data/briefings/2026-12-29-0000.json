@@ -1,0 +1,176 @@
+{
+  "run_id": "2026-12-29-0000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "cuba-us",
+    "new_storyline_name": null,
+    "headline": "The US strikes Havana: 32 hits on a port and a military site",
+    "story": "Trump says US jets hit a naval facility and shipyard in Havana to 'eliminate' Cuba's drone and missile programme. It is the most direct US attack on Cuba's government since the Bay of Pigs in 1961. He warned any retaliation would meet far greater force and said the US is 'locked and loaded'. Havana signals it will defy Washington, while some reports say the US is also talking to Cuban leaders.",
+    "so_what": "This ends a year of squeeze by sanctions and an oil blockade and starts a military phase. Watch whether Cuba hits back, since that is what would turn one night of strikes into a campaign.",
+    "last_time": {
+      "run_id": "2026-12-28-1000",
+      "text": "Then Trump said 'we have a chance to free Cuba' and US aircraft were gathering. Now the strikes have actually happened."
+    },
+    "money_angle": "Markets read it as a risk-off jolt: the US dollar is near 21-month highs and gold slipped over 1%. Brent is $88.50, little changed, since Cuba is not an oil supplier that matters. One analyst on CNBC calls the dip a buying chance. I would not treat that as a signal.",
+    "my_take": null,
+    "image": {
+      "url": "https://i.guim.co.uk/img/media/c606f8f0282069346120534e59763c4d7095e2c6/481_0_3872_3098/master/3872.jpg?width=140&quality=85&auto=format&fit=max&s=e4db37609560d3e670da8ab00b5f63e6",
+      "credit": "The Guardian"
+    },
+    "sources": [
+      {
+        "name": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration"
+      },
+      {
+        "name": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/dec/28/donald-trump-aggressive-foreign-policy-strikes-dare-cuba-respond"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba?traffic_source=rss"
+      },
+      {
+        "name": "OilPrice",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Trump-Attacks-Cuba-After-Nearly-a-Year-of-Oil-Blockade.html"
+      },
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "bangladesh-politics",
+      "new_storyline_name": null,
+      "headline": "Hasina is turned back at the border, and at least seven die in clashes",
+      "story": "Sheikh Hasina reached the Petrapole crossing from India, her first public appearance since 2024, but was refused entry despite her death sentence. She says she will try again. Clashes across Bangladesh have killed at least seven, with Awami League marches and BNP supporters caught up in shootings in Rajbari, near Chittagong University and near Kalna Bridge. Dhaka's PM held all-party talks with Jamaat, NCP and others.",
+      "so_what": "The return failed, but the violence and the India question did not go away. Reports of back-channel talks on letting her return if she quits politics show Delhi and Dhaka are still bargaining.",
+      "last_time": {
+        "run_id": "2026-12-28-1000",
+        "text": "Then it was troops on the bridges and rival rallies. Now she has been turned back and the deaths are counted."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/253c42d03d8e93f63b85633e37a86d8d6884a0d7/0_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=52d82a76c2445c81795528e29d1fa52e",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Google News: Bangladesh politics",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWFFEVXZqUkVEVldjSzhOVTVpQUhqenlOb0tuYTlaVWdZSkNyUk1FTDYxXy1WcF80Mi1qdFpEOW9QS3NuV04ybWZIQk8xSlV1Zk9PU3lYUTVvdnpmYzU2MDA3M2REdUE3TjFnVkZ0RzdkNzhZeFFwM01kYlYtYVJGZGJEbTdUYy1MeXpLcEFQenhJNlpjX0ZQcmtEcU5yTUdvQnc?oc=5"
+        },
+        {
+          "name": "Prothom Alo English",
+          "url": "https://en.prothomalo.com/bangladesh/t3zuzz9ght"
+        },
+        {
+          "name": "Google News: Bangladesh politics",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQ2dDa19UT2VyTWlReDJMME5ZcHhIZDBzVWhodFRrbGsxcEJCQVBDQXN1VW1kbWZMd2hkN19PYXpJZHVGZUo0LXhvdG5FdHVWbllCU3g3WUcwZlUwLVNyTGFkQ1ZscExJUV9NaTRzT2VVRFdvMlFGNWRpaFBLa3Q2ZEdoUUhsd2I1V1d4cXkydGk5aUEzYThnZ1plMDl5UFd6R0txQnY1eGJVYkcwN0FqVHRnQy1BUHcxSTRYNHhXTWRPNUXSAcgBQVVfeXFMTjNWUGNjMGhRaHBlNmtfdkF0a0c3SHRFdW1zUEJXYTVPaXJ2blZJZFIzY2tJTGNVNHpmVW5mc0NHQTYtS0dhYVprdnNiRlVhLWpYVHZSRDdDa2p1bDBtbEhQeEllenowNGNEczFVRmdnWTlkNFY1cjV3czhDdkxjbDZNNUFZQW5ZdjZCNmxZVVFhWmNTV3RWUGVVekdsMXBHajRaOFZ1dThTVUtlbUc3RDlaNG50N1BYYnd3WGlONy1CTXlDeTVKZm8?oc=5"
+        }
+      ]
+    },
+    {
+      "storyline": "middle-east",
+      "new_storyline_name": null,
+      "headline": "Iran rejects Vance's talks offer as ship attacks reach seven in five days",
+      "story": "A three-week-old letter from JD Vance and Scott Bessent seeking direct talks leaked, and Tehran called it propaganda to 'prepare the ground for another attack'. UKMTO counts seven vessels hit in the Gulf, Hormuz and the Gulf of Oman since December 24. Iraq is now making buyers carry the risk of shipping through Hormuz.",
+      "so_what": "Diplomacy is stuck while the shipping risk is moving onto buyers and insurers. Brent is still only $88.50, so the market is betting cargoes keep moving.",
+      "last_time": null,
+      "money_angle": "Brent $88.50 and WTI $81.14. Analysts now talk of $80-90 as the 2027 range if the stalemate holds.",
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/ec6aebae78cfca0c1ea5a8ad549e07c54c6ba8db/403_0_5765_4615/master/5765.jpg?width=140&quality=85&auto=format&fit=max&s=186dc643820ce1a73834fa9be4cf482c",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks"
+        },
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Energy/Energy-General/Iran-Steps-Up-Attacks-on-Ships-in-the-Middle-East.html"
+        },
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Shifts-the-Risks-of-Hormuz-Oil-Shipments-to-Buyers.html"
+        },
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Steady-as-US-Pushes-for-Direct-Talks-With-Iran.html"
+        },
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/80-Oil-Could-Be-the-New-Normal-in-2027.html"
+        }
+      ]
+    },
+    {
+      "storyline": "taiwan",
+      "new_storyline_name": null,
+      "headline": "Trump calls Taiwan 'part of China' and Taipei pushes back",
+      "story": "A Trump social media post described Taiwan as part of China. Taiwan's foreign ministry rejected the 'erroneous remarks' and said 'made in Taiwan means made in Taiwan'. This comes days after Trump said he would let a bill limiting AI chip exports to China become law without his signature.",
+      "so_what": "The signals from Washington to Beijing are softer than they have been, which matters for chip stocks and for Taipei's confidence.",
+      "last_time": null,
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss"
+        },
+        {
+          "name": "The Daily Star (via Google News)",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYTE1dXlOYWd2RzZ4Rkx0bERZeG9NSzluT2lWdjBFakRWdTlrRTRCa0dNRHNvR3Y5aE9WNzVlUWdGVlcyWHA1NVIzVVp0UFgwY2N6WTVkRVVoV3dVRHZ2RjVub3UwOVdReklnRnExZENVNEM1VzJJdWNhNjJsMXEtdWY1LXVsX014QXRDSzF6d2I4SHVuUDJmRnY4VUJ0S0pleHc?oc=5"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Cuba's answer",
+    "text": "Whether Havana retaliates or talks, and whether Trump follows with more strikes. Also whether Hasina tries the border again."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-12-19-0000-1",
+      "verdict": "open",
+      "text": "Brent is $88.50 against $87.14 then. Seven ships have now been hit since Dec 24, yet no loadings are halted and the $95 line is far off. Still open."
+    },
+    {
+      "take_id": "2026-12-19-1000-1",
+      "verdict": "open",
+      "text": "Brent is $88.50 against $88.23 then. Ship attacks are rising but I see no confirmed halt in Saudi or Basra loadings. Still open."
+    },
+    {
+      "take_id": "2026-12-25-1000-1",
+      "verdict": "open",
+      "text": "Brent is $88.50 against $88.22 then, well under the $92 line, and Hormuz transits have not visibly stopped. Still open, but the attack count is the thing to watch."
+    }
+  ],
+  "heat": {
+    "cuba-us": 9,
+    "bangladesh-politics": 8,
+    "middle-east": 7,
+    "oil-energy": 5,
+    "taiwan": 4,
+    "us-china": 5,
+    "serbia-factory-blast": 3,
+    "russia-ukraine": 5
+  }
+}
