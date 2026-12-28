@@ -1,0 +1,140 @@
+{
+  "run_id": "2026-12-29-1000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "cuba-us",
+    "new_storyline_name": null,
+    "headline": "Trump says the US 'may go all the way' on Cuba, and Havana cuts ties",
+    "story": "A day after the Havana strikes, Trump said 'all options' are on the table and the US 'may go all the way', which reads as a possible push to topple Cuba's government. Cuba's foreign minister called it a 'treacherous attack', severed diplomatic ties, and said the leadership will not leave the island. Russia and China want an emergency UN Security Council meeting, and analysts say no evidence has been shown for the claim that Cuban drones threatened the US.",
+    "so_what": "The question has moved from 'will Cuba hit back' to 'is this regime change'. Congress has not authorised it, and Democrats say they will act, so the next fights are in the Security Council and in Washington.",
+    "last_time": {
+      "run_id": "2026-12-29-0000",
+      "text": "Then it was one night of strikes on a port and a military site. Now Trump is hinting at more, and Cuba has broken off relations."
+    },
+    "money_angle": "Small risk-off. S&P 500 is 7,419 (7,431 on Dec 24), the dollar index 106.4, gold $3,607 (down from $3,647), Brent $88.07. Defence stocks edged up. Nothing here says oil or stocks are pricing a long campaign.",
+    "my_take": null,
+    "image": {
+      "url": "https://i.guim.co.uk/img/media/8099853c06e02d649ed570a425ed6cb366efe74b/317_0_3402_2721/master/3402.jpg?width=140&quality=85&auto=format&fit=max&s=265abe4f204e9a940791cdaf56172d43",
+      "credit": "The Guardian"
+    },
+    "sources": [
+      {
+        "name": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike"
+      },
+      {
+        "name": "The Guardian World",
+        "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "bangladesh-politics",
+      "new_storyline_name": null,
+      "headline": "After Hasina's failed return, anger turns on India and an ex-cricket captain is detained",
+      "story": "BNP, Jamaat and NCP held rallies in Dhaka celebrating that Sheikh Hasina was turned back. The NCP is demanding India's High Commission be closed, and parties accuse India of helping her attempt. Former Bangladesh captain Mashrafe Bin Mortaza and his father were detained in Mirpur. The UK has warned its citizens about unrest, and Hasina vows another try while Dhaka insists on extradition.",
+      "so_what": "Hasina's attempt is now a Delhi-Dhaka problem as much as a domestic one. Watch for a move against India's mission and for more arrests of Awami League figures.",
+      "last_time": {
+        "run_id": "2026-12-29-0000",
+        "text": "Then she had been turned back and at least seven were dead. Now the fallout is aimed at India, with new arrests."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Google News: Bangladesh politics",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPMVBmc3NwMlBhX0lkXzVYNXQtaE84cXhRMDM3d3NrQUQtQVA1Tk5pSmx6N3pOejJBTnQyVHZjdTBiZG1tMnp1eHgyYjF1cjFqb0JvWnVnZkdGbnhWNDUtUXV3TllEYmRaWUtIU1kyVnR5b0QyZ3RXRlg5cEl6dEhYZFd5TDJvZVpQT04tR0RpZ2NYOFBBWjRqdnoyTDFrU1B4TEZkZW1yNFM3ZnlDSG5uXzRUbnZCbHRocVVtbHdsLU9PTDZ0QW5UQ1dkU2R3RVdiREZUaXhGOXBHY29PZFg0UmZMcVd6OVZGZUNIV1hUc3JURG1uanZ1NGRSbVdTeklQNWw4RGkyeURhdjjSAZACQVVfeXFMT000SjJtYkI3bllzc1E5SnoxVnA0QXhVQ2MtWldsb2tNWC1NQ2tuc2d0RlUzMzVwZzhUSXlYb3JYMzZUTjhHbUtZSGROR2lnSm9PeWYxQmZ6bGlZQ0xiNVEtZGJjQ1kzMV9pSWxsM3FRaHZxaTZKdGNpLS14OF9tRENMQWJKbVR3MTZVVm56bUFrdlZKU2RpV1IyRWFCTDhlRjR5Nld1ZnFQMFZHWlZ3WXpVZHd1N2llVjdLNjgwQVZHRHVUUjdsRHRYdlV0MFpORDlnUzRxYlRqbk5jdlpBZl9FWktTcTk3SUt4NGozLWEyUS1qUjZaaGtLVGUxTW80OWRZWVE4MmpGUW5IOC04cEc?oc=5"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss"
+        },
+        {
+          "name": "India Today (via Google News)",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVUhoYUZVaDVtMU9OeUQ5N1RJRkx1Mm1NZWxvOXMxNG0zNFdGZ2h1Tm9ha19FanQ5ODNoOW4xUXMxRTNGR0FYUkdyUU9xY0Z1d0JSNlJzYTg0R3A0MEJ4WS0yV3AyRWF2eWMyNFVHWlA1dGNZS3JQV3hLNzU0Q2xXVkFOWmdXSWF6Uk1iSmxSTTZuQU9mVjZBZVhvLXI2TjhBT2RSSUhJQkdxd2lVMU5HZzNhb3FDdWFiTHpTWmVnZVdBMG9leUZaONIBzgFBVV95cUxONXNweTdFLXRjV0NYeksxWmQtSjhvUWVCeGpKLVJzUmc2RXEwU3FVTURaQ0NwUzFkLXNNT085NU50ZjMxSmJBUDltNjVrVVBNYTRvNTVEbm12X3pZRFN4MnYwSm5ENy1MbkVGWFIwOTlqY3B4cjFuZlU0V0ZNV21ZQmEyS3BnYW5LWVRiVk13d1RuRk8tNW9YcmNYYVROZzd0Y2JNdktETXhlbFlIclNaZkhrdXg4ckFnQmlSUHgxMVVCVUduV3VKbTV0TXR0UQ?oc=5"
+        }
+      ]
+    },
+    {
+      "storyline": "cuba-us",
+      "new_storyline_name": null,
+      "headline": "Pro-Cuba rallies across Australia and new calls to end AUKUS",
+      "story": "Protests are planned in Sydney, Melbourne, Brisbane and other cities after the Havana strikes. Greens leader David Shoebridge called the attack 'criminal' and wants AUKUS ended. In London, the UK government voiced only 'concern', without condemning the US.",
+      "so_what": "Canberra now faces pressure to say something about a US attack many allies see as illegal. A cautious statement is likelier than a break, but it feeds the AUKUS debate at home.",
+      "last_time": {
+        "run_id": "2026-12-29-0000",
+        "text": "Then it was the strikes themselves. Now the fallout has reached Australia."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/28/pro-cuba-rallies-planned-across-australia-and-calls-to-end-aukus-after-us-strikes-on-havana"
+        },
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/28/uk-expresses-concern-over-us-strike-on-cuba-without-condemning-trumps-actions"
+        }
+      ]
+    },
+    {
+      "storyline": "russia-ukraine",
+      "new_storyline_name": null,
+      "headline": "Putin admits a Russian cruise missile entered Finland",
+      "story": "Putin told Finland's president that a cruise missile crossed into Finnish territory last week, calling it 'unintentional'. Separately, Russian strikes killed 8 people in Ukraine.",
+      "so_what": "An admission is better than silence, but a missile landing in a NATO country keeps the border risk live.",
+      "last_time": null,
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "UN Security Council on Cuba",
+    "text": "Whether the emergency session happens, whether the US vetoes any text, and whether Trump follows 'may go all the way' with more strikes. Also whether India's mission in Dhaka is targeted."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-12-19-0000-1",
+      "verdict": "open",
+      "text": "Brent is $88.07 against $87.14 then. Still well under $95 and no confirmed Gulf halt in the feed. Still open."
+    },
+    {
+      "take_id": "2026-12-19-1000-1",
+      "verdict": "open",
+      "text": "Brent is $88.07 against $88.23 then. No confirmed Saudi or Basra halt. Still open."
+    },
+    {
+      "take_id": "2026-12-25-1000-1",
+      "verdict": "open",
+      "text": "Brent is $88.07, under the $92 line, and no Hormuz halt is reported. Still open."
+    }
+  ],
+  "heat": {
+    "cuba-us": 9,
+    "bangladesh-politics": 8,
+    "russia-ukraine": 5,
+    "middle-east": 6,
+    "oil-energy": 4,
+    "taiwan": 3,
+    "us-china": 4
+  }
+}
