@@ -1,0 +1,155 @@
+{
+  "run_id": "2026-12-30-0000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "cuba-us",
+    "new_storyline_name": null,
+    "headline": "The UN meets on Cuba as Britain breaks with Washington",
+    "story": "The UN Security Council is holding an emergency session on the US strikes on Havana. Britain's foreign secretary says he has seen no evidence to justify the attack under international law, and Australia's prime minister has criticised it too, with rallies in Sydney. Trump is threatening further strikes, and Cuba's leader told a crowd in Havana 'nobody here surrenders'. Experts are also questioning the White House claim that Cuba threatened US energy sites.",
+    "so_what": "A split with close allies makes a long campaign harder to sell. Democrats say they will move to limit Trump's war powers once the new Congress sits next week.",
+    "last_time": {
+      "run_id": "2026-12-29-1000",
+      "text": "Then Trump said the US 'may go all the way' and Cuba cut ties. Now the Security Council is meeting and US allies are publicly distancing themselves."
+    },
+    "money_angle": "Quiet. Brent is $88.03 (88.07 last briefing), gold $3,604, S&P 500 7,419, dollar index 106.4. Cruise and travel shares fell. NPR reports that new Polymarket accounts bet on the strike hours before it happened, which raises insider-trading questions.",
+    "my_take": null,
+    "image": {
+      "url": "https://i.guim.co.uk/img/media/bad6f28589244a189b660982e08d85a3ec905d1b/0_0_2876_2301/master/2876.jpg?width=140&quality=85&auto=format&fit=max&s=0386e7d70daf8bbf151c0676c6e6abf5",
+      "credit": "The Guardian"
+    },
+    "sources": [
+      {
+        "name": "The Guardian World",
+        "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting"
+      },
+      {
+        "name": "NPR World",
+        "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/britain-cannot-support-us-strike-on-cuba-foreign-secretary-says?traffic_source=rss"
+      },
+      {
+        "name": "The Guardian World",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/29/pro-cuba-rallies-held-across-australia-to-denounce-us-military-strikes"
+      },
+      {
+        "name": "NPR World",
+        "url": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading"
+      },
+      {
+        "name": "OilPrice",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Experts-Question-Trumps-Claim-That-Cuba-Threatened-US-Oil-Refineries.html"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "bangladesh-politics",
+      "new_storyline_name": null,
+      "headline": "Bangladesh's death toll from the Hasina unrest rises to 14",
+      "story": "Prothom Alo reports 14 people killed in violence across seven districts since Hasina's failed return. Ex-cricket captain Mashrafe Mortaza and his father have been remanded for six days in a sabotage case. The information minister now calls the Awami League 'an Indian political party registered in Bangladesh', and Dhaka says it won't take back Hasina.",
+      "so_what": "The language is hardening against India as well as against Hasina's party. Expect more arrests and pressure on India's mission before any deal on her return.",
+      "last_time": {
+        "run_id": "2026-12-29-1000",
+        "text": "Then the toll was at least seven and anger was turning on India. Now it is 14, and the government is publicly branding the Awami League as Indian."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://media.prothomalo.com/prothomalo-english/2026-12-29/z6iqj4p0/AL.avif",
+        "credit": "Prothom Alo"
+      },
+      "sources": [
+        {
+          "name": "Prothom Alo English",
+          "url": "https://en.prothomalo.com/bangladesh/b0esqasg07"
+        },
+        {
+          "name": "Prothom Alo English",
+          "url": "https://en.prothomalo.com/bangladesh/3t6vw531wd"
+        },
+        {
+          "name": "Prothom Alo English",
+          "url": "https://en.prothomalo.com/bangladesh/bkznyi7pit"
+        }
+      ]
+    },
+    {
+      "storyline": "russia-ukraine",
+      "new_storyline_name": null,
+      "headline": "Putin apologises to Finland for a missile that crossed the border",
+      "story": "Putin phoned Finland's president Alexander Stubb, admitted a Russian cruise missile entered Finnish airspace and blamed a malfunction. It is about as close to an apology as he gives a NATO country. The Guardian notes that other explanations remain possible.",
+      "so_what": "Moscow wants to keep a NATO incident small while the New Year truce talks go on. A second incursion would be harder to explain away.",
+      "last_time": null,
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/680ac02a363b1eac77ce47bc2f1f96e0ff7e7afc/89_0_4804_3846/master/4804.jpg?width=140&quality=85&auto=format&fit=max&s=90916d45a23375ae82e20ec061df8c63",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia"
+        }
+      ]
+    },
+    {
+      "storyline": "middle-east",
+      "new_storyline_name": null,
+      "headline": "Another Qatari LNG carrier is hit in the Strait of Hormuz",
+      "story": "Qatar Gas Transport says its carrier Bu Samra was hit by multiple unidentified objects. The ship was damaged and no crew were hurt. Iraq is trucking crude to Syria to export from Tartus, and the 20 biggest listed tanker firms made over $27 billion in nine months.",
+      "so_what": "Shippers are paying for the risk, and producers are building detours. Oil has not moved because barrels are still flowing.",
+      "last_time": null,
+      "money_angle": "Brent is $88.03, flat on the week. Tanker owners are the clear winners so far, but that is already in their profits.",
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Another-Qatari-LNG-Carrier-Hit-in-the-Strait-of-Hormuz.html"
+        },
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Trucks-Crude-to-Syria-as-Hormuz-Attacks-Mount.html"
+        },
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Tanker-Giants-Rake-In-27-Billion-as-Hormuz-Crisis-Sends-Rates-Soaring.html"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "UN Security Council and Congress",
+    "text": "Whether the US vetoes any Cuba text, whether more strikes follow, and whether Hasina or India's mission in Dhaka make news."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-12-19-0000-1",
+      "verdict": "open",
+      "text": "Brent is $88.03 against $87.14 at the take. Another LNG carrier was hit, but no loadings are halted. Still open."
+    },
+    {
+      "take_id": "2026-12-19-1000-1",
+      "verdict": "open",
+      "text": "Brent is $88.03 against $88.23 at the take. No confirmed Saudi or Basra halt. Still open."
+    },
+    {
+      "take_id": "2026-12-25-1000-1",
+      "verdict": "open",
+      "text": "Brent is $88.03, under the $92 line. Ships are being hit but transits have not visibly stopped. Still open."
+    }
+  ],
+  "heat": {
+    "cuba-us": 9,
+    "bangladesh-politics": 8,
+    "russia-ukraine": 6,
+    "middle-east": 6,
+    "oil-energy": 4,
+    "us-china": 4,
+    "us-congress-war-powers": 5
+  }
+}
