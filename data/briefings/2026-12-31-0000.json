@@ -1,0 +1,167 @@
+{
+  "run_id": "2026-12-31-0000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "cuba-us",
+    "new_storyline_name": null,
+    "headline": "Trump says the US is talking to Cuba 'daily', as the case for the strikes gets shakier",
+    "story": "Trump hosted Latin American leaders and promised a 'free Cuba', claiming Rubio has held 'good talks' with Havana. He gave no detail, and suggested Cuba's weapons may have come from Iran. Experts who looked at images of the alleged Cuban drones call them 'very basic and pretty old', and former US officials say a 'second Venezuela' is unlikely because Cuba's politics and history are so different. Two LNG carriers heading for the Florida Straits have already changed course.",
+    "so_what": "Washington is now mixing threats with talks, which keeps the pressure on Havana and leaves its allies guessing. The weaker the evidence of a drone threat looks, the harder the strikes are to defend at home and abroad.",
+    "last_time": {
+      "run_id": "2026-12-30-1000",
+      "text": "Then the story was the US standing alone at the UN. Now Trump says talks are under way and the drone justification is being picked apart."
+    },
+    "money_angle": "Brent is $85.14, down from $86.92 at the last briefing. The Cuba strikes are not moving oil, but LNG shipping is quietly rerouting.",
+    "my_take": null,
+    "image": {
+      "url": "https://i.guim.co.uk/img/media/aa348308bf2f8cbbed9230d34d3b5d5d6256edf5/1820_777_5190_4152/master/5190.jpg?width=140&quality=85&auto=format&fit=max&s=149ce55087f8c3f9bed087e4a3480108",
+      "credit": "The Guardian"
+    },
+    "sources": [
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "name": "The Guardian World",
+        "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates"
+      },
+      {
+        "name": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert"
+      },
+      {
+        "name": "NPR World",
+        "url": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike"
+      },
+      {
+        "name": "OilPrice",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/LNG-Tankers-Change-Course-After-Trumps-Strikes-on-Cuba.html"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "bangladesh-politics",
+      "new_storyline_name": null,
+      "headline": "Dhaka launches a security crackdown after at least 17 die in Hasina-linked violence",
+      "story": "Authorities say the new operation aims to eliminate 'terrorism' after Sheikh Hasina's failed attempt to return set off street violence. Bloomberg and others put the death toll at 17. Today is also the first death anniversary of Khaleda Zia, and the country is observing a day of mourning. In Gopalganj, an Awami League programme drew a low turnout and blocked a road, and Jashore is returning to normal with the army still on alert.",
+      "so_what": "A crackdown can calm the streets in the short run, but it also raises the risk of abuses and of Awami League supporters going underground. Delhi remains the key pressure point.",
+      "last_time": {
+        "run_id": "2026-12-30-1000",
+        "text": "Then Hasina had vowed another try at returning. Now the state has moved to a formal security operation and the toll is 17."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss"
+        },
+        {
+          "name": "Google News: Bangladesh politics",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWklIOG5vSDhaTU5fVmFzTjl0ZFM0UV9OWHVmRFBEMnZTSDM2Y1JLWE9mRExPMFJ0RzlRYmptXzVhV3lLZEJBQU9JdW1BNThFeWFmbXRIaXgyTnItMkY5aUFvbDRLNlgtbHI1bE1fcXpvZnNQUl9idzk5aGlKQ3lnclJscEt0aHJtcUNraXZmVTZPT0xyR3dsVTc0ZHNCYmdTYjhpLXVfUHhXNkZYS20tRk9OUnN1NXRoU0YtTG9YWTlSQ3Zj?oc=5"
+        },
+        {
+          "name": "Prothom Alo English",
+          "url": "https://en.prothomalo.com/bangladesh/local-news/uox3gbwyfm"
+        },
+        {
+          "name": "Prothom Alo English",
+          "url": "https://en.prothomalo.com/bangladesh/local-news/qnoyk22cvg"
+        },
+        {
+          "name": "Google News: Bangladesh politics",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSHVtd044cXAxa0dPS2Vna3hhYVVzcDdpUEh0d204T3BRTFZIN2dZdVhMZ2hycU52Sy13ZENvb0U0V1JZYTBob0xUT1FjOHVkT3FZeWdyYmdULXJNQjM3NXpkQmhiSFFFakJCZUYxbzk2NDFRdDhraElKODEwR3loQVd0QUpYeWxkajQ2eWVqSzZEVVdWWE1BZGl4blVabmZGeTI5VWJHSTFsZjBxeWlWUklYU3hqWWUtSnk5UUVlRTdkaUQ4d0Yyd2tOVVQ2WVdqNHIwOVFtWdIB5AFBVV95cUxOWlJQZHhfaWJyYTd3NFZXWTNiUHY5czhGNzBXei1KUkxhdGZWeTVQZHFBRWs4Q2ZWeTNEVWdEbDlkVm1jMkFaSUNtY0dVWjhDTXpJUnFhQkZYYWxBLWdMZklUUVJrS28wdVM3M0RjZm9uOFllRThxdTB6NmZlSHJSOHFESHF6WUc5VkZaQW1XOVJXWkFvWDdRN0daVm1fbGhBS3BIckh6b2tZd2tudm5lM1JKNW5ucWcwSE5iZWpUdGZ0Ym0wOHRwRHNEaHBUZHk2cXVBUW9jVGt3OUNqeTRNT2oyM08?oc=5"
+        }
+      ]
+    },
+    {
+      "storyline": "middle-east",
+      "new_storyline_name": null,
+      "headline": "Iran says two more tankers exploded near Hormuz; Houthis claim hits on Saudi energy sites",
+      "story": "Iran's IRGC Navy says two tankers that used a Hormuz route without its permission exploded early Wednesday, one near Oman's Musandam peninsula and one west of the strait. This is Iran's claim, not independently confirmed. The Houthis say they hit storage facilities at Jazan and Najran in Saudi Arabia and warned that all Saudi Red Sea ports could become a 'theatre of military operations'. Iran has also warned South Korea of 'consequences' for naval operations near Hormuz.",
+      "so_what": "Attacks on shipping keep widening, but the market is looking at physical flows, which still look fine. A confirmed halt in loadings or transits is what would change that.",
+      "last_time": {
+        "run_id": "2026-12-30-1000",
+        "text": "Then the story was a Saudi-led strike at Mocha and Hezbollah roadblocks. Now Iran and the Houthis have both claimed new hits on ships and Saudi energy sites."
+      },
+      "money_angle": "Brent is $85.14 and WTI $76.85. A large 8.5 million barrel US crude build outweighed the Houthi claims.",
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Says-Two-More-Oil-Tankers-Explode-Near-the-Strait-of-Hormuz.html"
+        },
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Saudi-Energy-Facilities-as-Tanker-Is-Hit.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz?traffic_source=rss"
+        },
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Massive-US-Crude-Build-Overshadows-Houthi-Attacks.html"
+        }
+      ]
+    },
+    {
+      "storyline": "russia-ukraine",
+      "new_storyline_name": null,
+      "headline": "Deadly strikes continue as Russia and Ukraine prepare a prisoner swap and a new year ceasefire",
+      "story": "Both sides carried out deadly strikes just as a large prisoner exchange was due. Russian attacks also killed at least one person and trapped miners underground in Ukraine. The planned new year ceasefire has not yet taken hold.",
+      "so_what": "A swap shows channels still work, but strikes right up to the deadline suggest the ceasefire will be short and fragile.",
+      "last_time": null,
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a5e/live/7e0d7a90-043f-11f2-867a-3f6d23f2a099.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "New Year's ceasefire and 3 January",
+    "text": "Whether the Russia-Ukraine ceasefire holds, whether the US and Cuba confirm talks, and whether Democrats move on Cuba war powers when Congress changes hands on 3 January."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-12-19-0000-1",
+      "verdict": "open",
+      "text": "Brent is $85.14 against $87.14 at the take, so 'do not chase' is holding. Iran's new tanker claims are unconfirmed and flows still look normal. Still open."
+    },
+    {
+      "take_id": "2026-12-19-1000-1",
+      "verdict": "open",
+      "text": "Brent is $85.14 against $88.23 at the take. Houthi claims on Jazan and Najran are unconfirmed and no Saudi or Basra halt is reported. Still open."
+    },
+    {
+      "take_id": "2026-12-25-1000-1",
+      "verdict": "open",
+      "text": "Brent is $85.14, well under the $92 line, and no Hormuz halt is confirmed despite Iran's latest claim. Still open."
+    }
+  ],
+  "heat": {
+    "cuba-us": 8,
+    "us-congress-war-powers": 5,
+    "bangladesh-politics": 8,
+    "middle-east": 6,
+    "oil-energy": 4,
+    "russia-ukraine": 5,
+    "us-china": 4
+  }
+}
