@@ -1,0 +1,185 @@
+{
+  "run_id": "2026-12-31-1000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "cuba-us",
+    "new_storyline_name": null,
+    "headline": "Europe and Switzerland step in on Cuba as the intelligence behind the strikes comes under question",
+    "story": "Germany says the US strikes on Cuba have no basis in international law, and Switzerland has offered to mediate, as it has between Washington and Havana before. Reports say Trump was briefed on Israeli intelligence claiming Iran supplied Cuba with drones. Netanyahu denies knowing of any such sharing. Trump keeps saying Rubio is having 'extremely good talks' with unnamed Cuban officials, while President Díaz-Canel says Cuba will 'not kneel before the empire'.",
+    "so_what": "Allies are now openly questioning the legal and intelligence case, which gives Havana room to refuse terms. A mediator such as Switzerland is a face-saving exit if both sides want one.",
+    "last_time": {
+      "run_id": "2026-12-31-0000",
+      "text": "Then Trump was saying talks were under way and the drone evidence was being picked apart. Now Germany has questioned the legality and Switzerland has offered to mediate."
+    },
+    "money_angle": null,
+    "my_take": null,
+    "image": {
+      "url": "https://i.guim.co.uk/img/media/be63be9ac9958aa91fffdf76fff90b396aa7f42d/0_0_6319_5055/master/6319.jpg?width=140&quality=85&auto=format&fit=max&s=a1f4a24412c20f3f67910c74273a4346",
+      "credit": "The Guardian"
+    },
+    "sources": [
+      {
+        "name": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike"
+      },
+      {
+        "name": "The Guardian World",
+        "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/germany-questions-legality-of-us-strikes-on-cuba?traffic_source=rss"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss"
+      },
+      {
+        "name": "The Daily Star (via Google News)",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSFhXT3pQc0FqUXJ0U0RKbklnby1zYU1sVTlXMHFWbENxTWJURVdfMERsbm14czJSMzFqUzlIVWJtN0RlTGYtd0tIMlRScnNhczFJSWdNM1NYWENrSVhzMlVOLUR6LTZrZWxIa2M0V01zWHpsMjhBYlJYcFljbDBQTU0zemZlZmpsd2o1Yi1zWExjVTNoWEgzQVZ0ampZRjhUQ0lmTjRNWmRrcnNiWDhCbVlwSEtGQ3FMOW11aU5QeDlrcDRUQWgta3NUaw?oc=5"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "russia-ukraine",
+      "new_storyline_name": null,
+      "headline": "A second 48-hour ceasefire begins after one of the heaviest Russian barrages in weeks",
+      "story": "The New Year truce runs until the evening of 1 January. It began hours after Russia launched a huge missile and drone attack, which damaged a Kyiv kindergarten and hit Ukraine's power grid. Trump says a fresh call with Putin left him with a 'strong feeling' that Moscow wants to end the war, and the Kremlin says new peace talks are possible in January.",
+      "so_what": "Short truces are cheap for both sides. The test is whether January talks produce anything beyond pauses around holidays.",
+      "last_time": {
+        "run_id": "2026-12-31-0000",
+        "text": "Then a prisoner swap and the truce were still being prepared. Now the truce has started, after the heavy strikes."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss"
+        },
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Energy/Energy-General/Russia-Pounds-Ukraines-Power-Grid-Hours-Before-New-Year-Cease-Fire.html"
+        }
+      ]
+    },
+    {
+      "storyline": "bangladesh-politics",
+      "new_storyline_name": null,
+      "headline": "Dhaka summons India's envoy over Hasina as a nationwide security operation begins",
+      "story": "Bangladesh has summoned the Indian envoy over Hasina's border move, and papers are calling for her extradition. The home minister announced a nationwide joint operation on law and order. Two people were shot dead near Chittagong University, and crude bombs were hurled near a district commissioner's residence in Madaripur. Separately, Dhaka signed a deal with China for 20 J-10CE fighter jets.",
+      "so_what": "Dhaka is pressing India while the streets stay tense. The jet deal shows Bangladesh widening its options as Delhi ties cool.",
+      "last_time": {
+        "run_id": "2026-12-31-0000",
+        "text": "Then the crackdown had just launched with 17 dead. Now the diplomatic row with India is open and violence continues in Chattogram and Madaripur."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "The Daily Star (via Google News)",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSzRublE3X2pGQVdkVHN0T0oxOUQ2LWpPVzRyNTB4YnhTYjlHUGExRXFWaWZ5OFM1cnp3cVR6YnNxOENHbUU4RTgyYTlhUUw1anprMXZfS1pla0YzSXRTWVh6dnFFWjdidExPOXVmYmVESWQ2YWs2UXdncll5eWZKN0tfbHlGVkJ3SGJ3QjJNaGFjYmUtaERiV0F6Z0VmcThOY1gweTdraVZRQ0NHRzAzbkhuR2V6X2VOS3NR?oc=5"
+        },
+        {
+          "name": "The Daily Star (via Google News)",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWWVWbnJ4dk5RUEI1YjAycU5yU1JuaXpabGpsV29vWFByQXoxVTRVZGRxdjBWajBUWXQzTjJjWVFoOWt2RmhVMWRNSS1uTUVSUHgzWjF0elAxSTRRRVc2S1M0SmZiWHRNZGM3UFE4TC1pejJUWkZiOTNMQjRsc0N2U3pMUzhsc0NoRWIwTkZtZV9UR3NFVFlacEZmRUVhWVZ5eVFtSHVNRV9HRkw4RldNY2lLT2RmdjhTdzAyZEh5aDY1djN5YVJfc1p3?oc=5"
+        },
+        {
+          "name": "The Daily Star (via Google News)",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb1lQTFZQU2NscURtcHR6TUJZSHdjdTMtVUdVNmtpSGdPU1Q4QmQteWE4UVlYRzVWaTNzNE03MC1DNi1wLWtBa2RlWXNlQkFtdl9qS2tSN1FkWHk5YmM3U2E3OFZtWlZNVVlXNkRfclRjMnhPcHZKUmJ3d0FMVDlHdjl4UU14alZza0VvRnZCRlJnR0lRbUtoaURHOTNiakFQOFI1eE9qRzQ?oc=5"
+        },
+        {
+          "name": "The Daily Star (via Google News)",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWtZUXJvUVl2aFpjN01GeFNfVVE4aUQ5d2Eyd1drc3UtTXdLdFUzNk5UNWQ2ZS1Kck55ZTdPanZiY1plbUFvZmt1M0NDUXBJeTFBVVF3UXJSeFdMQkJ5Ty1MOWhXeXpfQXczTm5pYUo3YkJCamo3Q3dvQjFVQ28wc19JX3pPLS1URm42MDNuRWpWODFNVjYxY2I0OW5GdkRJVDRaZWVHeHN6ZWF0WXRNaVNSZw?oc=5"
+        },
+        {
+          "name": "The Daily Star (via Google News)",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNmMtdUZOTmdDZWRKcUZhUjl6bTJHTkd4Z1djb25xZnd4VmRiZUtBTG5OTlh2Q0Ntd1Y4Mi14aDRRSXlBVlV4QmhSc2w0V2V6UGN4dGpPU28tVG9aTFlobU5FSXlVZFE4TmFad3ZfeVBUd3U2RFNmT1duM3Q2S0hUdEwySDEzUE1PNy13a2lQeUFUR0NsSEdDZFlqeEJhcEF4MjhR?oc=5"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-world-4025-rdf"
+        }
+      ]
+    },
+    {
+      "storyline": "middle-east",
+      "new_storyline_name": null,
+      "headline": "Houthis hit Saudi ports and a power station as Israel strikes northern Lebanon",
+      "story": "The Houthis say they attacked four Saudi sites, including two ports, an airport and a power station, hours after a tanker was reportedly struck at a Red Sea refinery. Separately, an Israeli strike in Tripoli was the first in northern Lebanon since June. Israel said it hit a Hezbollah arms shipment, but the Lebanese army says it found no weapons.",
+      "so_what": "Fighting is spreading to new places on both the Red Sea and Lebanon fronts. The Houthi claims are unconfirmed, but energy sites are now clear targets.",
+      "last_time": {
+        "run_id": "2026-12-31-0000",
+        "text": "Then Iran and the Houthis had claimed new ship and energy hits. Now the Houthi attacks cover ports and power, and Israel has reached Tripoli."
+      },
+      "money_angle": "Brent is $85.44 and WTI $77.43, little changed. Markets are still pricing physical flows, not the claims.",
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/fc651794d22a77d318812b55d072b7c01df91493/381_0_4321_3456/master/4321.jpg?width=140&quality=85&auto=format&fit=max&s=3bf3fd13006a40760574327da353ea0b",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station"
+        },
+        {
+          "name": "OilPrice",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Saudi-Energy-Facilities-as-Tanker-Is-Hit.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "End of the truce on 1 January",
+    "text": "Whether the ceasefire holds to the evening of 1 January, whether Switzerland or anyone else gets a seat in US-Cuba talks, and Congress changing hands on 3 January."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-12-19-0000-1",
+      "verdict": "open",
+      "text": "Brent is $85.44 against $87.14 at the take, so 'do not chase' still holds. Still open."
+    },
+    {
+      "take_id": "2026-12-19-1000-1",
+      "verdict": "open",
+      "text": "Brent is $85.44 against $88.23 at the take. No confirmed Saudi supply halt despite the Houthi claims. Still open."
+    },
+    {
+      "take_id": "2026-12-25-1000-1",
+      "verdict": "open",
+      "text": "Brent is $85.44, well under the $92 line, and no Hormuz halt is confirmed. Still open."
+    }
+  ],
+  "heat": {
+    "cuba-us": 8,
+    "us-congress-war-powers": 5,
+    "bangladesh-politics": 7,
+    "middle-east": 6,
+    "oil-energy": 4,
+    "russia-ukraine": 5,
+    "us-china": 4
+  }
+}
