@@ -1,0 +1,169 @@
+{
+  "run_id": "2027-01-01-0000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "middle-east",
+    "new_storyline_name": null,
+    "headline": "Oil jumps 5% on the last trading day of 2026 as Trump weighs fresh strikes on Iran",
+    "story": "US media report that Trump is seriously considering a return to major attacks on Iran, to push Tehran back to the table on US terms. No final decision has been made. Iran's foreign minister says its forces are 'locked and loaded' and better prepared than at any point since the war began in February. Brent rose about $4.70 to roughly $89, its biggest one-day jump in a while, and is up around 46% on the year.",
+    "so_what": "A year-end spike on thin trading can fade fast, but it shows how little it takes to put the war premium back in oil. Real strikes would put Gulf shipping, and fuel prices, back in play.",
+    "last_time": null,
+    "money_angle": "Brent is $89.08 and WTI $80.69, up from $85.44 and $77.43 at the last briefing. Gold is $3,567.",
+    "my_take": null,
+    "image": {
+      "url": "https://i.guim.co.uk/img/media/0316e0b599637d06672c86abfc6afd28ea9ecb2d/107_0_3518_2815/master/3518.jpg?width=140&quality=85&auto=format&fit=max&s=d8d42164f7b967116e247b7cf74484ed",
+      "credit": "The Guardian"
+    },
+    "sources": [
+      {
+        "name": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
+      },
+      {
+        "name": "OilPrice",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Jump-45-as-Trump-Weighs-New-Iran-Strikes.html"
+      },
+      {
+        "name": "OilPrice",
+        "url": "https://oilprice.com/Energy/Oil-Prices/Oils-War-Premium-Returns-With-a-Vengeance.html"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "cuba-us",
+      "new_storyline_name": null,
+      "headline": "Havana says it will never 'kneel', as the US tells Americans to consider leaving Cuba",
+      "story": "President Díaz-Canel accuses Washington of using 'lies, slander and manipulation' to justify the strike on a naval shipyard. The US embassy has told Americans to consider leaving. Trump keeps pushing his claims about a Cuban arsenal. A senior Republican congressman, Díaz-Balart, doubts the Venezuela playbook can be copied, because Cuba has no one like Delcy Rodríguez willing to take Washington's orders.",
+      "so_what": "Both sides are hardening in public. The embassy warning is a sign Washington is keeping more strikes on the table.",
+      "last_time": {
+        "run_id": "2026-12-31-1000",
+        "text": "Then Germany and Switzerland were stepping in. Now Havana has rejected terms publicly and the US has told its citizens to consider leaving."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/8f6c1a7dbf5bb806cee03d4c9e919b9d0ca8b309/458_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=dfa5a847a643210a5499e6f8366dbcf8",
+        "credit": "The Guardian"
+      },
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/first-thing-cuban-president-vows-never-to-kneel-before-the-empire"
+        },
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump"
+        }
+      ]
+    },
+    {
+      "storyline": "us-china",
+      "new_storyline_name": null,
+      "headline": "Trump signs a ban on Chinese cars in the US until at least 2042",
+      "story": "The law bans the manufacture, sale or import of Chinese vehicles and certain auto parts and software. It was signed alongside new tariffs on copper imports. Backers cite national security and jobs, since cheap Chinese EVs have taken markets elsewhere.",
+      "so_what": "It locks Chinese carmakers out of the US for 15 years and pushes them harder into Asia, Europe and Australia, where our car market is already a target.",
+      "last_time": {
+        "run_id": "2026-12-28-1000",
+        "text": "Then the rivalry was cooling to a slow burn. Now there is a lasting trade measure aimed at China's biggest export push."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
+        }
+      ]
+    },
+    {
+      "storyline": "russia-ukraine",
+      "new_storyline_name": null,
+      "headline": "The New Year ceasefire appears to hold as Russia and Ukraine swap hundreds more prisoners",
+      "story": "The two-day truce runs until the evening of 1 January and has so far held. Both sides have exchanged hundreds more prisoners, following deadly strikes from each side before it began.",
+      "so_what": "Quiet holidays and prisoner swaps are easy wins. January's talks are the real test.",
+      "last_time": {
+        "run_id": "2026-12-31-1000",
+        "text": "Then the truce had just started after heavy Russian strikes. Now it is holding and a bigger swap has happened."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+        "credit": "BBC"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "bangladesh-politics",
+      "new_storyline_name": null,
+      "headline": "Police block an Islamist march on India's mission in Dhaka as the Hasina row drags on",
+      "story": "Islami Andolan Bangladesh ended its march after police barricades stopped it reaching the Indian High Commission. Indian commentary calls the Hasina issue a diplomatic win for Delhi. At home, a nationwide joint operation is under way, and a bank is being liquidated for the first time in the country's history. The dollar also crossed Tk 125 in interbank trade for the first time.",
+      "so_what": "The India row is now a street issue as well as a diplomatic one. A weaker taka adds cost pressure just as the government needs calm.",
+      "last_time": {
+        "run_id": "2026-12-31-1000",
+        "text": "Then Dhaka had summoned India's envoy and launched the security operation. Now protesters have tried to reach the Indian mission, and the taka has slipped past 125."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Google News: Bangladesh politics",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQR2xHQVNxSXI2VDAzNFF0T3dDa2N4c2FmN2xEaGtUdlRzWjNORF81eHBoSUc3N3FNcmtyTUh0RVhiRXliUnNha3kya25xakx5cVM0WEwzSHJnS2VDejQ3dkg0Zjk1SV95TnNJaTR5YUdKTnJ2UGZpLXFBWFNpd3NVUTVyMlR2Yno1VDZhTUJCTFItNWRNNldMTl9NRVUzTDZHMXVZYWhNSzkyNVEwc0Q1VWNMNWpnUdIBuwFBVV95cUxOMGVMSlhtdnE1TEZETnpSSk5XOUlPNGg3TGstMWJ0MDNraDN6MEdWOGN6YUVSRWZ4MkdzUDFSVHMyUlMxTjAyZG1qZGpvWjFQQllyRGs5cndSaTJyUkU4ZV9MNDlCcWdrWkJORk9WN0hqQ2ZnTTV0a2x2QVBrZnB0SUNOdkV1b2VJNHhNQXhrZ3NtWEt2QU1tWWdxbWcwZXM4OXFKNUg1eGtxS3NiR2lYTGhPTUk3ckZ6a0dJ?oc=5"
+        },
+        {
+          "name": "Prothom Alo English",
+          "url": "https://en.prothomalo.com/business/local/63x6czf7tx"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Iran decision and the end of the truce",
+    "text": "Whether Trump gives the order on Iran when markets reopen, whether the Ukraine truce lasts past the evening of 1 January, and Congress changing hands on 3 January."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-12-19-0000-1",
+      "verdict": "open",
+      "text": "Brent is $89.08 against $87.14 at the take. The Iran strike reports pushed it up, but nothing has been halted yet. 'Do not chase' still stands. Still open."
+    },
+    {
+      "take_id": "2026-12-19-1000-1",
+      "verdict": "open",
+      "text": "Brent is $89.08 against $88.23 at the take. No confirmed Saudi or Basra halt. Still open."
+    },
+    {
+      "take_id": "2026-12-25-1000-1",
+      "verdict": "open",
+      "text": "Brent is $89.08, now close to but still under the $92 line. A real Iran strike is the thing that could break it. Still open."
+    }
+  ],
+  "heat": {
+    "middle-east": 8,
+    "oil-energy": 6,
+    "cuba-us": 8,
+    "us-china": 5,
+    "russia-ukraine": 5,
+    "bangladesh-politics": 7,
+    "bangladesh-economy": 5
+  }
+}
