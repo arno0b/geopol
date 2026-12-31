@@ -1,0 +1,191 @@
+{
+  "run_id": "2027-01-01-1000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "middle-east",
+    "new_storyline_name": null,
+    "headline": "Oil ends 2026 up about 45% as Trump weighs a return to major strikes on Iran",
+    "story": "Brent jumped 5-6% on the last trading day of the year to about $90 after US media reported Trump met security aides about resuming large-scale attacks on Iran. No decision has been made. Iran says its forces are 'locked and loaded'. The jump came a day after a heavy sell-off, so much of this week's move is traders adding and removing a war premium.",
+    "so_what": "Fuel prices follow crude within weeks. Markets reopen on Monday, and an order to strike would be the first real test of the Hormuz risk.",
+    "last_time": {
+      "run_id": "2027-01-01-0000",
+      "text": "Then oil had just jumped on the first reports. Now the year's close is in: Brent is at $90.26 and the strike is still only under consideration."
+    },
+    "money_angle": "Brent $90.26, WTI $80.64. The recent range has been mid-$80s to about $90, so this is the top of it.",
+    "my_take": null,
+    "image": {
+      "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b11e/live/8c8a9b50-053b-11f2-b462-6bbda1ac84cb.jpg",
+      "credit": "BBC World"
+    },
+    "sources": [
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "name": "OilPrice",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Jump-45-as-Trump-Weighs-New-Iran-Strikes.html"
+      },
+      {
+        "name": "OilPrice",
+        "url": "https://oilprice.com/Energy/Oil-Prices/Oils-War-Premium-Returns-With-a-Vengeance.html"
+      },
+      {
+        "name": "The Guardian World",
+        "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "cuba-us",
+      "new_storyline_name": null,
+      "headline": "Washington says it is working to get stranded Americans out of Cuba",
+      "story": "Trump says he was briefed on Israeli intelligence that Cuba could target his Florida estate. Israel's former prime minister denies knowing of it. In Havana, soldiers and an armoured vehicle were seen in Revolution Square, and dissident Manuel Cuesta Morua was moved from detention to house arrest.",
+      "so_what": "An evacuation effort suggests Washington expects things to get worse, not better. The intelligence case is still thin and publicly contested.",
+      "last_time": {
+        "run_id": "2027-01-01-0000",
+        "text": "Then Havana vowed never to 'kneel' and the US told Americans to consider leaving. Now the US says it is actively helping them out."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg",
+        "credit": "BBC World"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says?traffic_source=rss"
+        },
+        {
+          "name": "The Daily Star (via Google News)",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSFhXT3pQc0FqUXJ0U0RKbklnby1zYU1sVTlXMHFWbENxTWJURVdfMERsbm14czJSMzFqUzlIVWJtN0RlTGYtd0tIMlRScnNhczFJSWdNM1NYWENrSVhzMlVOLUR6LTZrZWxIa2M0V01zWHpsMjhBYlJYcFljbDBQTU0zemZlZmpsd2o1Yi1zWExjVTNoWEgzQVZ0ampZRjhUQ0lmTjRNWmRrcnNiWDhCbVlwSEtGQ3FMOW11aU5QeDlrcDRUQWgta3NUaw?oc=5"
+        }
+      ]
+    },
+    {
+      "storyline": "pakistan-balochistan",
+      "new_storyline_name": null,
+      "headline": "Pakistan says 23 soldiers and 45 militants died in two clashes on New Year's Eve",
+      "story": "The army says 18 soldiers were killed in a drone attack on a security post in Balochistan near the Afghan border. A second clash took place in another province on the border. The military puts militant dead at 45. These are the army's figures, not independently confirmed.",
+      "so_what": "Drone attacks on posts show the Baloch and border insurgencies are getting more capable. That puts pressure on Pakistan's relations with Kabul, and on Chinese-backed projects in the province.",
+      "last_time": null,
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-world-4025-rdf"
+        }
+      ]
+    },
+    {
+      "storyline": "bangladesh-politics",
+      "new_storyline_name": null,
+      "headline": "Hasina vows to try to return in January as Dhaka tightens security",
+      "story": "Sheikh Hasina says she will try again to return to Bangladesh in January and accuses the current government of pushing the country 'into darkness'. The US Embassy has warned Americans of crude bomb risks across Bangladesh, and the home minister has announced a nationwide joint operation on law and order. Bangladesh also signed a deal with Turkey for six T-129 attack helicopters.",
+      "so_what": "A second return attempt would likely bring more street violence and keep the India row open. The embassy warning is a sign of how tense the security picture is.",
+      "last_time": {
+        "run_id": "2027-01-01-0000",
+        "text": "Then police had blocked an Islamist march on India's mission. Now Hasina has set a fresh January return date."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Google News: Bangladesh politics",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTmpGUFpoUmxYeDNMRmVxX1paVjRsUXBGZWEtYzlORmoxSXhLbUdheVhHT1Aya1laeGI5dVZaanc4d1A1cmRWdDRSN0dYeENkMGpwa0pGcmdVb01VWGoxU1BxaHZnd3Fya3E4dUkxYTA0NnBjOU9QaEpTNG5Ua21CNzVlQnE4SWZDNnl1VG9VNENWVTFDdzBKTXlrRFBzWl93b2RySWF6OHVEaTE1dmp2RWxKckhFU2p6WEFyZWRuQUlaMVnSAcgBQVVfeXFMTWZWbWRuNzNGaHZJemFhUXhCZ0VOcFhWc0pNejZUTWIzZzd1WHVfSkNWZHJ2RHpaV0plOVAtWXJINkR2X2RoTE5Yb0cyM3JTWkxlZm5hTzFqNFVGYml0OEhMbC01Sy16TlVRYjhpYW1kcHpzakdaTkFCcUVXVEJBY0hVYXRaTTZwaFFfV09jR0M5cGJQakI1dGJMbHhieF81M3NzQnZvLW54eWpyZ2lVbWs2X1hNdWFUN01mY0tRODJHRlk3TzBMM0Y?oc=5"
+        },
+        {
+          "name": "The Daily Star (via Google News)",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaWhuV0wzZG9obVVzU3B2NTNKb2twZ0tBQlE5VFJMYWpQSkxsMTBQaHlqYTIyb25LS0RUdGFONGxJYlhWN0QwUjdTallrNmRuUWdoM0NIbmRNWEotNEplWmNjV2VrVld3UGdCa3RVamMzTU50Nm0xaFZqNmVJUHZnV0xnYTFRMjBaYjF2Ui1wendfb1l4b2tmSE5DWnVNZWZYN0lYT0pNMGVuVlFpMTJPZEJ3aVp2TDFBaEEtamNxMDZXN1Ytby0wRw?oc=5"
+        },
+        {
+          "name": "The Daily Star (via Google News)",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWWVWbnJ4dk5RUEI1YjAycU5yU1JuaXpabGpsV29vWFByQXoxVTRVZGRxdjBWajBUWXQzTjJjWVFoOWt2RmhVMWRNSS1uTUVSUHgzWjF0elAxSTRRRVc2S1M0SmZiWHRNZGM3UFE4TC1pejJUWkZiOTNMQjRsc0N2U3pMUzhsc0NoRWIwTkZtZV9UR3NFVFlacEZmRUVhWVZ5eVFtSHVNRV9HRkw4RldNY2lLT2RmdjhTdzAyZEh5aDY1djN5YVJfc1p3?oc=5"
+        },
+        {
+          "name": "The Daily Star (via Google News)",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUlc4Tkl6Rm92YU5XMGxUWEI2NElXVzdybFlncUlyMkQ1VUkxSFNCOUFwanFBc0pCdGtnTl93NGZWaEFfeEhWT0dFZ2NraGdyc0x0dzZNZ3htNXJhSVREaTROank1am5UYncwR2xzOHhqMUo1d1ROVjN3Zk0yWkhyMHBmOENlTmZfaGh3ZFBOS3FaRXkxNGM0YkNlY3ZXTEExMTJKbG1MSUlaRDNMLVlBbTdlaTJCc2dZNzdzZU1pWHZ3VXN0eWhaRzhmQ1FEUTVp?oc=5"
+        }
+      ]
+    },
+    {
+      "storyline": "russia-ukraine",
+      "new_storyline_name": null,
+      "headline": "700 prisoners swapped as the New Year truce ends, with little sign the war will",
+      "story": "Russia and Ukraine exchanged 700 prisoners in the last swap of 2026, while accusing each other of truce breaches. Ukraine says Russian drones hit Kharkiv twice, killing a child. The 48-hour ceasefire ends on the evening of 1 January, and many Ukrainians face power outages.",
+      "so_what": "The truce was a pause, not a step towards peace. Expect the strikes on Ukraine's power grid to resume.",
+      "last_time": {
+        "run_id": "2027-01-01-0000",
+        "text": "Then the truce was holding and prisoners were swapping. Now it is about to end, with violations alleged on both sides."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/2f32c2d168b9e7a2a73eb0c26e885630771acad6/684_0_6843_5474/master/6843.jpg?width=140&quality=85&auto=format&fit=max&s=71c362babc69ed7bb10571a7b07128af",
+        "credit": "The Guardian World"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Iran decision when markets reopen",
+    "text": "Whether Trump gives the order on Iran, whether Russia resumes heavy strikes once the truce ends tonight, and whether Hasina's January return plan sparks new violence. Congress changes hands on 3 January."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-12-19-0000-1",
+      "verdict": "open",
+      "text": "Brent is $90.26 against $87.14 at the take. It is higher on strike reports, but no cargoes have stopped. 'Do not chase' still stands. Still open."
+    },
+    {
+      "take_id": "2026-12-19-1000-1",
+      "verdict": "open",
+      "text": "Brent is $90.26 against $88.23 at the take. No confirmed Saudi or Basra halt. Still open."
+    },
+    {
+      "take_id": "2026-12-25-1000-1",
+      "verdict": "open",
+      "text": "Brent is $90.26, under the $92 line but closer to it. An actual US strike on Iran is what could break it. Still open."
+    }
+  ],
+  "heat": {
+    "middle-east": 8,
+    "oil-energy": 6,
+    "cuba-us": 7,
+    "pakistan-balochistan": 5,
+    "bangladesh-politics": 7,
+    "russia-ukraine": 5,
+    "us-china": 4,
+    "bangladesh-economy": 4
+  }
+}
