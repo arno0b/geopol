@@ -1,0 +1,148 @@
+{
+  "run_id": "2027-01-02-1000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "middle-east",
+    "new_storyline_name": null,
+    "headline": "Britain pulls embassy staff from Tehran as Iran talks with its neighbours",
+    "story": "The Foreign Office has temporarily withdrawn staff from the UK embassy in Iran, and Israel's military is reported on high alert. This follows reports that Trump's advisers discussed renewed strikes. Trump says nothing is imminent, and Tehran is holding talks with neighbouring states.",
+    "so_what": "Pulling diplomats is what governments do when they think the risk is real, whatever the president says in public. Oil stays exposed to a headline shock until markets reopen.",
+    "last_time": {
+      "run_id": "2027-01-02-0000",
+      "text": "Then Trump said 'nothing imminent' and Tehran called its neighbours to talk. Now Britain has acted as if the risk is real and withdrawn staff."
+    },
+    "money_angle": "Brent last closed near $90, up about 45% over 2026. Markets are shut until Monday, so any move will show up at the open.",
+    "my_take": null,
+    "image": {
+      "url": "https://i.guim.co.uk/img/media/75fa25631f66a357b3977345ea74113f0bc7a7ce/683_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=070f2da284d1c6ec16d2ffdcaaca133f",
+      "credit": "The Guardian World"
+    },
+    "sources": [
+      {
+        "name": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel"
+      },
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "cuba-us",
+      "new_storyline_name": null,
+      "headline": "Cuba says the drones destroyed in US strikes were only for defence",
+      "story": "A Cuban military chief says the complex that was hit held up to 30 aerial and 50 naval drones, none meant for attack. A US intelligence assessment, as reported, says Havana relies on China to develop its drones. BBC reporters have seen the wrecked Havana shipyard.",
+      "so_what": "The China link turns a Caribbean dispute into part of the wider US–China contest, and gives Washington a reason to keep up the pressure.",
+      "last_time": {
+        "run_id": "2027-01-02-0000",
+        "text": "Then Trump had turned to a 1950s law against supporters of Havana. Now the fight is over what the struck site was for, and who helped build it."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg",
+        "credit": "BBC World"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "bangladesh-politics",
+      "new_storyline_name": null,
+      "headline": "Dhaka holds all-party talks while a clash in Gopalganj leaves six dead",
+      "story": "PM Tarique Rahman held two hours of all-party talks and promised a briefing afterwards. Separately, six people were killed in a clash in Gopalganj and section 144 has been imposed there. The US ambassador also met the PM to discuss DFC financing, trade and defence investment. Rahman told the BNP student wing to stop 'fascist' forces returning.",
+      "so_what": "Gopalganj is a Hasina stronghold, and she says she will try to return in January. Any new violence there will test the new government's control.",
+      "last_time": {
+        "run_id": "2027-01-01-1000",
+        "text": "Then Hasina vowed to return in January and Dhaka tightened security. Now the first deadly clash has come, in Gopalganj."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeTkzMXYyZjFPQm9IVWNJdUZONjktSTE3aG4xdGRpLS1palVFSTZyRFlDTFJkUzU2QXFHRXNXSkhURW42ZjhHRUVkQjRiZEJIWkJKSTlkblR2RDA2cGZwVnVVMVpSeEJVU1lRdlJ1Q1pzbm9OR0lmcVZWZExxOEROUzVFcDFMRHFqS3lONmpFWWhBZ0l0SDRDVTZDRlVKSU9IN2NsZTl4bm1Eb3M?oc=5"
+        },
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdlZHd0szQ2VzcWpkVWFxSndTVnV3M19qWXBaQUg1cTg4UDdnMTE1aFFBMmROVXJVR3BwVU15a25aeVRldnoxdzYyYktYU0RTbTJ0Y3JERlJVcXZteHJqeXFDakZwdGFFdnotZnBGMFNJNDZ3by1tNnIyN05tUnRocUdjbXpuTjlhajFiY3RhUFhoNlg2WVVCOHpnZ2llLXRPTUdGYkk1NmdITHJYYXFreEFHeHY?oc=5"
+        },
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZU9BeUlJVHFsTzh6S25QcGluaklrbHBrUk4xenpsWVY0OWRuTzFKYVVLYXNqMlE4MkQwenVnMWVOOFZVMnBBMVlVWXhwaEhWd0t2c2tlclY2UDBENUdUTEE3YmJUY1Vkclg1ejdwTTU5VUtnelh2RjByTW1vU3o3ODRTTTRpa0txWnB0RDdxWnZJRC1tcnEtcGpGVlVuR2t3ejdIb3dHOWhZZWNFTzRMclRUandnOHhVMWY3bkRsajFNeFpUeWpsVHpBb2ZubjUyRi1qdHBpMlc?oc=5"
+        }
+      ]
+    },
+    {
+      "storyline": "middle-east",
+      "new_storyline_name": null,
+      "headline": "UN peacekeepers start leaving Lebanon as Israel presses on in Gaza and Syria",
+      "story": "UNIFIL, the force that has sat between Israel and Lebanon since 1978, has started a phased withdrawal now its mandate has ended. Israeli attacks killed 20 Palestinians in Gaza, say medics. Israeli tanks also advanced in southern Syria on the first day of 2027.",
+      "so_what": "The buffer on the Lebanon border is going just as Israel is active on three fronts, which raises the odds of a miscalculation.",
+      "last_time": null,
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+        "credit": "BBC World"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Monday's market open and the Iran talks",
+    "text": "Whether Britain's move is followed by other embassies, how oil reacts when markets reopen, and whether Gopalganj stays calm as Hasina's January return plan nears."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-12-19-0000-1",
+      "verdict": "open",
+      "text": "Brent is $90.26 against $87.14 at the take. Markets are closed, so nothing has changed since last run. 'Do not chase' still stands."
+    },
+    {
+      "take_id": "2026-12-19-1000-1",
+      "verdict": "open",
+      "text": "Brent is $90.26 against $88.23 at the take. Britain's embassy move adds risk, but no supply halt has been confirmed."
+    },
+    {
+      "take_id": "2026-12-25-1000-1",
+      "verdict": "open",
+      "text": "Brent is $90.26, still below the $92 line. Still open, with the UK embassy move the main new risk."
+    }
+  ],
+  "heat": {
+    "middle-east": 8,
+    "oil-energy": 5,
+    "cuba-us": 7,
+    "bangladesh-politics": 6,
+    "russia-ukraine": 5,
+    "us-china": 4,
+    "us-canada-trade": 4,
+    "bangladesh-economy": 4,
+    "pakistan-balochistan": 4
+  }
+}
