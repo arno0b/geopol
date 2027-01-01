@@ -1,0 +1,180 @@
+{
+  "run_id": "2027-01-02-0000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "middle-east",
+    "new_storyline_name": null,
+    "headline": "Trump says 'nothing imminent' on Iran, as Tehran calls its neighbours to talk",
+    "story": "After reports he was weighing major new strikes, Trump said nothing is imminent, but accused Iran of 'misbehaving'. Iran had said its forces were 'locked and loaded'. Tehran will now host the foreign ministers of five regional nations for security talks, and Israeli media say Israel is preparing for escalation anyway.",
+    "so_what": "The strike threat has eased for now, and Iran is working the diplomatic side. Oil markets are shut until Monday, so that is when we learn how much war premium traders keep.",
+    "last_time": {
+      "run_id": "2027-01-01-1000",
+      "text": "Then Trump was weighing a return to major strikes and Brent closed the year near $90. Now he says nothing is imminent, and the story has moved from strike plans to talks."
+    },
+    "money_angle": "Brent last closed at $90.26 and WTI at $80.64. Prices have not moved since the last briefing because markets are closed for the holiday.",
+    "my_take": null,
+    "image": {
+      "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0872/live/4b096190-05a7-11f2-857b-116d6e26972c.jpg",
+      "credit": "BBC World"
+    },
+    "sources": [
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss"
+      },
+      {
+        "name": "bdnews24 (via Google News)",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44VTJzZjVHZGFaS1o1VjJLcGtxQ0VGVHVhVnI0OS11cWxDRzVCZ1FUdDRUeFJlUGpHM3ltVmtTYzJudU5YSGJVYlJZdk5LOG50NlRWSFlueURWc2luaUE?oc=5"
+      },
+      {
+        "name": "Google News: geopolitics",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVGRfX21iOEtod0J5NUFoRXlJVkFUb0tXeEU5eFBJUXpJaVRKLXRNdjlZQXR5U2FUTGJ3YXR0enRlNW1tbGVNYUVMVW1zdmdpLUlaQS1ndjNBVEFHcE1OSXBsX2FXWkFySTVZSl9lV3ZWV1NuaXVyRmhmUzBjbWE2NXdpYjZSTHFsOFcyeWNOUjJPNlZNcHExNjZMU3pYS3hxRWp30gGoAUFVX3lxTFBnS3E5cmY4emxWeXhIeDdva2lIc3hSeEVUUW1Pb3pnVWRXM2ZGb25uZFdzY0djNnFIblZQRVVidFduTElhR0h1UmViNXJ0blQ3dDNLUk5lZU9jNl91em81NDdEWXRZU2pJVXotNDBXbG1JS0Zmc2tOaElSbFo1U2Jsczl1TTBodWp1M0lCMGhMa2tCYjZyLXVLUHNMNm9ueVA1OEREc1VBQg?oc=5"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "cuba-us",
+      "new_storyline_name": null,
+      "headline": "Trump turns a 1950s anti-communist law on supporters of Cuba's government",
+      "story": "Trump has told his administration to find people and groups whose support for Havana could be prosecuted under the Communist Control Act. Free-speech experts call it plainly unconstitutional. He also said the Castro family 'would be leaving' Cuba and that all options remain open. Cuba says it is ready for 'serious' talks if the US respects its sovereignty.",
+      "so_what": "Washington is pressing on two tracks: threats against Havana and a legal push at home. A court fight over the law is likely, and it could reach Cuban-Americans and activists in the US.",
+      "last_time": {
+        "run_id": "2027-01-01-1000",
+        "text": "Then the US was helping Americans leave Cuba. Now Trump has added domestic legal action and talk of the Castros leaving."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/526d305e364475ded650fe42cce689e502eee896/337_0_4424_3539/master/4424.jpg?width=140&quality=85&auto=format&fit=max&s=7d6876caab5e2706d9f702af9f2296f7",
+        "credit": "The Guardian World"
+      },
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "storyline": "us-canada-trade",
+      "new_storyline_name": "US–Canada trade war",
+      "headline": "Trump lifts tariffs on Canadian cars and parts to 35%",
+      "story": "The White House raised the tariff on Canadian passenger vehicles and auto parts from 25% to 35%. That is less than the doubling Trump had threatened, but it reopens a trade war with Canada. Experts warn it could disrupt North America's car industry, the world's second largest after China's.",
+      "so_what": "Car makers on both sides of the border rely on parts crossing several times, so costs will rise. Watch how Ottawa retaliates.",
+      "last_time": null,
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+        "credit": "BBC World"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+        }
+      ]
+    },
+    {
+      "storyline": "bangladesh-economy",
+      "new_storyline_name": null,
+      "headline": "Over 1,500 Bangladeshis are stuck in Cambodia after the scam-centre crackdown",
+      "story": "Workers lured to Cambodia with job promises ended up in online-scam compounds. Cambodia says it is closing these centres, and workers have been returning since June. More than 1,500 are still waiting to get home, and 25 bodies lie in hospitals there. Workers say they have had little help from Dhaka, which has no embassy in Cambodia, and that brokers are taking about $450 to $535 each for return trips that never happen.",
+      "so_what": "This tests how well Dhaka protects migrant workers, whose remittances are a pillar of the economy ($36.1 billion in 2026).",
+      "last_time": null,
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://media.prothomalo.com/prothomalo-english/2027-01-01/6x8lsizx/prothomalo-bangla2027-01-017g7g1j35Cambodia.avif",
+        "credit": "Prothom Alo English"
+      },
+      "sources": [
+        {
+          "name": "Prothom Alo English",
+          "url": "https://en.prothomalo.com/bangladesh/klk9meb9wy"
+        },
+        {
+          "name": "Google News: Bangladesh economy",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aV3VoU0VoZ2hRbnVyVkJpdWZNTzk4d0JNMUtYc0RNRnVMcl9HREJmeWN3MHdfWVlTSE9YTkEzeTRGNUxvbThjT3lKcWNsZlFmYXg3QlM3R1E2QQ?oc=5"
+        }
+      ]
+    },
+    {
+      "storyline": "russia-ukraine",
+      "new_storyline_name": null,
+      "headline": "Ukraine says six civilians died during the New Year truce, which largely held",
+      "story": "Fighting went on at parts of the front, but the truce mostly held for civilians in cities on both sides. Ukraine reports six civilians killed anyway. The 48-hour pause has now run out, and Putin used his New Year message to praise the war effort.",
+      "so_what": "The truce gave no sign of a wider deal. Expect strikes on power and cities to resume.",
+      "last_time": {
+        "run_id": "2027-01-01-1000",
+        "text": "Then 700 prisoners had been swapped as the truce was about to end. Now it has ended, with civilian deaths reported and Putin praising the war effort."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": null,
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Monday's market open and Iran's talks",
+    "text": "How much war premium oil keeps once markets reopen, whether the Tehran talks produce anything, and whether Canada hits back on tariffs."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-12-19-0000-1",
+      "verdict": "open",
+      "text": "Brent is still $90.26 against $87.14 at the take; markets are closed. Trump's 'nothing imminent' lowers the strike risk for now. 'Do not chase' still stands."
+    },
+    {
+      "take_id": "2026-12-19-1000-1",
+      "verdict": "open",
+      "text": "Brent is $90.26 against $88.23 at the take. Still no confirmed halt in Saudi or Basra loadings. Still open."
+    },
+    {
+      "take_id": "2026-12-25-1000-1",
+      "verdict": "open",
+      "text": "Brent is $90.26, below the $92 line. No Hormuz halt confirmed, and Trump has stepped back from imminent strikes. Still open."
+    }
+  ],
+  "heat": {
+    "middle-east": 7,
+    "oil-energy": 5,
+    "cuba-us": 7,
+    "us-canada-trade": 5,
+    "bangladesh-economy": 5,
+    "bangladesh-politics": 5,
+    "russia-ukraine": 5,
+    "us-china": 4,
+    "pakistan-balochistan": 4
+  }
+}

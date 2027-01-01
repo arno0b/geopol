@@ -1,0 +1,51 @@
+{
+  "slug": "us-canada-trade",
+  "versions": [
+    {
+      "date": "2027-01-01",
+      "how_we_got_here": "Canada is the US's second-largest trading partner, and the car industry is the most tightly joined part of that trade. Under the **USMCA** free-trade deal (in force since 2020), vehicles and parts cross the US–Canada border several times before a car is finished.\n\nSince 2025 Trump has used tariffs as leverage on Canada, including a **25% tariff on imported cars** from April 2025. Canada has answered with its own counter-measures at times, and talks have gone on and off. The dispute has simmered since, and the USMCA is due for review.",
+      "players": [
+        {
+          "name": "Trump administration",
+          "wants": "Tariffs as leverage for concessions on trade, and more car production inside the US."
+        },
+        {
+          "name": "Canadian government",
+          "wants": "Tariff relief and protection for car-sector jobs in Ontario, without giving up too much in talks."
+        },
+        {
+          "name": "Car makers and parts suppliers",
+          "wants": "Stable rules. Their supply chains cross the border many times, so every tariff adds cost."
+        }
+      ],
+      "stakes": "Higher tariffs raise the cost of cars and parts on both sides, and put Canadian factory jobs at risk. Markets read this as a risk to North American growth and to the USMCA review. It is a watch item for the owner, not a trade.",
+      "current_state": "As of 1 January 2027: the White House raised the tariff on Canadian passenger vehicles and auto parts to **35%** from 25%. Trump had earlier threatened to double it, so this is smaller than the threat. Experts warn it could disrupt the North American auto sector. Canada's response is not yet known.",
+      "watch_next": "- Whether Canada retaliates, and on what.\n- Whether the 35% rate sticks or is traded away in talks.\n- How car makers respond: price rises, or shifting output.\n- The USMCA review.",
+      "timeline": [
+        {
+          "date": "2020-07-01",
+          "event": "USMCA replaces NAFTA."
+        },
+        {
+          "date": "2025-04-03",
+          "event": "US imposes a 25% tariff on imported cars."
+        },
+        {
+          "date": "2026-12-31",
+          "event": "US raises tariffs on Canadian cars and auto parts to 35%."
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+        }
+      ],
+      "change_note": null
+    }
+  ]
+}
