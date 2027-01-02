@@ -1,0 +1,205 @@
+{
+  "run_id": "2027-01-03-0000",
+  "kind": "full",
+  "story_of_day": {
+    "storyline": "middle-east",
+    "new_storyline_name": null,
+    "headline": "The US and Israel restart the Iran war with a huge wave of strikes",
+    "story": "Overnight on 1–2 January the US and Israel hit Iran's leaders, military sites and infrastructure, and the US says it used its 'Mother of All Bombs' on an island in the Strait of Hormuz. Iran's health ministry says at least 97 people were killed. Iran answered with missiles and drones at Gulf states, US embassies and Israel, and air travel across the region was disrupted. Trump says it is 'not over by a long shot'.",
+    "so_what": "Last run the talk was of talks in Tehran. Now the risk is a wider Gulf war, with oil, shipping and flights all exposed. Australia is already calling it 'deeply concerning'.",
+    "last_time": {
+      "run_id": "2027-01-02-1000",
+      "text": "Then Britain pulled staff from its Tehran embassy and Trump said nothing was imminent. That warning proved right: the strikes came within a day."
+    },
+    "money_angle": "Brent last closed near $90, and markets are shut until Monday, so the reaction will show at the open. Bloomberg reports the US military has suspended Hormuz transit support for shippers, which is the part to watch.",
+    "my_take": {
+      "text": "I would not chase oil at Monday's open. If you already hold oil exposure, keep it and do not add into the gap; if you want protection, use small, staged buys after the first day's move settles.",
+      "reasoning": "Weekend war news is usually priced in a burst at the open, then partly given back if tanker flows keep moving. The US stopping Hormuz transit support is the part that could make a spike last.",
+      "confidence": "medium",
+      "wrong_if": "Brent stays above $100 for several days, or Hormuz tanker transits visibly stop. Then the premium was not excessive.",
+      "id": "2027-01-03-0000-1",
+      "prices_at": {
+        "brent": {
+          "label": "Brent oil ($/bbl)",
+          "value": 90.26,
+          "as_of": "2026-12-31T21:59:50+00:00"
+        },
+        "wti": {
+          "label": "WTI oil ($/bbl)",
+          "value": 80.64,
+          "as_of": "2026-12-31T21:59:58+00:00"
+        },
+        "gold": {
+          "label": "Gold ($/oz)",
+          "value": 3588.9,
+          "as_of": "2026-12-31T21:59:55+00:00"
+        },
+        "audusd": {
+          "label": "AUD/USD",
+          "value": 0.6478,
+          "as_of": "2027-01-02T05:49:45+00:00"
+        },
+        "dxy": {
+          "label": "US dollar index",
+          "value": 107.447,
+          "as_of": "2026-12-31T23:00:03+00:00"
+        },
+        "spx": {
+          "label": "S&P 500",
+          "value": 7265.61,
+          "as_of": "2026-12-31T21:30:26+00:00"
+        },
+        "asx200": {
+          "label": "ASX 200",
+          "value": 8994.5,
+          "as_of": "2026-12-31T03:17:15+00:00"
+        },
+        "nikkei": {
+          "label": "Nikkei 225",
+          "value": 61060.46,
+          "as_of": "2026-12-30T06:45:03+00:00"
+        },
+        "btc": {
+          "label": "Bitcoin ($)",
+          "value": 46931.34,
+          "as_of": "2027-01-02T12:37:42+00:00"
+        }
+      }
+    },
+    "image": {
+      "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg",
+      "credit": "BBC World"
+    },
+    "sources": [
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/world/2027/jan/02/trump-renewed-attack-iran-top-brass-huge-gamble"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss"
+      },
+      {
+        "name": "OilPrice",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/US-and-Israel-Reignite-Iran-War-With-Massive-Wave-of-Strikes.html"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "storyline": "oil-energy",
+      "new_storyline_name": null,
+      "headline": "Oil heads for a jump at Monday's open",
+      "story": "Renewed strikes are putting upward pressure on oil, and the US military has reportedly stopped supporting ships through Hormuz. An economist, Mohamed El-Erian, warns that higher energy costs and mortgage rates are 'almost inevitable' if this continues.",
+      "so_what": "Fuel prices and inflation worries would follow if Hormuz traffic really slows. Brent has not yet reacted, because markets are closed.",
+      "last_time": {
+        "run_id": "2027-01-02-1000",
+        "text": "Brent was about $90, with no supply halt confirmed. The new risk is the US pulling back its shipping support."
+      },
+      "money_angle": "Brent $90.26 at the last close. Bitcoin fell below $47,000 over the weekend.",
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9479/live/21f521b0-069a-11f2-b95c-3b742ce37f43.jpg",
+        "credit": "BBC Business"
+      },
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQY1pUSU93bFYxUDIxLUNoWjRmeEtBUk1DakFvRFowREl1b2cxWnRPNTNnSTItTmFIS3JRWHdlcmVRVUV4WXFvME5NOWN6YXc2ZXdlZ1VKQjRzSU95QVRlbzVwQTY1bzN1NzZqaWJjX25hQklRTmNiMUpySEJRVC1tdHRVcjhOdjh6MWtMWThvVGZLX1dPbnp0XzB4ZjdqaUVQMUpMTnRFcndkNzEt?oc=5"
+        }
+      ]
+    },
+    {
+      "storyline": "us-congress-war-powers",
+      "new_storyline_name": null,
+      "headline": "Trump goes to war days before Democrats take Congress",
+      "story": "The Iran strikes and the earlier action in Cuba come just days before Democrats take control of Congress. Chuck Schumer says he told Rubio the military action needs congressional approval. The BBC expects a fight over war powers as soon as the new Congress sits.",
+      "so_what": "Expect votes to limit the war, and a test of how far a lame-duck president can go alone.",
+      "last_time": null,
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f81d/live/ce8722a0-065b-11f2-b462-6bbda1ac84cb.jpg",
+        "credit": "BBC World"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
+        }
+      ]
+    },
+    {
+      "storyline": "bangladesh-politics",
+      "new_storyline_name": null,
+      "headline": "Gopalganj death toll rises to nine",
+      "story": "Police chief says criminals surrounded joint forces in Gopalganj and attacked with guns and bombs, and nine are now dead. Local elections in 29 union parishads there are suspended, and the Awami League has called a 48-hour strike. Student-party leader Nahid called the operation 'long overdue'.",
+      "so_what": "Gopalganj is Sheikh Hasina's home district, so this is a test of the government's control before her planned January return.",
+      "last_time": {
+        "run_id": "2027-01-02-1000",
+        "text": "Six were dead and section 144 was imposed. The toll has risen to nine and the local polls are off."
+      },
+      "money_angle": null,
+      "my_take": null,
+      "image": {
+        "url": "https://media.prothomalo.com/prothomalo-english/2027-01-02/rdr10ypw/prothomalo-bangla2027-01-02itkigp7higp.avif",
+        "credit": "Prothom Alo English"
+      },
+      "sources": [
+        {
+          "name": "Prothom Alo English",
+          "url": "https://en.prothomalo.com/bangladesh/local-news/25gqlg4emt"
+        },
+        {
+          "name": "Prothom Alo English",
+          "url": "https://en.prothomalo.com/bangladesh/local-news/259zf279np"
+        }
+      ]
+    }
+  ],
+  "watch": {
+    "title": "Monday's market open",
+    "text": "How far Brent jumps, whether Hormuz tankers keep moving, and whether Gopalganj stays calm under the 48-hour strike."
+  },
+  "takes_review": [
+    {
+      "take_id": "2026-12-19-0000-1",
+      "verdict": "open",
+      "text": "Brent is still $90.26, below the $95 line, but markets are closed. Monday's open is the real test."
+    },
+    {
+      "take_id": "2026-12-19-1000-1",
+      "verdict": "open",
+      "text": "No Saudi or Basra halt confirmed yet, but the US pulling Hormuz support raises the risk."
+    },
+    {
+      "take_id": "2026-12-25-1000-1",
+      "verdict": "open",
+      "text": "Brent is still $90.26, below the $92 line. Hormuz is now the main test; I expect the line to be tested Monday."
+    }
+  ],
+  "heat": {
+    "middle-east": 10,
+    "oil-energy": 7,
+    "us-congress-war-powers": 6,
+    "bangladesh-politics": 7,
+    "cuba-us": 6,
+    "russia-ukraine": 5,
+    "us-china": 4,
+    "us-canada-trade": 4,
+    "bangladesh-economy": 4,
+    "pakistan-balochistan": 4
+  }
+}
